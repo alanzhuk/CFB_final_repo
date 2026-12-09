@@ -1,0 +1,19 @@
+model_group,level,group,n_features,logit_variance_share
+Big10_SEC,group,Last-season ratings (SP+/Elo),4,0.3749151535450892
+Big10_SEC,group,Recruiting & talent,4,0.3011036913410829
+Big10_SEC,group,Preseason polls,3,0.29168804856803593
+Big10_SEC,group,Last-season results,5,0.031726509810656014
+Big10_SEC,group,Returning production,8,0.0014427821390422622
+Big10_SEC,group,Coaching,1,0.0
+Big10_SEC,group,OOC schedule composition,4,0.0
+Big10_SEC,group,SOS: Coaching,1,0.0
+Big10_SEC,group,SOS: Last-season ratings (SP+/Elo),4,0.0
+Big10_SEC,group,SOS: Last-season results,5,0.0
+Big10_SEC,group,SOS: Preseason polls,3,0.0
+Big10_SEC,group,SOS: Recruiting & talent,4,0.0
+Big10_SEC,group,SOS: Transfer portal,7,0.0
+Big10_SEC,group,Transfer portal,8,0.0
+Big10_SEC,group,SOS: Returning production,8,-0.0008761854039063411
+Big10_SEC,meta_group,Own team,33,1.0008761854039063
+Big10_SEC,meta_group,Schedule composition,4,0.0
+Big10_SEC,meta_group,Opponents (SOS),32,-0.0008761854039063411

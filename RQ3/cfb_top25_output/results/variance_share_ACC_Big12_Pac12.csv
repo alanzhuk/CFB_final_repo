@@ -1,0 +1,19 @@
+model_group,level,group,n_features,logit_variance_share
+ACC_Big12_Pac12,group,Preseason polls,3,0.31193508728110925
+ACC_Big12_Pac12,group,Recruiting & talent,4,0.2523471370514089
+ACC_Big12_Pac12,group,Last-season ratings (SP+/Elo),4,0.24345928767844568
+ACC_Big12_Pac12,group,Returning production,8,0.08971956061414224
+ACC_Big12_Pac12,group,SOS: Returning production,8,0.03225334748610142
+ACC_Big12_Pac12,group,OOC schedule composition,4,0.02667977323501822
+ACC_Big12_Pac12,group,SOS: Last-season ratings (SP+/Elo),4,0.022309066544425285
+ACC_Big12_Pac12,group,SOS: Coaching,1,0.01049219821795871
+ACC_Big12_Pac12,group,SOS: Last-season results,5,0.010413155994996561
+ACC_Big12_Pac12,group,SOS: Preseason polls,3,0.008507363668197841
+ACC_Big12_Pac12,group,SOS: Transfer portal,7,0.00522664027223213
+ACC_Big12_Pac12,group,Coaching,1,0.0033334832090363255
+ACC_Big12_Pac12,group,SOS: Recruiting & talent,4,0.0007088708885520977
+ACC_Big12_Pac12,group,Last-season results,5,0.0001996502198856777
+ACC_Big12_Pac12,group,Transfer portal,8,-0.01758462236151015
+ACC_Big12_Pac12,meta_group,Own team,33,0.883409583692518
+ACC_Big12_Pac12,meta_group,Opponents (SOS),32,0.089910643072464
+ACC_Big12_Pac12,meta_group,Schedule composition,4,0.02667977323501822

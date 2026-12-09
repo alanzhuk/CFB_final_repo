@@ -1,0 +1,70 @@
+model_group,feature,group,meta_group,coef_Ridge (L2),odds_ratio_per_SD_Ridge (L2),coef_Lasso (L1),odds_ratio_per_SD_Lasso (L1),coef_Elastic Net,odds_ratio_per_SD_Elastic Net
+ACC_Big12_Pac12,prev_ap_final_rank,Last-season results,Own team,0.01999048405214677,1.0201916318901953,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,prev_win_pct,Last-season results,Own team,0.057281620794710365,1.0589539918712298,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ap_top25_last3,Last-season results,Own team,-0.03868732788801764,0.9620514687889221,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,prev_sp_overall,Last-season ratings (SP+/Elo),Own team,0.10981798442911248,1.1160749089584465,0.1295655555161394,1.1383337330722394,0.12044674071677945,1.128000662859144
+ACC_Big12_Pac12,prev_sp_off,Last-season ratings (SP+/Elo),Own team,0.030050198943889415,1.0305062629812078,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,prev_sp_def,Last-season ratings (SP+/Elo),Own team,-0.11130610320249235,0.8946648472351808,-0.10586244035294992,0.8995483811232036,-0.09409062498704006,0.9102002716151485
+ACC_Big12_Pac12,prev_elo,Last-season ratings (SP+/Elo),Own team,0.10714159229730946,1.113091848553962,0.11015616953010061,1.1164524126937145,0.11160361250339881,1.1180695839927632
+ACC_Big12_Pac12,pre_ap_rank,Preseason polls,Own team,-0.12677564608271336,0.8809312908140721,0.0,1.0,-0.12612735983711856,0.881502571609954
+ACC_Big12_Pac12,pre_ap_points,Preseason polls,Own team,0.1309573571040124,1.139919170820916,0.4229214950000466,1.526414460095542,0.1836473065914742,1.2015919547907243
+ACC_Big12_Pac12,pre_coaches_rank,Preseason polls,Own team,-0.1242594386859848,0.8831506877044919,0.0,1.0,-0.10754895462154763,0.8980325585306524
+ACC_Big12_Pac12,talent_composite,Recruiting & talent,Own team,0.1284169749031496,1.1370270155941573,0.38624160666270624,1.4714401376124613,0.28373672071197004,1.3280832279133679
+ACC_Big12_Pac12,recruit_points_cur,Recruiting & talent,Own team,0.08382026639505134,1.0874334279133169,0.0,1.0,0.03326764971130738,1.0338272057679614
+ACC_Big12_Pac12,recruit_rank_cur,Recruiting & talent,Own team,-0.07451138006614097,0.9281969110566399,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,recruit_points_prev3,Recruiting & talent,Own team,0.09308423414176822,1.097554182909045,0.0,1.0,0.010060921771657638,1.0101117030042295
+ACC_Big12_Pac12,ret_pct_ppa,Returning production,Own team,0.053757187127895636,1.0552283480195292,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ret_pct_pass_ppa,Returning production,Own team,0.012869448159571778,1.012952615898889,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ret_pct_rush_ppa,Returning production,Own team,-0.03303732548948501,0.9675024464126749,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ret_pct_rec_ppa,Returning production,Own team,0.06745045369685682,1.0697772547766555,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ret_usage,Returning production,Own team,0.06706582077279474,1.0693658623456643,0.11022211854775452,1.1165260440615206,0.10068224911676597,1.1059251772254428
+ACC_Big12_Pac12,ret_pass_usage,Returning production,Own team,0.028033412971966643,1.0284300467516698,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ret_rush_usage,Returning production,Own team,0.04768474030215664,1.04883994623305,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ret_rec_usage,Returning production,Own team,0.0934490595687045,1.097954671632203,0.1799112592747158,1.1971111258985376,0.14743789433391774,1.1588613107411743
+ACC_Big12_Pac12,portal_in_count,Transfer portal,Own team,0.03457122229616911,1.035175753344744,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,portal_out_count,Transfer portal,Own team,0.036750303198560375,1.037433944556583,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,portal_net_count,Transfer portal,Own team,-0.02160815813068675,0.9786236256428875,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,portal_in_rating_sum,Transfer portal,Own team,0.04958374360452285,1.0508335891226905,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,portal_out_rating_sum,Transfer portal,Own team,0.05978084433028973,1.0616038645436,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,portal_net_rating,Transfer portal,Own team,0.002722629249734344,1.0027263389707177,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,portal_in_avg_stars,Transfer portal,Own team,-0.003621118458986928,0.9963854298839669,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ooc_games,OOC schedule composition,Schedule composition,-0.036111259988430795,0.9645329735855462,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ooc_fcs_games,OOC schedule composition,Schedule composition,-0.02090845156234668,0.9793086146393857,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ooc_road_neutral_games,OOC schedule composition,Schedule composition,-0.03871803514414081,0.9620219272816379,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,ooc_preseason_ranked_opps,OOC schedule composition,Schedule composition,-0.06409711429003581,0.9379139102642563,-0.10461902398672608,0.9006675899796077,-0.08634572946135811,0.917277046694023
+ACC_Big12_Pac12,sos_prev_ap_final_rank,SOS: Last-season results,Opponents (SOS),-0.0006686098561056985,0.9993316136136566,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_prev_ap_ranked,SOS: Last-season results,Opponents (SOS),0.00032439380610067213,1.0003244464274612,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_prev_cfp_top25,SOS: Last-season results,Opponents (SOS),0.023982984141834297,1.0242728888601371,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_prev_win_pct,SOS: Last-season results,Opponents (SOS),-0.010864710397201641,0.989194097399558,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_ap_top25_last3,SOS: Last-season results,Opponents (SOS),-0.07513970888454609,0.9276138813746256,-0.11066900576763095,0.895235017522143,-0.08256205979797486,0.9207542942581767
+ACC_Big12_Pac12,sos_prev_sp_overall,SOS: Last-season ratings (SP+/Elo),Opponents (SOS),-0.03875500606227198,0.9619863611051852,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_prev_sp_off,SOS: Last-season ratings (SP+/Elo),Opponents (SOS),-0.07520944687266981,0.9275491937044031,-0.13701932193877714,0.8719533781395531,-0.11393549516167897,0.8923155126939196
+ACC_Big12_Pac12,sos_prev_sp_def,SOS: Last-season ratings (SP+/Elo),Opponents (SOS),-0.022221181258299208,0.9780238905716566,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_prev_elo,SOS: Last-season ratings (SP+/Elo),Opponents (SOS),-0.03909636168824344,0.9616580376894248,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_pre_ap_rank,SOS: Preseason polls,Opponents (SOS),0.023487176582528534,1.0237651724942554,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_pre_ap_points,SOS: Preseason polls,Opponents (SOS),-0.016533142216568368,0.9836027800741141,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_pre_coaches_rank,SOS: Preseason polls,Opponents (SOS),0.026592657643228896,1.0269493975643063,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_talent_composite,SOS: Recruiting & talent,Opponents (SOS),0.010089281373550526,1.0101403497761976,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_recruit_points_cur,SOS: Recruiting & talent,Opponents (SOS),-0.005131939111234295,0.994881206790683,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_recruit_rank_cur,SOS: Recruiting & talent,Opponents (SOS),0.013019781239165149,1.013104907632075,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_recruit_points_prev3,SOS: Recruiting & talent,Opponents (SOS),0.008168676784714498,1.0082021314563443,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_ret_pct_ppa,SOS: Returning production,Opponents (SOS),0.002569570130405958,1.0025728743052305,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_ret_pct_pass_ppa,SOS: Returning production,Opponents (SOS),0.06076894316957887,1.0626533525034698,0.026069518384763308,1.026412300518507,0.017929991105725376,1.0180916984207005
+ACC_Big12_Pac12,sos_ret_pct_rush_ppa,SOS: Returning production,Opponents (SOS),-0.02584191361318884,0.9744891308982035,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_ret_pct_rec_ppa,SOS: Returning production,Opponents (SOS),0.031355699216065035,1.0318524677321446,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_ret_usage,SOS: Returning production,Opponents (SOS),-0.002145031732582331,0.9978572672039269,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_ret_pass_usage,SOS: Returning production,Opponents (SOS),0.03382426230968015,1.034402807193874,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_ret_rush_usage,SOS: Returning production,Opponents (SOS),-0.07488438410809946,0.9278507544200082,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_ret_rec_usage,SOS: Returning production,Opponents (SOS),0.051577970357156645,1.0529312805196371,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_portal_in_count,SOS: Transfer portal,Opponents (SOS),-0.005490540463166694,0.9945245050056095,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_portal_out_count,SOS: Transfer portal,Opponents (SOS),-0.009219330418580307,0.990823037307446,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_portal_net_count,SOS: Transfer portal,Opponents (SOS),0.012706946768764285,1.012788023063628,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_portal_in_rating_sum,SOS: Transfer portal,Opponents (SOS),-0.01705174192484095,0.983092816204298,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_portal_out_rating_sum,SOS: Transfer portal,Opponents (SOS),-0.03205043783147223,0.9684577339393384,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_portal_net_rating,SOS: Transfer portal,Opponents (SOS),0.02713445842655224,1.027505950309082,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_portal_in_avg_stars,SOS: Transfer portal,Opponents (SOS),0.01723163052249703,1.0173809515161092,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,sos_new_head_coach,SOS: Coaching,Opponents (SOS),0.1038432602824853,1.109426550082978,0.10998936135895529,1.1162661948403438,0.0847505814985464,1.088445554380621
+ACC_Big12_Pac12,prev_ap_ranked,Last-season results,Own team,-0.022383182804441588,0.9901623659042682,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,prev_cfp_top25,Last-season results,Own team,0.01344328370306766,1.00609153492903,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,portal_data_available,Transfer portal,Own team,0.003800719576405677,1.0018948272642014,0.0,1.0,0.0,1.0
+ACC_Big12_Pac12,new_head_coach,Coaching,Own team,-0.05290485426716666,0.9806528458590077,0.0,1.0,0.0,1.0

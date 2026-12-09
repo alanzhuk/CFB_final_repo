@@ -1,0 +1,19 @@
+model_group,level,group,n_features,logit_variance_share
+Other_FBS,group,Last-season ratings (SP+/Elo),4,0.4296319409612514
+Other_FBS,group,Recruiting & talent,4,0.2569985029780166
+Other_FBS,group,Preseason polls,3,0.07743073836090245
+Other_FBS,group,SOS: Returning production,8,0.05645361183061482
+Other_FBS,group,OOC schedule composition,4,0.05421364662060935
+Other_FBS,group,Returning production,8,0.03854700000694309
+Other_FBS,group,Transfer portal,8,0.034579867611220866
+Other_FBS,group,Last-season results,5,0.02812295333285852
+Other_FBS,group,SOS: Recruiting & talent,4,0.015480679438991583
+Other_FBS,group,SOS: Last-season results,5,0.007550866784202976
+Other_FBS,group,Coaching,1,0.0020168339046399927
+Other_FBS,group,SOS: Preseason polls,3,0.0004278301866502079
+Other_FBS,group,SOS: Coaching,1,2.550442572992463e-05
+Other_FBS,group,SOS: Last-season ratings (SP+/Elo),4,-0.0004630006275365398
+Other_FBS,group,SOS: Transfer portal,7,-0.0010169758150951093
+Other_FBS,meta_group,Own team,33,0.8673278371558328
+Other_FBS,meta_group,Opponents (SOS),32,0.07845851622355789
+Other_FBS,meta_group,Schedule composition,4,0.05421364662060935

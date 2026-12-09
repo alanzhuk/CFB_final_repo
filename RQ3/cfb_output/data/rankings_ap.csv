@@ -1,0 +1,5279 @@
+season,season_type,week,team,rank,first_place_votes,points
+2014,postseason,1,Memphis,25,0,94
+2014,postseason,1,Georgia,9,0,925
+2014,postseason,1,Kansas State,18,0,509
+2014,postseason,1,Baylor,7,0,1098
+2014,postseason,1,TCU,3,0,1349
+2014,postseason,1,Oregon,2,0,1402
+2014,postseason,1,USC,20,0,315
+2014,postseason,1,Auburn,22,0,216
+2014,postseason,1,UCLA,10,0,908
+2014,postseason,1,Utah,21,0,302
+2014,postseason,1,Arizona State,12,0,756
+2014,postseason,1,Arizona,19,0,499
+2014,postseason,1,Alabama,4,0,1297
+2014,postseason,1,Ole Miss,17,0,543
+2014,postseason,1,Mississippi State,11,0,767
+2014,postseason,1,Marshall,23,0,161
+2014,postseason,1,Missouri,14,0,710
+2014,postseason,1,Ohio State,1,59,1475
+2014,postseason,1,Michigan State,5,0,1212
+2014,postseason,1,Wisconsin,13,0,724
+2014,postseason,1,Florida State,5,0,1212
+2014,postseason,1,Clemson,15,0,683
+2014,postseason,1,Georgia Tech,8,0,1071
+2014,postseason,1,Louisville,24,0,116
+2014,postseason,1,Boise State,16,0,653
+2014,regular,10,East Carolina,21,0,366
+2014,regular,10,Georgia,9,0,1074
+2014,regular,10,Kansas State,11,0,930
+2014,regular,10,Baylor,12,0,839
+2014,regular,10,TCU,10,0,1030
+2014,regular,10,West Virginia,20,0,379
+2014,regular,10,Oregon,5,0,1199
+2014,regular,10,Auburn,4,0,1267
+2014,regular,10,LSU,16,0,574
+2014,regular,10,UCLA,25,0,106
+2014,regular,10,Utah,18,0,524
+2014,regular,10,Arizona State,15,0,667
+2014,regular,10,Arizona,14,0,669
+2014,regular,10,Alabama,3,0,1290
+2014,regular,10,Ole Miss,7,0,1095
+2014,regular,10,Mississippi State,1,46,1486
+2014,regular,10,Marshall,23,0,184
+2014,regular,10,Ohio State,13,0,676
+2014,regular,10,Michigan State,8,0,1086
+2014,regular,10,Nebraska,17,0,535
+2014,regular,10,Oklahoma,19,0,430
+2014,regular,10,Notre Dame,6,0,1161
+2014,regular,10,Florida State,2,14,1453
+2014,regular,10,Clemson,22,0,265
+2014,regular,10,Duke,24,0,121
+2014,regular,9,East Carolina,18,0,445
+2014,regular,9,Georgia,9,0,1055
+2014,regular,9,Kansas State,11,0,905
+2014,regular,9,Baylor,12,0,858
+2014,regular,9,TCU,10,0,962
+2014,regular,9,West Virginia,22,0,272
+2014,regular,9,Oregon,6,0,1142
+2014,regular,9,USC,20,0,356
+2014,regular,9,Auburn,5,0,1231
+2014,regular,9,LSU,24,0,177
+2014,regular,9,UCLA,25,0,118
+2014,regular,9,Utah,19,0,437
+2014,regular,9,Arizona State,14,0,643
+2014,regular,9,Arizona,15,0,639
+2014,regular,9,Alabama,4,0,1235
+2014,regular,9,Ole Miss,3,3,1404
+2014,regular,9,Mississippi State,1,43,1480
+2014,regular,9,Marshall,23,0,184
+2014,regular,9,Ohio State,13,0,753
+2014,regular,9,Michigan State,8,0,1066
+2014,regular,9,Nebraska,16,0,537
+2014,regular,9,Oklahoma,17,0,461
+2014,regular,9,Notre Dame,7,0,1133
+2014,regular,9,Florida State,2,14,1433
+2014,regular,9,Clemson,21,0,283
+2014,regular,8,East Carolina,18,0,449
+2014,regular,8,Georgia,10,0,981
+2014,regular,8,Oklahoma State,15,0,620
+2014,regular,8,Kansas State,14,0,626
+2014,regular,8,Baylor,4,0,1317
+2014,regular,8,TCU,12,0,917
+2014,regular,8,Oregon,9,0,1014
+2014,regular,8,Stanford,23,0,223
+2014,regular,8,USC,22,0,258
+2014,regular,8,Auburn,6,0,1144
+2014,regular,8,Utah,20,0,305
+2014,regular,8,Arizona State,17,0,459
+2014,regular,8,Arizona,16,0,590
+2014,regular,8,Alabama,7,0,1068
+2014,regular,8,Ole Miss,3,3,1413
+2014,regular,8,Mississippi State,1,45,1480
+2014,regular,8,Marshall,25,0,148
+2014,regular,8,Texas A&M,21,0,264
+2014,regular,8,Ohio State,13,0,648
+2014,regular,8,Michigan State,8,0,1015
+2014,regular,8,Nebraska,19,0,402
+2014,regular,8,Oklahoma,11,0,935
+2014,regular,8,Notre Dame,5,0,1228
+2014,regular,8,Florida State,2,12,1415
+2014,regular,8,Clemson,24,0,188
+2014,regular,7,East Carolina,19,0,344
+2014,regular,7,Georgia,13,0,854
+2014,regular,7,Oklahoma State,16,0,527
+2014,regular,7,Kansas State,17,0,486
+2014,regular,7,Baylor,5,0,1258
+2014,regular,7,TCU,9,0,979
+2014,regular,7,Oregon,12,0,888
+2014,regular,7,Stanford,25,0,143
+2014,regular,7,Auburn,2,23,1459
+2014,regular,7,UCLA,18,0,460
+2014,regular,7,Utah,24,0,206
+2014,regular,7,Arizona State,20,0,325
+2014,regular,7,Arizona,10,0,951
+2014,regular,7,Alabama,7,0,1060
+2014,regular,7,Ole Miss,3,0,1320
+2014,regular,7,Mississippi State,3,2,1320
+2014,regular,7,Missouri,23,0,212
+2014,regular,7,Texas A&M,14,0,731
+2014,regular,7,Ohio State,15,0,534
+2014,regular,7,Michigan State,8,0,981
+2014,regular,7,Nebraska,21,0,283
+2014,regular,7,Oklahoma,11,0,904
+2014,regular,7,Notre Dame,6,0,1186
+2014,regular,7,Florida State,1,35,1461
+2014,regular,7,Georgia Tech,22,0,235
+2014,regular,6,East Carolina,22,0,237
+2014,regular,6,Georgia,13,0,788
+2014,regular,6,Oklahoma State,21,0,246
+2014,regular,6,Kansas State,23,0,216
+2014,regular,6,Baylor,7,0,1149
+2014,regular,6,TCU,25,0,109
+2014,regular,6,Oregon,2,13,1405
+2014,regular,6,Stanford,14,0,643
+2014,regular,6,USC,16,0,560
+2014,regular,6,BYU,18,0,450
+2014,regular,6,Auburn,5,0,1272
+2014,regular,6,LSU,15,0,636
+2014,regular,6,UCLA,8,0,975
+2014,regular,6,Alabama,3,13,1387
+2014,regular,6,Ole Miss,11,0,906
+2014,regular,6,Mississippi State,12,0,848
+2014,regular,6,Missouri,24,0,145
+2014,regular,6,Texas A&M,6,0,1206
+2014,regular,6,Ohio State,20,0,298
+2014,regular,6,Michigan State,10,0,944
+2014,regular,6,Wisconsin,17,0,502
+2014,regular,6,Nebraska,19,0,445
+2014,regular,6,Oklahoma,4,7,1357
+2014,regular,6,Notre Dame,9,0,972
+2014,regular,6,Florida State,1,27,1416
+2014,regular,5,East Carolina,23,0,180
+2014,regular,5,Georgia,12,0,789
+2014,regular,5,South Carolina,13,0,764
+2014,regular,5,Oklahoma State,24,0,132
+2014,regular,5,Kansas State,25,0,131
+2014,regular,5,Baylor,7,0,1143
+2014,regular,5,Oregon,2,12,1400
+2014,regular,5,Stanford,16,0,564
+2014,regular,5,USC,18,0,459
+2014,regular,5,BYU,20,0,376
+2014,regular,5,Auburn,5,0,1268
+2014,regular,5,LSU,17,0,541
+2014,regular,5,UCLA,11,0,806
+2014,regular,5,Arizona State,15,0,702
+2014,regular,5,Alabama,3,6,1377
+2014,regular,5,Ole Miss,10,0,889
+2014,regular,5,Mississippi State,14,0,706
+2014,regular,5,Texas A&M,6,4,1232
+2014,regular,5,Ohio State,22,0,196
+2014,regular,5,Michigan State,9,0,905
+2014,regular,5,Wisconsin,19,0,451
+2014,regular,5,Nebraska,21,0,296
+2014,regular,5,Oklahoma,4,4,1343
+2014,regular,5,Notre Dame,8,0,967
+2014,regular,5,Florida State,1,34,1439
+2014,regular,16,Georgia,13,0,745
+2014,regular,16,Kansas State,11,0,875
+2014,regular,16,Baylor,4,0,1265
+2014,regular,16,TCU,6,0,1257
+2014,regular,16,Oregon,3,8,1426
+2014,regular,16,USC,24,0,112
+2014,regular,16,Auburn,19,0,450
+2014,regular,16,LSU,22,0,221
+2014,regular,16,UCLA,14,0,663
+2014,regular,16,Utah,23,0,134
+2014,regular,16,Arizona State,15,0,602
+2014,regular,16,Arizona,12,0,819
+2014,regular,16,Alabama,1,27,1452
+2014,regular,16,Ole Miss,9,0,976
+2014,regular,16,Mississippi State,8,0,1070
+2014,regular,16,Missouri,16,0,599
+2014,regular,16,Ohio State,5,0,1262
+2014,regular,16,Michigan State,7,0,1105
+2014,regular,16,Wisconsin,17,0,542
+2014,regular,16,Nebraska,25,0,79
+2014,regular,16,Florida State,2,25,1436
+2014,regular,16,Clemson,18,0,509
+2014,regular,16,Georgia Tech,10,0,876
+2014,regular,16,Louisville,20,0,406
+2014,regular,16,Boise State,21,0,368
+2014,regular,15,Georgia,15,0,606
+2014,regular,15,Kansas State,9,0,995
+2014,regular,15,Baylor,5,0,1243
+2014,regular,15,TCU,4,0,1274
+2014,regular,15,Oregon,3,5,1391
+2014,regular,15,Auburn,20,0,358
+2014,regular,15,LSU,23,0,145
+2014,regular,15,UCLA,16,0,512
+2014,regular,15,Utah,24,0,79
+2014,regular,15,Arizona State,17,0,495
+2014,regular,15,Arizona,8,0,1027
+2014,regular,15,Alabama,1,25,1426
+2014,regular,15,Ole Miss,13,0,753
+2014,regular,15,Mississippi State,10,0,944
+2014,regular,15,Missouri,14,0,740
+2014,regular,15,Ohio State,6,0,1192
+2014,regular,15,Michigan State,7,0,1048
+2014,regular,15,Wisconsin,11,0,910
+2014,regular,15,Nebraska,25,0,64
+2014,regular,15,Oklahoma,18,0,485
+2014,regular,15,Florida State,2,29,1423
+2014,regular,15,Clemson,19,0,418
+2014,regular,15,Georgia Tech,12,0,823
+2014,regular,15,Louisville,21,0,346
+2014,regular,15,Boise State,22,0,265
+2014,regular,14,Georgia,8,0,1002
+2014,regular,14,Kansas State,11,0,898
+2014,regular,14,Baylor,5,0,1234
+2014,regular,14,TCU,6,0,1233
+2014,regular,14,Oregon,3,2,1393
+2014,regular,14,Auburn,15,0,597
+2014,regular,14,UCLA,9,0,998
+2014,regular,14,Arizona State,13,0,790
+2014,regular,14,Arizona,12,0,807
+2014,regular,14,Alabama,2,21,1445
+2014,regular,14,Ole Miss,18,0,398
+2014,regular,14,Mississippi State,4,0,1301
+2014,regular,14,Marshall,19,0,384
+2014,regular,14,Missouri,17,0,525
+2014,regular,14,Ohio State,7,0,1163
+2014,regular,14,Michigan State,10,0,971
+2014,regular,14,Wisconsin,14,0,764
+2014,regular,14,Minnesota,22,0,232
+2014,regular,14,Oklahoma,20,0,363
+2014,regular,14,Florida State,1,37,1458
+2014,regular,14,Clemson,23,0,198
+2014,regular,14,Georgia Tech,16,0,581
+2014,regular,14,Louisville,24,0,191
+2014,regular,14,Boise State,25,0,96
+2014,regular,14,Colorado State,21,0,346
+2014,regular,13,Georgia,9,0,948
+2014,regular,13,Kansas State,12,0,868
+2014,regular,13,Baylor,6,0,1232
+2014,regular,13,TCU,5,0,1237
+2014,regular,13,Oregon,3,1,1385
+2014,regular,13,USC,24,0,195
+2014,regular,13,Auburn,16,0,531
+2014,regular,13,UCLA,11,0,876
+2014,regular,13,Utah,20,0,349
+2014,regular,13,Arizona State,13,0,720
+2014,regular,13,Arizona,15,0,695
+2014,regular,13,Alabama,2,16,1439
+2014,regular,13,Ole Miss,8,0,1064
+2014,regular,13,Mississippi State,4,0,1289
+2014,regular,13,Marshall,18,0,383
+2014,regular,13,Missouri,19,0,376
+2014,regular,13,Ohio State,7,0,1167
+2014,regular,13,Michigan State,10,0,941
+2014,regular,13,Wisconsin,14,0,707
+2014,regular,13,Nebraska,21,0,291
+2014,regular,13,Oklahoma,23,0,206
+2014,regular,13,Florida State,1,43,1476
+2014,regular,13,Georgia Tech,17,0,523
+2014,regular,13,Duke,25,0,85
+2014,regular,13,Colorado State,22,0,281
+2014,regular,12,Georgia,16,0,622
+2014,regular,12,Kansas State,13,0,742
+2014,regular,12,Baylor,6,0,1193
+2014,regular,12,TCU,5,0,1273
+2014,regular,12,Oregon,3,0,1334
+2014,regular,12,Auburn,9,0,981
+2014,regular,12,LSU,20,0,429
+2014,regular,12,UCLA,14,0,691
+2014,regular,12,Utah,25,0,87
+2014,regular,12,Arizona State,7,0,1142
+2014,regular,12,Arizona,17,0,471
+2014,regular,12,Alabama,4,0,1326
+2014,regular,12,Ole Miss,10,0,948
+2014,regular,12,Mississippi State,1,48,1488
+2014,regular,12,Marshall,21,0,297
+2014,regular,12,Ohio State,8,0,1086
+2014,regular,12,Michigan State,12,0,782
+2014,regular,12,Wisconsin,22,0,225
+2014,regular,12,Nebraska,11,0,830
+2014,regular,12,Notre Dame,15,0,630
+2014,regular,12,Florida State,2,12,1446
+2014,regular,12,Clemson,18,0,457
+2014,regular,12,Georgia Tech,24,0,127
+2014,regular,12,Duke,19,0,431
+2014,regular,12,Colorado State,23,0,128
+2014,regular,11,Georgia,17,0,465
+2014,regular,11,Kansas State,9,0,1049
+2014,regular,11,Baylor,10,0,961
+2014,regular,11,TCU,6,0,1148
+2014,regular,11,West Virginia,24,0,159
+2014,regular,11,Oregon,5,0,1275
+2014,regular,11,Auburn,3,0,1345
+2014,regular,11,LSU,14,0,717
+2014,regular,11,UCLA,18,0,464
+2014,regular,11,Utah,20,0,327
+2014,regular,11,Arizona State,11,0,831
+2014,regular,11,Arizona,21,0,325
+2014,regular,11,Alabama,4,0,1281
+2014,regular,11,Ole Miss,12,0,828
+2014,regular,11,Mississippi State,1,45,1484
+2014,regular,11,Marshall,23,0,238
+2014,regular,11,Ohio State,13,0,780
+2014,regular,11,Michigan State,7,0,1120
+2014,regular,11,Wisconsin,25,0,83
+2014,regular,11,Nebraska,15,0,680
+2014,regular,11,Oklahoma,16,0,574
+2014,regular,11,Notre Dame,8,0,1096
+2014,regular,11,Florida State,2,15,1452
+2014,regular,11,Clemson,19,0,341
+2014,regular,11,Duke,22,0,288
+2014,regular,4,Georgia,13,0,729
+2014,regular,4,South Carolina,14,0,718
+2014,regular,4,Oklahoma State,25,0,126
+2014,regular,4,Kansas State,20,0,326
+2014,regular,4,Baylor,7,0,1134
+2014,regular,4,Oregon,2,17,1424
+2014,regular,4,Stanford,16,0,560
+2014,regular,4,USC,17,0,459
+2014,regular,4,BYU,21,0,246
+2014,regular,4,Auburn,5,0,1252
+2014,regular,4,LSU,8,0,1114
+2014,regular,4,UCLA,12,0,807
+2014,regular,4,Arizona State,15,0,680
+2014,regular,4,Alabama,3,1,1346
+2014,regular,4,Ole Miss,10,0,840
+2014,regular,4,Missouri,18,0,446
+2014,regular,4,Texas A&M,6,3,1195
+2014,regular,4,Ohio State,23,0,204
+2014,regular,4,Michigan State,11,0,832
+2014,regular,4,Wisconsin,19,0,414
+2014,regular,4,Nebraska,24,0,172
+2014,regular,4,Oklahoma,4,2,1325
+2014,regular,4,Notre Dame,9,0,917
+2014,regular,4,Florida State,1,37,1466
+2014,regular,4,Clemson,22,0,209
+2014,regular,3,Georgia,6,1,1201
+2014,regular,3,South Carolina,24,0,199
+2014,regular,3,Kansas State,19,0,285
+2014,regular,3,Baylor,8,0,1043
+2014,regular,3,Oregon,2,16,1415
+2014,regular,3,Stanford,15,0,592
+2014,regular,3,USC,9,0,1039
+2014,regular,3,BYU,25,0,179
+2014,regular,3,Auburn,5,0,1236
+2014,regular,3,LSU,10,0,1029
+2014,regular,3,UCLA,12,0,779
+2014,regular,3,Arizona State,16,0,570
+2014,regular,3,Alabama,3,1,1334
+2014,regular,3,Ole Miss,14,0,703
+2014,regular,3,Missouri,20,0,237
+2014,regular,3,Texas A&M,7,2,1101
+2014,regular,3,Ohio State,22,0,222
+2014,regular,3,Michigan State,13,0,751
+2014,regular,3,Wisconsin,18,0,391
+2014,regular,3,Oklahoma,4,2,1303
+2014,regular,3,Notre Dame,11,0,815
+2014,regular,3,Florida State,1,38,1463
+2014,regular,3,Clemson,23,0,206
+2014,regular,3,Virginia Tech,17,0,532
+2014,regular,3,Louisville,21,0,234
+2014,regular,2,Georgia,6,2,1114
+2014,regular,2,South Carolina,21,0,196
+2014,regular,2,Kansas State,20,0,325
+2014,regular,2,Baylor,10,0,962
+2014,regular,2,Oregon,3,5,1314
+2014,regular,2,Stanford,13,0,886
+2014,regular,2,USC,14,0,729
+2014,regular,2,Auburn,5,0,1186
+2014,regular,2,LSU,12,1,926
+2014,regular,2,UCLA,11,0,944
+2014,regular,2,Arizona State,17,0,431
+2014,regular,2,Alabama,2,1,1317
+2014,regular,2,Ole Miss,15,0,525
+2014,regular,2,Missouri,24,0,147
+2014,regular,2,Texas A&M,9,2,978
+2014,regular,2,Ohio State,8,0,982
+2014,regular,2,Michigan State,7,0,1093
+2014,regular,2,Wisconsin,18,0,364
+2014,regular,2,Nebraska,19,0,352
+2014,regular,2,Oklahoma,4,2,1283
+2014,regular,2,Notre Dame,16,0,519
+2014,regular,2,Florida State,1,49,1456
+2014,regular,2,Clemson,23,0,164
+2014,regular,2,North Carolina,21,0,196
+2014,regular,2,Louisville,25,0,141
+2014,regular,1,Georgia,12,0,843
+2014,regular,1,South Carolina,9,0,1015
+2014,regular,1,Kansas State,20,0,242
+2014,regular,1,Baylor,10,0,966
+2014,regular,1,Oregon,3,1,1334
+2014,regular,1,Stanford,11,0,885
+2014,regular,1,Washington,25,0,130
+2014,regular,1,USC,15,0,626
+2014,regular,1,Auburn,6,0,1198
+2014,regular,1,LSU,13,0,776
+2014,regular,1,UCLA,7,0,1106
+2014,regular,1,Arizona State,19,0,357
+2014,regular,1,Alabama,2,1,1361
+2014,regular,1,Ole Miss,18,0,424
+2014,regular,1,Missouri,24,0,134
+2014,regular,1,Texas A&M,21,0,238
+2014,regular,1,Ohio State,5,0,1207
+2014,regular,1,Michigan State,8,0,1080
+2014,regular,1,Wisconsin,14,0,637
+2014,regular,1,Nebraska,22,0,226
+2014,regular,1,Oklahoma,4,1,1324
+2014,regular,1,Notre Dame,17,0,445
+2014,regular,1,Florida State,1,57,1496
+2014,regular,1,Clemson,16,0,536
+2014,regular,1,North Carolina,23,0,194
+2015,postseason,1,Florida,25,0,126
+2015,postseason,1,Tennessee,22,0,260
+2015,postseason,1,Oklahoma State,20,0,372
+2015,postseason,1,Baylor,13,0,820
+2015,postseason,1,TCU,7,0,1098
+2015,postseason,1,Oregon,19,0,391
+2015,postseason,1,Stanford,3,0,1360
+2015,postseason,1,LSU,16,0,546
+2015,postseason,1,Utah,17,0,499
+2015,postseason,1,Western Kentucky,24,0,128
+2015,postseason,1,Alabama,1,61,1525
+2015,postseason,1,Ole Miss,10,0,975
+2015,postseason,1,Ohio State,4,0,1342
+2015,postseason,1,Michigan State,6,0,1227
+2015,postseason,1,Michigan,12,0,911
+2015,postseason,1,Wisconsin,21,0,332
+2015,postseason,1,Iowa,9,0,981
+2015,postseason,1,Northwestern,23,0,203
+2015,postseason,1,Oklahoma,5,0,1270
+2015,postseason,1,Notre Dame,11,0,953
+2015,postseason,1,Houston,8,0,1050
+2015,postseason,1,Navy,18,0,465
+2015,postseason,1,Florida State,14,0,630
+2015,postseason,1,Clemson,2,0,1464
+2015,postseason,1,North Carolina,15,0,563
+2015,regular,15,Florida,19,0,420
+2015,regular,15,Oklahoma State,13,0,767
+2015,regular,15,Baylor,18,0,426
+2015,regular,15,TCU,11,0,936
+2015,regular,15,Oregon,15,0,685
+2015,regular,15,Stanford,5,0,1221
+2015,regular,15,LSU,22,0,270
+2015,regular,15,Utah,20,0,323
+2015,regular,15,Western Kentucky,25,0,70
+2015,regular,15,Alabama,2,9,1465
+2015,regular,15,Ole Miss,16,0,656
+2015,regular,15,Ohio State,7,0,1208
+2015,regular,15,Michigan State,3,1,1382
+2015,regular,15,Michigan,17,0,578
+2015,regular,15,Wisconsin,23,0,197
+2015,regular,15,Iowa,6,0,1214
+2015,regular,15,Northwestern,12,0,776
+2015,regular,15,Oklahoma,4,0,1376
+2015,regular,15,Notre Dame,8,0,1070
+2015,regular,15,Temple,24,0,94
+2015,regular,15,Houston,14,0,710
+2015,regular,15,Navy,21,0,271
+2015,regular,15,Florida State,9,0,972
+2015,regular,15,Clemson,1,51,1510
+2015,regular,15,North Carolina,10,0,949
+2015,regular,9,Florida,11,0,867
+2015,regular,9,Oklahoma State,12,0,864
+2015,regular,9,Baylor,2,7,1417
+2015,regular,9,TCU,5,3,1327
+2015,regular,9,Stanford,8,0,1062
+2015,regular,9,LSU,4,5,1344
+2015,regular,9,Toledo,20,0,365
+2015,regular,9,UCLA,24,0,110
+2015,regular,9,Utah,13,0,838
+2015,regular,9,Alabama,7,1,1163
+2015,regular,9,Ole Miss,19,0,368
+2015,regular,9,Mississippi State,25,0,103
+2015,regular,9,Ohio State,1,39,1466
+2015,regular,9,Michigan State,6,0,1250
+2015,regular,9,Michigan,15,0,666
+2015,regular,9,Iowa,10,0,934
+2015,regular,9,Oklahoma,14,0,697
+2015,regular,9,Notre Dame,9,0,997
+2015,regular,9,Temple,21,0,307
+2015,regular,9,Houston,18,0,411
+2015,regular,9,Memphis,16,0,660
+2015,regular,9,Florida State,17,0,571
+2015,regular,9,Clemson,3,6,1378
+2015,regular,9,Duke,22,0,274
+2015,regular,9,Pittsburgh,23,0,161
+2015,regular,8,Florida,13,0,785
+2015,regular,8,Oklahoma State,14,0,735
+2015,regular,8,Baylor,2,12,1416
+2015,regular,8,TCU,4,3,1338
+2015,regular,8,Stanford,10,0,917
+2015,regular,8,California,20,0,336
+2015,regular,8,LSU,5,1,1306
+2015,regular,8,Toledo,19,0,345
+2015,regular,8,Utah,3,16,1362
+2015,regular,8,Alabama,8,0,1133
+2015,regular,8,Ole Miss,24,0,157
+2015,regular,8,Texas A&M,15,0,614
+2015,regular,8,Ohio State,1,28,1428
+2015,regular,8,Michigan State,7,0,1202
+2015,regular,8,Michigan,15,0,614
+2015,regular,8,Iowa,12,0,820
+2015,regular,8,Oklahoma,17,0,565
+2015,regular,8,Notre Dame,11,0,898
+2015,regular,8,Temple,22,0,216
+2015,regular,8,Houston,21,0,317
+2015,regular,8,Memphis,18,0,553
+2015,regular,8,Florida State,9,0,1041
+2015,regular,8,Clemson,6,1,1252
+2015,regular,8,Duke,23,0,210
+2015,regular,8,Pittsburgh,25,0,73
+2015,regular,6,Georgia,19,0,441
+2015,regular,6,Florida,11,0,935
+2015,regular,6,Oklahoma State,21,0,332
+2015,regular,6,Baylor,3,10,1364
+2015,regular,6,TCU,2,5,1371
+2015,regular,6,Stanford,16,0,617
+2015,regular,6,California,23,0,233
+2015,regular,6,USC,17,0,498
+2015,regular,6,LSU,7,0,1212
+2015,regular,6,Toledo,24,0,87
+2015,regular,6,UCLA,20,0,415
+2015,regular,6,Utah,5,7,1254
+2015,regular,6,Alabama,8,0,1026
+2015,regular,6,Ole Miss,14,0,731
+2015,regular,6,Texas A&M,9,1,1009
+2015,regular,6,Ohio State,1,38,1444
+2015,regular,6,Michigan State,4,0,1291
+2015,regular,6,Michigan,18,0,452
+2015,regular,6,Iowa,22,0,254
+2015,regular,6,Northwestern,13,0,753
+2015,regular,6,Oklahoma,10,0,976
+2015,regular,6,Notre Dame,15,0,721
+2015,regular,6,Florida State,12,0,922
+2015,regular,6,Clemson,6,0,1217
+2015,regular,6,Boise State,25,0,65
+2015,regular,5,Georgia,8,0,1147
+2015,regular,5,Florida,25,0,140
+2015,regular,5,Oklahoma State,20,0,281
+2015,regular,5,Baylor,5,0,1196
+2015,regular,5,TCU,4,0,1254
+2015,regular,5,West Virginia,23,0,179
+2015,regular,5,Stanford,18,0,486
+2015,regular,5,California,24,0,149
+2015,regular,5,USC,17,0,509
+2015,regular,5,LSU,9,0,1075
+2015,regular,5,UCLA,7,0,1156
+2015,regular,5,Utah,10,1,1034
+2015,regular,5,Alabama,13,0,850
+2015,regular,5,Ole Miss,3,10,1349
+2015,regular,5,Mississippi State,21,0,211
+2015,regular,5,Texas A&M,14,0,776
+2015,regular,5,Ohio State,1,45,1482
+2015,regular,5,Michigan State,2,5,1397
+2015,regular,5,Michigan,22,0,209
+2015,regular,5,Wisconsin,19,0,309
+2015,regular,5,Northwestern,16,0,566
+2015,regular,5,Oklahoma,15,0,747
+2015,regular,5,Notre Dame,6,0,1163
+2015,regular,5,Florida State,11,0,888
+2015,regular,5,Clemson,12,0,853
+2015,regular,4,Georgia,7,0,1162
+2015,regular,4,Oklahoma State,24,0,149
+2015,regular,4,Baylor,5,0,1213
+2015,regular,4,TCU,3,0,1345
+2015,regular,4,Oregon,13,0,855
+2015,regular,4,Stanford,21,0,288
+2015,regular,4,USC,19,0,367
+2015,regular,4,BYU,22,0,174
+2015,regular,4,LSU,8,1,1088
+2015,regular,4,UCLA,9,0,981
+2015,regular,4,Utah,18,0,439
+2015,regular,4,Arizona,16,0,488
+2015,regular,4,Alabama,12,0,882
+2015,regular,4,Ole Miss,3,11,1345
+2015,regular,4,Missouri,25,0,135
+2015,regular,4,Texas A&M,14,0,798
+2015,regular,4,Ohio State,1,42,1490
+2015,regular,4,Michigan State,2,7,1415
+2015,regular,4,Wisconsin,22,0,174
+2015,regular,4,Northwestern,17,0,469
+2015,regular,4,Oklahoma,15,0,782
+2015,regular,4,Notre Dame,6,0,1183
+2015,regular,4,Florida State,10,0,953
+2015,regular,4,Clemson,11,0,903
+2015,regular,4,Georgia Tech,20,0,352
+2015,regular,3,Georgia,7,0,1031
+2015,regular,3,Oklahoma State,25,0,48
+2015,regular,3,Baylor,5,0,1240
+2015,regular,3,TCU,3,0,1366
+2015,regular,3,Oregon,12,0,833
+2015,regular,3,USC,6,0,1146
+2015,regular,3,BYU,19,0,349
+2015,regular,3,Auburn,18,0,519
+2015,regular,3,LSU,13,0,787
+2015,regular,3,UCLA,10,0,928
+2015,regular,3,Utah,21,0,290
+2015,regular,3,Arizona,20,0,342
+2015,regular,3,Alabama,2,0,1423
+2015,regular,3,Ole Miss,15,0,713
+2015,regular,3,Missouri,22,0,264
+2015,regular,3,Texas A&M,17,0,703
+2015,regular,3,Ohio State,1,59,1523
+2015,regular,3,Michigan State,4,2,1354
+2015,regular,3,Wisconsin,24,0,158
+2015,regular,3,Northwestern,23,0,170
+2015,regular,3,Oklahoma,16,0,705
+2015,regular,3,Notre Dame,8,0,1012
+2015,regular,3,Florida State,9,0,973
+2015,regular,3,Clemson,11,0,926
+2015,regular,3,Georgia Tech,14,0,716
+2015,regular,2,Georgia,10,0,981
+2015,regular,2,Tennessee,23,0,169
+2015,regular,2,Baylor,4,0,1252
+2015,regular,2,TCU,3,0,1365
+2015,regular,2,Oregon,7,0,1081
+2015,regular,2,USC,8,0,1074
+2015,regular,2,Auburn,6,0,1166
+2015,regular,2,LSU,14,0,653
+2015,regular,2,UCLA,13,0,833
+2015,regular,2,Utah,24,0,137
+2015,regular,2,Arizona,22,0,259
+2015,regular,2,Alabama,2,0,1420
+2015,regular,2,Ole Miss,17,0,600
+2015,regular,2,Mississippi State,25,0,104
+2015,regular,2,Arkansas,18,0,480
+2015,regular,2,Missouri,21,0,274
+2015,regular,2,Texas A&M,16,0,629
+2015,regular,2,Ohio State,1,61,1525
+2015,regular,2,Michigan State,5,0,1198
+2015,regular,2,Oklahoma,19,0,469
+2015,regular,2,Notre Dame,9,0,1061
+2015,regular,2,Florida State,11,0,942
+2015,regular,2,Clemson,12,0,862
+2015,regular,2,Georgia Tech,15,0,636
+2015,regular,2,Boise State,20,0,279
+2015,regular,1,Georgia,9,0,991
+2015,regular,1,Tennessee,25,0,114
+2015,regular,1,Baylor,4,0,1263
+2015,regular,1,TCU,2,0,1428
+2015,regular,1,Oregon,7,0,1156
+2015,regular,1,Stanford,21,0,347
+2015,regular,1,USC,8,0,1085
+2015,regular,1,Auburn,6,0,1192
+2015,regular,1,LSU,14,0,675
+2015,regular,1,UCLA,13,0,698
+2015,regular,1,Arizona State,15,0,605
+2015,regular,1,Arizona,22,0,311
+2015,regular,1,Alabama,3,0,1322
+2015,regular,1,Ole Miss,17,0,563
+2015,regular,1,Arkansas,18,0,410
+2015,regular,1,Missouri,24,0,219
+2015,regular,1,Ohio State,1,61,1525
+2015,regular,1,Michigan State,5,0,1256
+2015,regular,1,Wisconsin,20,0,393
+2015,regular,1,Oklahoma,19,0,394
+2015,regular,1,Notre Dame,11,0,873
+2015,regular,1,Florida State,10,0,959
+2015,regular,1,Clemson,12,0,862
+2015,regular,1,Georgia Tech,16,0,588
+2015,regular,1,Boise State,23,0,240
+2015,regular,14,Florida,18,0,566
+2015,regular,14,Oklahoma State,14,0,699
+2015,regular,14,Baylor,12,0,842
+2015,regular,14,TCU,11,0,927
+2015,regular,14,Oregon,15,0,616
+2015,regular,14,Stanford,7,0,1137
+2015,regular,14,USC,24,0,189
+2015,regular,14,LSU,23,0,199
+2015,regular,14,Utah,21,0,244
+2015,regular,14,Alabama,2,8,1469
+2015,regular,14,Ole Miss,16,0,584
+2015,regular,14,Ohio State,6,0,1197
+2015,regular,14,Michigan State,5,0,1318
+2015,regular,14,Michigan,19,0,518
+2015,regular,14,Wisconsin,25,0,124
+2015,regular,14,Iowa,4,0,1345
+2015,regular,14,Northwestern,13,0,711
+2015,regular,14,Oklahoma,3,0,1367
+2015,regular,14,Notre Dame,9,0,1022
+2015,regular,14,Temple,20,0,269
+2015,regular,14,Houston,17,0,571
+2015,regular,14,Navy,22,0,206
+2015,regular,14,Florida State,10,0,951
+2015,regular,14,Clemson,1,53,1511
+2015,regular,14,North Carolina,8,0,1085
+2015,regular,13,Florida,10,0,926
+2015,regular,13,Oklahoma State,9,0,995
+2015,regular,13,Baylor,7,0,1161
+2015,regular,13,TCU,15,0,652
+2015,regular,13,Oregon,18,0,470
+2015,regular,13,Stanford,13,0,816
+2015,regular,13,Washington State,20,0,354
+2015,regular,13,Toledo,24,0,123
+2015,regular,13,UCLA,22,0,230
+2015,regular,13,Alabama,2,6,1469
+2015,regular,13,Ole Miss,19,0,358
+2015,regular,13,Mississippi State,23,0,132
+2015,regular,13,Ohio State,8,0,1051
+2015,regular,13,Michigan State,6,0,1286
+2015,regular,13,Michigan,12,0,855
+2015,regular,13,Iowa,3,0,1325
+2015,regular,13,Northwestern,17,0,593
+2015,regular,13,Oklahoma,5,0,1295
+2015,regular,13,Notre Dame,4,0,1317
+2015,regular,13,Temple,25,0,107
+2015,regular,13,Houston,21,0,275
+2015,regular,13,Navy,16,0,647
+2015,regular,13,Florida State,14,0,680
+2015,regular,13,Clemson,1,55,1518
+2015,regular,13,North Carolina,11,0,900
+2015,regular,12,Florida,8,0,1055
+2015,regular,12,Oklahoma State,4,0,1301
+2015,regular,12,Baylor,10,0,946
+2015,regular,12,TCU,11,0,857
+2015,regular,12,Oregon,23,0,170
+2015,regular,12,Stanford,15,0,668
+2015,regular,12,Washington State,24,0,167
+2015,regular,12,USC,22,0,201
+2015,regular,12,LSU,17,0,549
+2015,regular,12,Utah,18,0,514
+2015,regular,12,Alabama,3,4,1424
+2015,regular,12,Ole Miss,25,0,44
+2015,regular,12,Ohio State,2,23,1460
+2015,regular,12,Michigan State,9,0,1008
+2015,regular,12,Michigan,14,0,738
+2015,regular,12,Wisconsin,21,0,338
+2015,regular,12,Iowa,6,0,1216
+2015,regular,12,Northwestern,20,0,397
+2015,regular,12,Oklahoma,7,0,1182
+2015,regular,12,Notre Dame,5,0,1286
+2015,regular,12,Houston,13,0,790
+2015,regular,12,Navy,19,0,465
+2015,regular,12,Florida State,16,0,559
+2015,regular,12,Clemson,1,34,1496
+2015,regular,12,North Carolina,12,0,791
+2015,regular,11,Florida,11,0,887
+2015,regular,11,Oklahoma State,5,0,1256
+2015,regular,11,Baylor,4,2,1351
+2015,regular,11,TCU,13,0,841
+2015,regular,11,Stanford,7,0,1144
+2015,regular,11,LSU,9,0,1050
+2015,regular,11,UCLA,18,0,403
+2015,regular,11,Utah,10,0,900
+2015,regular,11,Alabama,3,2,1376
+2015,regular,11,Mississippi State,20,0,357
+2015,regular,11,Ohio State,2,26,1460
+2015,regular,11,Michigan State,14,0,807
+2015,regular,11,Michigan,15,0,684
+2015,regular,11,Wisconsin,23,0,183
+2015,regular,11,Iowa,8,0,1091
+2015,regular,11,Northwestern,24,0,177
+2015,regular,11,Oklahoma,12,0,858
+2015,regular,11,Notre Dame,6,0,1219
+2015,regular,11,Temple,21,0,310
+2015,regular,11,Houston,16,0,561
+2015,regular,11,Navy,22,0,218
+2015,regular,11,Memphis,25,0,137
+2015,regular,11,Florida State,19,0,379
+2015,regular,11,Clemson,1,31,1489
+2015,regular,11,North Carolina,17,0,506
+2015,regular,10,Florida,11,0,923
+2015,regular,10,Oklahoma State,12,0,879
+2015,regular,10,Baylor,2,6,1408
+2015,regular,10,TCU,5,4,1336
+2015,regular,10,Stanford,9,0,1014
+2015,regular,10,LSU,4,5,1346
+2015,regular,10,Toledo,20,0,366
+2015,regular,10,UCLA,22,0,190
+2015,regular,10,Utah,13,0,809
+2015,regular,10,Alabama,7,1,1160
+2015,regular,10,Ole Miss,19,0,414
+2015,regular,10,Mississippi State,24,0,144
+2015,regular,10,Texas A&M,25,0,101
+2015,regular,10,Ohio State,1,39,1465
+2015,regular,10,Michigan State,6,0,1249
+2015,regular,10,Michigan,16,0,613
+2015,regular,10,Iowa,10,0,954
+2015,regular,10,Oklahoma,14,0,712
+2015,regular,10,Notre Dame,8,0,1019
+2015,regular,10,Temple,23,0,175
+2015,regular,10,Houston,18,0,466
+2015,regular,10,Memphis,15,0,683
+2015,regular,10,Florida State,17,0,571
+2015,regular,10,Clemson,3,6,1381
+2015,regular,10,North Carolina,21,0,248
+2015,regular,7,Florida,8,0,1075
+2015,regular,7,Oklahoma State,16,0,614
+2015,regular,7,Baylor,2,13,1390
+2015,regular,7,TCU,3,3,1354
+2015,regular,7,Stanford,15,0,662
+2015,regular,7,California,23,0,204
+2015,regular,7,LSU,6,0,1231
+2015,regular,7,Toledo,22,0,237
+2015,regular,7,UCLA,18,0,487
+2015,regular,7,Utah,4,16,1350
+2015,regular,7,Alabama,10,0,1034
+2015,regular,7,Ole Miss,13,0,803
+2015,regular,7,Texas A&M,9,1,1046
+2015,regular,7,Ohio State,1,27,1411
+2015,regular,7,Michigan State,7,0,1139
+2015,regular,7,Michigan,12,0,894
+2015,regular,7,Iowa,17,0,520
+2015,regular,7,Northwestern,20,0,317
+2015,regular,7,Oklahoma,19,0,342
+2015,regular,7,Notre Dame,14,0,766
+2015,regular,7,Houston,24,0,121
+2015,regular,7,Florida State,11,0,937
+2015,regular,7,Clemson,5,1,1260
+2015,regular,7,Duke,25,0,114
+2015,regular,7,Boise State,21,0,260
+2016,postseason,1,Florida,14,0,640
+2016,postseason,1,Tennessee,22,0,253
+2016,postseason,1,Oklahoma State,11,0,920
+2016,postseason,1,West Virginia,18,0,368
+2016,postseason,1,Stanford,12,0,730
+2016,postseason,1,Washington,4,0,1277
+2016,postseason,1,USC,3,0,1292
+2016,postseason,1,Auburn,24,0,206
+2016,postseason,1,LSU,13,0,651
+2016,postseason,1,Utah,23,0,222
+2016,postseason,1,Colorado,17,0,585
+2016,postseason,1,Alabama,2,0,1440
+2016,postseason,1,Western Michigan,15,0,619
+2016,postseason,1,Ohio State,6,0,1240
+2016,postseason,1,Michigan,10,0,1001
+2016,postseason,1,Penn State,7,0,1130
+2016,postseason,1,Wisconsin,9,0,1032
+2016,postseason,1,Oklahoma,5,0,1252
+2016,postseason,1,South Florida,19,0,358
+2016,postseason,1,Florida State,8,0,1105
+2016,postseason,1,Clemson,1,60,1500
+2016,postseason,1,Virginia Tech,16,0,610
+2016,postseason,1,Miami,20,0,338
+2016,postseason,1,Louisville,21,0,277
+2016,postseason,1,San Diego State,25,0,113
+2016,regular,11,Florida,22,0,390
+2016,regular,11,Oklahoma State,17,0,516
+2016,regular,11,Baylor,25,0,90
+2016,regular,11,West Virginia,11,0,805
+2016,regular,11,Washington,4,0,1364
+2016,regular,11,Washington State,23,0,305
+2016,regular,11,Auburn,8,0,1081
+2016,regular,11,LSU,19,0,454
+2016,regular,11,Utah,13,0,686
+2016,regular,11,Colorado,16,0,550
+2016,regular,11,Alabama,1,60,1524
+2016,regular,11,Western Michigan,14,0,583
+2016,regular,11,Texas A&M,10,0,820
+2016,regular,11,Ohio State,6,0,1245
+2016,regular,11,Michigan,2,1,1432
+2016,regular,11,Penn State,12,0,752
+2016,regular,11,Wisconsin,7,0,1159
+2016,regular,11,Nebraska,21,0,434
+2016,regular,11,Oklahoma,9,0,996
+2016,regular,11,Florida State,20,0,450
+2016,regular,11,Clemson,3,0,1408
+2016,regular,11,Virginia Tech,18,0,479
+2016,regular,11,North Carolina,15,0,559
+2016,regular,11,Louisville,5,0,1255
+2016,regular,11,Boise State,24,0,226
+2016,regular,10,Florida,10,0,929
+2016,regular,10,Oklahoma State,22,0,355
+2016,regular,10,Baylor,13,0,693
+2016,regular,10,West Virginia,14,0,620
+2016,regular,10,Washington,4,0,1369
+2016,regular,10,Washington State,25,0,139
+2016,regular,10,Auburn,11,0,927
+2016,regular,10,LSU,15,0,586
+2016,regular,10,Utah,16,0,506
+2016,regular,10,Colorado,21,0,375
+2016,regular,10,Alabama,1,60,1524
+2016,regular,10,Western Michigan,17,0,481
+2016,regular,10,Texas A&M,7,0,1150
+2016,regular,10,Ohio State,6,0,1207
+2016,regular,10,Michigan,2,1,1435
+2016,regular,10,Penn State,20,0,390
+2016,regular,10,Wisconsin,8,0,1122
+2016,regular,10,Nebraska,9,0,951
+2016,regular,10,Oklahoma,12,0,835
+2016,regular,10,Florida State,19,0,409
+2016,regular,10,Clemson,3,0,1401
+2016,regular,10,Virginia Tech,23,0,345
+2016,regular,10,North Carolina,18,0,423
+2016,regular,10,Louisville,5,0,1262
+2016,regular,10,Boise State,24,0,203
+2016,regular,9,Florida,14,0,654
+2016,regular,9,Tennessee,18,0,572
+2016,regular,9,Baylor,8,0,1063
+2016,regular,9,West Virginia,10,0,997
+2016,regular,9,Washington,4,0,1373
+2016,regular,9,Auburn,15,0,641
+2016,regular,9,LSU,19,0,352
+2016,regular,9,Utah,17,0,584
+2016,regular,9,Colorado,23,0,207
+2016,regular,9,Alabama,1,60,1524
+2016,regular,9,Western Michigan,20,0,349
+2016,regular,9,Texas A&M,9,0,1007
+2016,regular,9,Ohio State,6,0,1143
+2016,regular,9,Michigan,2,1,1446
+2016,regular,9,Penn State,24,0,193
+2016,regular,9,Wisconsin,11,0,980
+2016,regular,9,Nebraska,7,0,1083
+2016,regular,9,Oklahoma,16,0,626
+2016,regular,9,Navy,22,0,251
+2016,regular,9,Florida State,12,0,725
+2016,regular,9,Clemson,3,0,1382
+2016,regular,9,Virginia Tech,25,0,110
+2016,regular,9,North Carolina,21,0,328
+2016,regular,9,Louisville,5,0,1276
+2016,regular,9,Boise State,13,0,716
+2016,regular,8,Florida,15,0,626
+2016,regular,8,Tennessee,18,0,550
+2016,regular,8,Baylor,9,0,1021
+2016,regular,8,West Virginia,12,0,744
+2016,regular,8,Washington,5,0,1304
+2016,regular,8,Auburn,21,0,277
+2016,regular,8,LSU,25,0,123
+2016,regular,8,Utah,19,0,479
+2016,regular,8,Alabama,1,60,1524
+2016,regular,8,Ole Miss,23,0,188
+2016,regular,8,Arkansas,17,0,584
+2016,regular,8,Western Michigan,20,0,285
+2016,regular,8,Texas A&M,6,0,1218
+2016,regular,8,Ohio State,2,0,1457
+2016,regular,8,Michigan,3,1,1368
+2016,regular,8,Wisconsin,10,0,935
+2016,regular,8,Nebraska,8,0,1037
+2016,regular,8,Oklahoma,16,0,612
+2016,regular,8,Houston,11,0,766
+2016,regular,8,Navy,24,0,163
+2016,regular,8,Florida State,13,0,733
+2016,regular,8,Clemson,4,0,1337
+2016,regular,8,North Carolina,22,0,254
+2016,regular,8,Louisville,7,0,1168
+2016,regular,8,Boise State,14,0,694
+2016,regular,7,Florida,18,0,483
+2016,regular,7,Tennessee,9,0,962
+2016,regular,7,Baylor,11,0,934
+2016,regular,7,West Virginia,20,0,424
+2016,regular,7,Washington,5,0,1286
+2016,regular,7,Auburn,23,0,166
+2016,regular,7,Utah,21,0,287
+2016,regular,7,Alabama,1,56,1520
+2016,regular,7,Ole Miss,12,0,800
+2016,regular,7,Arkansas,22,0,203
+2016,regular,7,Western Michigan,24,0,154
+2016,regular,7,Texas A&M,6,0,1202
+2016,regular,7,Ohio State,2,2,1444
+2016,regular,7,Michigan,4,1,1339
+2016,regular,7,Wisconsin,8,0,1020
+2016,regular,7,Nebraska,10,0,958
+2016,regular,7,Oklahoma,19,0,476
+2016,regular,7,Houston,13,0,701
+2016,regular,7,Navy,25,0,122
+2016,regular,7,Florida State,14,0,628
+2016,regular,7,Clemson,3,2,1406
+2016,regular,7,Virginia Tech,17,0,546
+2016,regular,7,Miami,16,0,576
+2016,regular,7,Louisville,7,0,1193
+2016,regular,7,Boise State,15,0,590
+2016,regular,6,Florida,18,0,391
+2016,regular,6,Tennessee,9,0,1045
+2016,regular,6,Baylor,13,0,805
+2016,regular,6,West Virginia,22,0,240
+2016,regular,6,Stanford,15,0,711
+2016,regular,6,Washington,5,0,1234
+2016,regular,6,Utah,24,0,86
+2016,regular,6,Colorado,21,0,276
+2016,regular,6,Alabama,1,53,1514
+2016,regular,6,Ole Miss,14,0,712
+2016,regular,6,Arkansas,16,0,528
+2016,regular,6,Texas A&M,8,0,1113
+2016,regular,6,Ohio State,2,6,1451
+2016,regular,6,Michigan,4,1,1334
+2016,regular,6,Wisconsin,11,0,882
+2016,regular,6,Nebraska,12,0,821
+2016,regular,6,Oklahoma,20,0,324
+2016,regular,6,Houston,6,0,1233
+2016,regular,6,Florida State,23,0,230
+2016,regular,6,Clemson,3,1,1403
+2016,regular,6,Virginia Tech,25,0,85
+2016,regular,6,Miami,10,0,909
+2016,regular,6,North Carolina,17,0,497
+2016,regular,6,Louisville,7,0,1160
+2016,regular,6,Boise State,19,0,385
+2016,regular,5,Georgia,25,0,142
+2016,regular,5,Florida,23,0,176
+2016,regular,5,Tennessee,11,0,909
+2016,regular,5,Baylor,13,0,729
+2016,regular,5,TCU,21,0,239
+2016,regular,5,Stanford,7,0,1166
+2016,regular,5,Washington,10,0,986
+2016,regular,5,Utah,18,0,493
+2016,regular,5,Alabama,1,50,1511
+2016,regular,5,Ole Miss,16,0,540
+2016,regular,5,Arkansas,20,0,241
+2016,regular,5,Texas A&M,9,0,1036
+2016,regular,5,Ohio State,2,4,1440
+2016,regular,5,Michigan State,17,0,527
+2016,regular,5,Michigan,4,1,1292
+2016,regular,5,Wisconsin,8,0,1084
+2016,regular,5,Nebraska,15,0,640
+2016,regular,5,Texas,22,0,217
+2016,regular,5,Houston,6,0,1239
+2016,regular,5,Florida State,12,0,804
+2016,regular,5,Clemson,5,0,1267
+2016,regular,5,Miami,14,0,696
+2016,regular,5,Louisville,3,6,1409
+2016,regular,5,Boise State,24,0,163
+2016,regular,5,San Diego State,19,0,304
+2016,regular,4,Georgia,12,0,726
+2016,regular,4,Florida,19,0,479
+2016,regular,4,Tennessee,14,0,707
+2016,regular,4,Baylor,16,0,529
+2016,regular,4,Stanford,7,0,1195
+2016,regular,4,Washington,9,0,1040
+2016,regular,4,LSU,18,0,517
+2016,regular,4,Utah,24,0,154
+2016,regular,4,Alabama,1,50,1510
+2016,regular,4,Ole Miss,23,0,172
+2016,regular,4,Arkansas,17,0,528
+2016,regular,4,Texas A&M,10,0,890
+2016,regular,4,Ohio State,2,4,1442
+2016,regular,4,Michigan State,8,0,1084
+2016,regular,4,Michigan,4,1,1277
+2016,regular,4,Wisconsin,11,0,828
+2016,regular,4,Nebraska,20,0,420
+2016,regular,4,Texas,21,0,196
+2016,regular,4,Oklahoma,25,0,139
+2016,regular,4,Houston,6,0,1245
+2016,regular,4,Florida State,13,0,722
+2016,regular,4,Clemson,5,0,1258
+2016,regular,4,Miami,15,0,565
+2016,regular,4,Louisville,3,6,1406
+2016,regular,4,San Diego State,22,0,183
+2016,regular,3,Georgia,16,0,584
+2016,regular,3,Florida,23,0,205
+2016,regular,3,Tennessee,15,0,665
+2016,regular,3,Baylor,21,0,305
+2016,regular,3,Oregon,22,0,292
+2016,regular,3,Stanford,7,0,1137
+2016,regular,3,Washington,8,0,983
+2016,regular,3,LSU,20,0,391
+2016,regular,3,Alabama,1,56,1520
+2016,regular,3,Ole Miss,19,0,473
+2016,regular,3,Arkansas,24,0,198
+2016,regular,3,Texas A&M,17,0,564
+2016,regular,3,Ohio State,3,0,1359
+2016,regular,3,Michigan State,12,0,747
+2016,regular,3,Michigan,4,1,1298
+2016,regular,3,Wisconsin,9,0,893
+2016,regular,3,Iowa,13,0,694
+2016,regular,3,Texas,11,0,872
+2016,regular,3,Oklahoma,14,0,686
+2016,regular,3,Notre Dame,18,0,526
+2016,regular,3,Houston,6,0,1264
+2016,regular,3,Florida State,2,4,1437
+2016,regular,3,Clemson,5,0,1284
+2016,regular,3,Miami,25,0,197
+2016,regular,3,Louisville,10,0,890
+2016,regular,2,Georgia,9,0,877
+2016,regular,2,Tennessee,17,0,573
+2016,regular,2,Oklahoma State,22,0,409
+2016,regular,2,Baylor,23,0,296
+2016,regular,2,TCU,15,0,635
+2016,regular,2,Oregon,24,0,242
+2016,regular,2,Stanford,7,0,1140
+2016,regular,2,Washington,8,0,884
+2016,regular,2,LSU,21,0,423
+2016,regular,2,Alabama,1,54,1518
+2016,regular,2,Ole Miss,19,0,493
+2016,regular,2,Texas A&M,20,0,477
+2016,regular,2,Ohio State,4,0,1324
+2016,regular,2,Michigan State,12,0,722
+2016,regular,2,Michigan,5,1,1261
+2016,regular,2,Wisconsin,10,0,759
+2016,regular,2,Iowa,16,0,588
+2016,regular,2,Texas,11,0,743
+2016,regular,2,Oklahoma,14,0,664
+2016,regular,2,Notre Dame,18,0,528
+2016,regular,2,Houston,6,0,1243
+2016,regular,2,Florida State,3,4,1413
+2016,regular,2,Clemson,2,2,1416
+2016,regular,2,Miami,25,0,137
+2016,regular,2,Louisville,13,0,686
+2016,regular,1,Georgia,18,0,448
+2016,regular,1,Florida,25,0,180
+2016,regular,1,Tennessee,9,0,1021
+2016,regular,1,Oklahoma State,21,0,316
+2016,regular,1,Baylor,23,0,280
+2016,regular,1,TCU,13,0,707
+2016,regular,1,Oregon,24,0,218
+2016,regular,1,Stanford,8,0,1029
+2016,regular,1,Washington,14,0,651
+2016,regular,1,USC,20,0,344
+2016,regular,1,LSU,5,1,1269
+2016,regular,1,UCLA,16,0,496
+2016,regular,1,Alabama,1,33,1469
+2016,regular,1,Ole Miss,11,0,718
+2016,regular,1,Ohio State,6,1,1224
+2016,regular,1,Michigan State,12,0,710
+2016,regular,1,Michigan,7,1,1147
+2016,regular,1,Iowa,17,0,484
+2016,regular,1,Oklahoma,3,4,1352
+2016,regular,1,Notre Dame,10,0,1006
+2016,regular,1,Houston,15,0,644
+2016,regular,1,Florida State,4,5,1325
+2016,regular,1,Clemson,2,16,1443
+2016,regular,1,North Carolina,22,0,283
+2016,regular,1,Louisville,19,0,447
+2016,regular,15,Florida,20,0,331
+2016,regular,15,Oklahoma State,13,0,800
+2016,regular,15,West Virginia,14,0,788
+2016,regular,15,Stanford,16,0,508
+2016,regular,15,Washington,4,0,1329
+2016,regular,15,USC,9,0,1040
+2016,regular,15,Auburn,17,0,493
+2016,regular,15,LSU,19,0,351
+2016,regular,15,Colorado,11,0,886
+2016,regular,15,Alabama,1,61,1525
+2016,regular,15,Western Michigan,12,0,871
+2016,regular,15,Ohio State,2,0,1444
+2016,regular,15,Michigan,6,0,1249
+2016,regular,15,Penn State,5,0,1252
+2016,regular,15,Wisconsin,8,0,1054
+2016,regular,15,Nebraska,24,0,196
+2016,regular,15,Iowa,21,0,272
+2016,regular,15,Oklahoma,7,0,1173
+2016,regular,15,Temple,23,0,229
+2016,regular,15,South Florida,25,0,173
+2016,regular,15,Florida State,10,0,889
+2016,regular,15,Clemson,3,0,1396
+2016,regular,15,Virginia Tech,18,0,372
+2016,regular,15,Pittsburgh,22,0,237
+2016,regular,15,Louisville,15,0,542
+2016,regular,14,Florida,15,0,471
+2016,regular,14,Oklahoma State,11,0,931
+2016,regular,14,West Virginia,14,0,726
+2016,regular,14,Stanford,17,0,452
+2016,regular,14,Washington,4,0,1298
+2016,regular,14,USC,10,0,948
+2016,regular,14,Auburn,18,0,423
+2016,regular,14,LSU,21,0,338
+2016,regular,14,Colorado,9,0,1035
+2016,regular,14,Alabama,1,61,1525
+2016,regular,14,Western Michigan,13,0,807
+2016,regular,14,Ohio State,2,0,1456
+2016,regular,14,Michigan,5,0,1264
+2016,regular,14,Penn State,8,0,1118
+2016,regular,14,Wisconsin,6,0,1237
+2016,regular,14,Nebraska,23,0,181
+2016,regular,14,Iowa,22,0,217
+2016,regular,14,Oklahoma,7,0,1141
+2016,regular,14,South Florida,24,0,168
+2016,regular,14,Navy,20,0,387
+2016,regular,14,Florida State,12,0,847
+2016,regular,14,Clemson,3,0,1383
+2016,regular,14,Virginia Tech,19,0,420
+2016,regular,14,Pittsburgh,24,0,168
+2016,regular,14,Louisville,16,0,468
+2016,regular,13,Florida,13,0,703
+2016,regular,13,Tennessee,24,0,133
+2016,regular,13,Oklahoma State,10,0,868
+2016,regular,13,West Virginia,19,0,448
+2016,regular,13,Washington,6,0,1220
+2016,regular,13,Washington State,23,0,186
+2016,regular,13,USC,12,0,811
+2016,regular,13,Auburn,16,0,613
+2016,regular,13,LSU,25,0,84
+2016,regular,13,Utah,21,0,280
+2016,regular,13,Colorado,9,0,997
+2016,regular,13,Alabama,1,61,1525
+2016,regular,13,Western Michigan,14,0,701
+2016,regular,13,Texas A&M,22,0,253
+2016,regular,13,Ohio State,2,0,1455
+2016,regular,13,Michigan,3,0,1370
+2016,regular,13,Penn State,8,0,1091
+2016,regular,13,Wisconsin,5,0,1255
+2016,regular,13,Nebraska,17,0,593
+2016,regular,13,Oklahoma,7,0,1169
+2016,regular,13,Houston,18,0,490
+2016,regular,13,Florida State,15,0,661
+2016,regular,13,Clemson,4,0,1347
+2016,regular,13,Louisville,11,0,830
+2016,regular,13,Boise State,20,0,389
+2016,regular,12,Florida,21,0,435
+2016,regular,12,Oklahoma State,13,0,659
+2016,regular,12,West Virginia,10,0,920
+2016,regular,12,Washington,7,0,1150
+2016,regular,12,Washington State,20,0,501
+2016,regular,12,USC,15,0,584
+2016,regular,12,Auburn,18,0,543
+2016,regular,12,LSU,16,0,582
+2016,regular,12,Utah,11,0,807
+2016,regular,12,Colorado,12,0,797
+2016,regular,12,Alabama,1,61,1525
+2016,regular,12,Western Michigan,14,0,634
+2016,regular,12,Texas A&M,23,0,238
+2016,regular,12,Ohio State,2,0,1455
+2016,regular,12,Michigan,4,0,1323
+2016,regular,12,Penn State,9,0,961
+2016,regular,12,Wisconsin,6,0,1214
+2016,regular,12,Nebraska,19,0,504
+2016,regular,12,Oklahoma,8,0,1064
+2016,regular,12,Troy,25,0,63
+2016,regular,12,Florida State,17,0,569
+2016,regular,12,Clemson,5,0,1304
+2016,regular,12,Louisville,3,0,1357
+2016,regular,12,Boise State,22,0,315
+2016,regular,12,San Diego State,24,0,97
+2017,regular,4,Georgia,11,0,940
+2017,regular,4,Florida,20,0,308
+2017,regular,4,Oklahoma State,6,0,1154
+2017,regular,4,TCU,16,0,553
+2017,regular,4,Oregon,24,0,158
+2017,regular,4,Washington,7,0,1141
+2017,regular,4,Washington State,18,0,419
+2017,regular,4,USC,5,0,1241
+2017,regular,4,Auburn,15,0,596
+2017,regular,4,LSU,25,0,153
+2017,regular,4,Utah,23,0,194
+2017,regular,4,Alabama,1,45,1504
+2017,regular,4,Mississippi State,17,0,532
+2017,regular,4,Ohio State,10,0,1015
+2017,regular,4,Michigan,8,0,1081
+2017,regular,4,Penn State,4,0,1306
+2017,regular,4,Wisconsin,9,0,1031
+2017,regular,4,Oklahoma,3,1,1432
+2017,regular,4,South Florida,21,0,272
+2017,regular,4,Florida State,12,0,922
+2017,regular,4,Clemson,2,15,1446
+2017,regular,4,Virginia Tech,13,0,730
+2017,regular,4,Miami,14,0,606
+2017,regular,4,Louisville,19,0,356
+2017,regular,4,San Diego State,22,0,201
+2017,regular,3,Georgia,13,0,882
+2017,regular,3,Florida,24,0,146
+2017,regular,3,Tennessee,23,0,159
+2017,regular,3,Oklahoma State,9,0,1002
+2017,regular,3,Kansas State,18,0,475
+2017,regular,3,TCU,20,0,352
+2017,regular,3,Stanford,19,0,364
+2017,regular,3,Washington,6,0,1124
+2017,regular,3,Washington State,21,0,233
+2017,regular,3,USC,4,0,1324
+2017,regular,3,Auburn,15,0,591
+2017,regular,3,LSU,12,0,935
+2017,regular,3,UCLA,25,0,119
+2017,regular,3,Alabama,1,58,1522
+2017,regular,3,Ohio State,8,0,1003
+2017,regular,3,Michigan,7,0,1107
+2017,regular,3,Penn State,5,0,1299
+2017,regular,3,Wisconsin,10,0,993
+2017,regular,3,Oklahoma,2,2,1447
+2017,regular,3,South Florida,22,0,188
+2017,regular,3,Florida State,11,0,944
+2017,regular,3,Clemson,3,1,1380
+2017,regular,3,Virginia Tech,16,0,559
+2017,regular,3,Miami,17,0,542
+2017,regular,3,Louisville,14,0,658
+2017,regular,2,Georgia,15,0,685
+2017,regular,2,Florida,22,0,164
+2017,regular,2,Tennessee,25,0,124
+2017,regular,2,Oklahoma State,11,0,950
+2017,regular,2,Kansas State,19,0,398
+2017,regular,2,TCU,23,0,154
+2017,regular,2,Stanford,14,0,772
+2017,regular,2,Washington,7,0,1083
+2017,regular,2,Washington State,20,0,216
+2017,regular,2,USC,6,0,1224
+2017,regular,2,Auburn,13,0,873
+2017,regular,2,LSU,12,0,898
+2017,regular,2,Alabama,1,60,1524
+2017,regular,2,Ohio State,2,1,1445
+2017,regular,2,Michigan,8,0,1051
+2017,regular,2,Penn State,4,0,1303
+2017,regular,2,Wisconsin,9,0,979
+2017,regular,2,Oklahoma,5,0,1253
+2017,regular,2,Notre Dame,24,0,141
+2017,regular,2,South Florida,21,0,207
+2017,regular,2,Florida State,10,0,976
+2017,regular,2,Clemson,3,0,1317
+2017,regular,2,Virginia Tech,18,0,490
+2017,regular,2,Miami,16,0,537
+2017,regular,2,Louisville,17,0,529
+2017,regular,1,Georgia,15,0,690
+2017,regular,1,Florida,17,0,624
+2017,regular,1,Tennessee,25,0,114
+2017,regular,1,Oklahoma State,10,0,889
+2017,regular,1,Kansas State,20,0,317
+2017,regular,1,West Virginia,22,0,207
+2017,regular,1,Stanford,14,0,695
+2017,regular,1,Washington,8,0,1150
+2017,regular,1,Washington State,24,0,133
+2017,regular,1,USC,4,2,1325
+2017,regular,1,Auburn,12,0,880
+2017,regular,1,LSU,13,0,784
+2017,regular,1,Alabama,1,52,1513
+2017,regular,1,Ohio State,2,3,1414
+2017,regular,1,Michigan,11,0,881
+2017,regular,1,Penn State,6,0,1196
+2017,regular,1,Wisconsin,9,0,926
+2017,regular,1,Texas,23,0,173
+2017,regular,1,Oklahoma,7,0,1170
+2017,regular,1,South Florida,19,0,327
+2017,regular,1,Florida State,3,4,1396
+2017,regular,1,Clemson,5,0,1201
+2017,regular,1,Virginia Tech,21,0,240
+2017,regular,1,Miami,18,0,492
+2017,regular,1,Louisville,16,0,629
+2017,regular,15,Georgia,3,0,1409
+2017,regular,15,Oklahoma State,17,0,549
+2017,regular,15,TCU,13,0,816
+2017,regular,15,Stanford,15,0,629
+2017,regular,15,Washington,12,0,820
+2017,regular,15,Washington State,21,0,342
+2017,regular,15,USC,8,0,1101
+2017,regular,15,Auburn,7,0,1123
+2017,regular,15,LSU,16,0,599
+2017,regular,15,Alabama,4,0,1307
+2017,regular,15,Mississippi State,24,0,103
+2017,regular,15,Ohio State,5,0,1300
+2017,regular,15,Michigan State,18,0,487
+2017,regular,15,Penn State,9,0,1008
+2017,regular,15,Wisconsin,6,0,1162
+2017,regular,15,Northwestern,20,0,398
+2017,regular,15,Oklahoma,2,18,1474
+2017,regular,15,Notre Dame,14,0,632
+2017,regular,15,South Florida,23,0,115
+2017,regular,15,UCF,10,0,983
+2017,regular,15,Memphis,19,0,475
+2017,regular,15,Clemson,1,43,1506
+2017,regular,15,Virginia Tech,22,0,323
+2017,regular,15,Miami,11,0,948
+2017,regular,15,Boise State,25,0,59
+2017,regular,14,Georgia,6,0,1246
+2017,regular,14,Oklahoma State,18,0,532
+2017,regular,14,TCU,10,0,956
+2017,regular,14,Stanford,14,0,693
+2017,regular,14,Washington,13,0,764
+2017,regular,14,Washington State,21,0,328
+2017,regular,14,USC,11,0,936
+2017,regular,14,Auburn,4,0,1374
+2017,regular,14,LSU,17,0,566
+2017,regular,14,Alabama,5,0,1254
+2017,regular,14,Mississippi State,24,0,88
+2017,regular,14,Ohio State,8,0,1112
+2017,regular,14,Michigan State,19,0,457
+2017,regular,14,Penn State,9,0,960
+2017,regular,14,Wisconsin,3,10,1405
+2017,regular,14,Northwestern,20,0,378
+2017,regular,14,Oklahoma,2,24,1461
+2017,regular,14,Notre Dame,15,0,592
+2017,regular,14,South Florida,23,0,114
+2017,regular,14,UCF,12,0,906
+2017,regular,14,Memphis,16,0,582
+2017,regular,14,Clemson,1,27,1478
+2017,regular,14,Virginia Tech,22,0,298
+2017,regular,14,Miami,7,0,1119
+2017,regular,14,Fresno State,25,0,57
+2017,regular,13,Georgia,7,0,1157
+2017,regular,13,Oklahoma State,18,0,422
+2017,regular,13,TCU,10,0,906
+2017,regular,13,Stanford,20,0,407
+2017,regular,13,Washington,15,0,613
+2017,regular,13,Washington State,14,0,697
+2017,regular,13,USC,11,0,891
+2017,regular,13,Auburn,6,0,1203
+2017,regular,13,LSU,19,0,415
+2017,regular,13,Alabama,1,58,1522
+2017,regular,13,Mississippi State,16,0,573
+2017,regular,13,Ohio State,8,0,1064
+2017,regular,13,Michigan State,21,0,366
+2017,regular,13,Penn State,12,0,888
+2017,regular,13,Wisconsin,5,0,1328
+2017,regular,13,Northwestern,23,0,232
+2017,regular,13,Oklahoma,3,0,1370
+2017,regular,13,Notre Dame,9,0,1023
+2017,regular,13,South Florida,22,0,247
+2017,regular,13,UCF,13,0,833
+2017,regular,13,Memphis,17,0,496
+2017,regular,13,Clemson,4,0,1355
+2017,regular,13,Virginia Tech,24,0,136
+2017,regular,13,Miami,2,3,1433
+2017,regular,13,Boise State,25,0,96
+2017,regular,12,Georgia,7,0,1151
+2017,regular,12,Oklahoma State,10,0,898
+2017,regular,12,TCU,11,0,875
+2017,regular,12,West Virginia,24,0,222
+2017,regular,12,Stanford,20,0,287
+2017,regular,12,Washington,16,0,575
+2017,regular,12,Washington State,15,0,614
+2017,regular,12,USC,12,0,866
+2017,regular,12,Auburn,6,0,1199
+2017,regular,12,LSU,21,0,276
+2017,regular,12,Alabama,1,57,1521
+2017,regular,12,Mississippi State,17,0,492
+2017,regular,12,Ohio State,8,0,1036
+2017,regular,12,Michigan State,22,0,259
+2017,regular,12,Michigan,19,0,315
+2017,regular,12,Penn State,13,0,818
+2017,regular,12,Wisconsin,5,0,1322
+2017,regular,12,Oklahoma,3,0,1367
+2017,regular,12,Notre Dame,9,0,1001
+2017,regular,12,South Florida,23,0,236
+2017,regular,12,UCF,14,0,807
+2017,regular,12,Memphis,18,0,437
+2017,regular,12,Clemson,4,0,1358
+2017,regular,12,NC State,25,0,178
+2017,regular,12,Miami,2,4,1438
+2017,regular,11,Georgia,2,5,1468
+2017,regular,11,Oklahoma State,12,0,766
+2017,regular,11,Iowa State,24,0,155
+2017,regular,11,TCU,8,0,1087
+2017,regular,11,West Virginia,23,0,163
+2017,regular,11,Washington,9,0,1061
+2017,regular,11,Washington State,19,0,420
+2017,regular,11,USC,15,0,718
+2017,regular,11,Auburn,10,0,875
+2017,regular,11,Alabama,1,56,1520
+2017,regular,11,Mississippi State,18,0,464
+2017,regular,11,Ohio State,11,0,781
+2017,regular,11,Michigan State,13,0,760
+2017,regular,11,Michigan,21,0,184
+2017,regular,11,Penn State,16,0,717
+2017,regular,11,Wisconsin,6,0,1256
+2017,regular,11,Iowa,25,0,147
+2017,regular,11,Oklahoma,5,0,1258
+2017,regular,11,Notre Dame,3,0,1357
+2017,regular,11,South Florida,22,0,177
+2017,regular,11,UCF,14,0,736
+2017,regular,11,Memphis,20,0,376
+2017,regular,11,Clemson,4,0,1289
+2017,regular,11,Virginia Tech,17,0,537
+2017,regular,11,Miami,7,0,1220
+2017,regular,10,Georgia,2,2,1465
+2017,regular,10,Oklahoma State,11,0,936
+2017,regular,10,Iowa State,14,0,670
+2017,regular,10,TCU,10,0,942
+2017,regular,10,Stanford,18,0,434
+2017,regular,10,Washington,12,0,874
+2017,regular,10,Washington State,25,0,122
+2017,regular,10,USC,17,0,562
+2017,regular,10,Auburn,16,0,576
+2017,regular,10,LSU,19,0,338
+2017,regular,10,Arizona,23,0,204
+2017,regular,10,Alabama,1,59,1523
+2017,regular,10,Mississippi State,21,0,279
+2017,regular,10,Ohio State,3,0,1332
+2017,regular,10,Michigan State,24,0,136
+2017,regular,10,Penn State,7,0,1189
+2017,regular,10,Wisconsin,4,0,1256
+2017,regular,10,Oklahoma,8,0,1147
+2017,regular,10,Notre Dame,5,0,1254
+2017,regular,10,UCF,15,0,654
+2017,regular,10,Memphis,22,0,270
+2017,regular,10,Clemson,6,0,1196
+2017,regular,10,NC State,20,0,333
+2017,regular,10,Virginia Tech,13,0,837
+2017,regular,10,Miami,9,0,1075
+2017,regular,9,Georgia,3,0,1409
+2017,regular,9,Oklahoma State,11,0,894
+2017,regular,9,Iowa State,25,0,98
+2017,regular,9,TCU,4,0,1327
+2017,regular,9,West Virginia,22,0,196
+2017,regular,9,Stanford,20,0,344
+2017,regular,9,Washington,12,0,836
+2017,regular,9,Washington State,15,0,648
+2017,regular,9,USC,21,0,319
+2017,regular,9,Auburn,19,0,397
+2017,regular,9,LSU,23,0,182
+2017,regular,9,Alabama,1,61,1525
+2017,regular,9,Ohio State,6,0,1165
+2017,regular,9,Michigan State,16,0,615
+2017,regular,9,Penn State,2,0,1444
+2017,regular,9,Wisconsin,5,0,1241
+2017,regular,9,Oklahoma,10,0,1040
+2017,regular,9,Notre Dame,9,0,1066
+2017,regular,9,South Florida,17,0,604
+2017,regular,9,UCF,18,0,500
+2017,regular,9,Memphis,24,0,111
+2017,regular,9,Clemson,7,0,1113
+2017,regular,9,NC State,14,0,666
+2017,regular,9,Virginia Tech,13,0,791
+2017,regular,9,Miami,8,0,1101
+2017,regular,8,Georgia,3,0,1417
+2017,regular,8,Oklahoma State,10,0,900
+2017,regular,8,TCU,4,0,1322
+2017,regular,8,West Virginia,23,0,157
+2017,regular,8,Stanford,22,0,274
+2017,regular,8,Washington,12,0,811
+2017,regular,8,Washington State,15,0,578
+2017,regular,8,USC,11,0,886
+2017,regular,8,Auburn,21,0,303
+2017,regular,8,LSU,24,0,108
+2017,regular,8,Alabama,1,61,1525
+2017,regular,8,Ohio State,6,0,1184
+2017,regular,8,Michigan State,18,0,563
+2017,regular,8,Michigan,19,0,558
+2017,regular,8,Penn State,2,0,1432
+2017,regular,8,Wisconsin,5,0,1241
+2017,regular,8,Oklahoma,9,0,1066
+2017,regular,8,Notre Dame,13,0,798
+2017,regular,8,South Florida,16,0,573
+2017,regular,8,UCF,20,0,387
+2017,regular,8,Memphis,25,0,62
+2017,regular,8,Clemson,7,0,1117
+2017,regular,8,NC State,16,0,573
+2017,regular,8,Virginia Tech,14,0,727
+2017,regular,8,Miami,8,0,1109
+2017,regular,7,Georgia,4,0,1327
+2017,regular,7,Oklahoma State,14,0,712
+2017,regular,7,Texas Tech,24,0,105
+2017,regular,7,TCU,6,0,1192
+2017,regular,7,Stanford,23,0,109
+2017,regular,7,Washington,5,0,1284
+2017,regular,7,Washington State,8,0,1094
+2017,regular,7,USC,13,0,795
+2017,regular,7,Auburn,10,0,914
+2017,regular,7,Alabama,1,43,1507
+2017,regular,7,Ohio State,9,0,1051
+2017,regular,7,Michigan State,21,0,416
+2017,regular,7,Michigan,17,0,524
+2017,regular,7,Penn State,3,0,1370
+2017,regular,7,Wisconsin,7,0,1127
+2017,regular,7,Oklahoma,12,0,851
+2017,regular,7,Notre Dame,16,0,583
+2017,regular,7,South Florida,18,0,482
+2017,regular,7,UCF,22,0,274
+2017,regular,7,Navy,25,0,74
+2017,regular,7,Clemson,2,18,1481
+2017,regular,7,NC State,20,0,421
+2017,regular,7,Virginia Tech,15,0,617
+2017,regular,7,Miami,11,0,908
+2017,regular,7,San Diego State,19,0,465
+2017,regular,6,Georgia,5,0,1237
+2017,regular,6,Florida,21,0,349
+2017,regular,6,Oklahoma State,15,0,664
+2017,regular,6,TCU,8,0,1079
+2017,regular,6,West Virginia,23,0,221
+2017,regular,6,Washington,6,0,1218
+2017,regular,6,Washington State,11,0,980
+2017,regular,6,USC,14,0,713
+2017,regular,6,Auburn,12,0,802
+2017,regular,6,Utah,20,0,358
+2017,regular,6,Alabama,1,44,1506
+2017,regular,6,Ohio State,10,0,1016
+2017,regular,6,Michigan,7,0,1115
+2017,regular,6,Penn State,4,0,1325
+2017,regular,6,Wisconsin,9,0,1028
+2017,regular,6,Oklahoma,3,0,1392
+2017,regular,6,Notre Dame,21,0,349
+2017,regular,6,South Florida,18,0,440
+2017,regular,6,UCF,25,0,120
+2017,regular,6,Clemson,2,17,1475
+2017,regular,6,NC State,24,0,149
+2017,regular,6,Virginia Tech,16,0,549
+2017,regular,6,Miami,13,0,782
+2017,regular,6,Louisville,17,0,507
+2017,regular,6,San Diego State,19,0,373
+2017,regular,5,Georgia,7,0,1136
+2017,regular,5,Florida,21,0,342
+2017,regular,5,Oklahoma State,15,0,665
+2017,regular,5,TCU,9,0,1028
+2017,regular,5,West Virginia,23,0,212
+2017,regular,5,Washington,6,0,1188
+2017,regular,5,Washington State,16,0,551
+2017,regular,5,USC,5,0,1247
+2017,regular,5,Auburn,13,0,701
+2017,regular,5,LSU,25,0,92
+2017,regular,5,Utah,20,0,356
+2017,regular,5,Alabama,1,52,1515
+2017,regular,5,Mississippi State,24,0,148
+2017,regular,5,Ohio State,11,0,1016
+2017,regular,5,Michigan,8,0,1088
+2017,regular,5,Penn State,4,0,1304
+2017,regular,5,Wisconsin,10,0,1023
+2017,regular,5,Oklahoma,3,1,1397
+2017,regular,5,Notre Dame,22,0,246
+2017,regular,5,South Florida,18,0,406
+2017,regular,5,Clemson,2,8,1458
+2017,regular,5,Virginia Tech,12,0,828
+2017,regular,5,Miami,14,0,693
+2017,regular,5,Louisville,17,0,502
+2017,regular,5,San Diego State,19,0,365
+2017,postseason,1,Georgia,2,0,1454
+2017,postseason,1,Oklahoma State,14,0,758
+2017,postseason,1,TCU,9,0,974
+2017,postseason,1,Stanford,20,0,336
+2017,postseason,1,Washington,16,0,668
+2017,postseason,1,USC,12,0,839
+2017,postseason,1,Auburn,10,0,917
+2017,postseason,1,LSU,18,0,368
+2017,postseason,1,Alabama,1,57,1521
+2017,postseason,1,Mississippi State,19,0,359
+2017,postseason,1,Ohio State,5,0,1286
+2017,postseason,1,Michigan State,15,0,705
+2017,postseason,1,Penn State,8,0,1120
+2017,postseason,1,Wisconsin,7,0,1194
+2017,postseason,1,Northwestern,17,0,528
+2017,postseason,1,Oklahoma,3,0,1374
+2017,postseason,1,Notre Dame,11,0,857
+2017,postseason,1,South Florida,21,0,267
+2017,postseason,1,UCF,6,4,1248
+2017,postseason,1,Memphis,25,0,119
+2017,postseason,1,Clemson,4,0,1292
+2017,postseason,1,NC State,23,0,232
+2017,postseason,1,Virginia Tech,24,0,126
+2017,postseason,1,Miami,13,0,769
+2017,postseason,1,Boise State,22,0,251
+2018,postseason,1,Georgia,7,0,1103
+2018,postseason,1,Florida,7,0,1103
+2018,postseason,1,Kentucky,12,0,820
+2018,postseason,1,West Virginia,20,0,296
+2018,postseason,1,Washington,13,0,806
+2018,postseason,1,Washington State,10,0,959
+2018,postseason,1,LSU,6,0,1119
+2018,postseason,1,Alabama,2,0,1462
+2018,postseason,1,Texas A&M,16,0,552
+2018,postseason,1,Ohio State,3,0,1364
+2018,postseason,1,Michigan,14,0,745
+2018,postseason,1,Penn State,17,0,492
+2018,postseason,1,Iowa,25,0,120
+2018,postseason,1,Northwestern,21,0,284
+2018,postseason,1,Army,19,0,418
+2018,postseason,1,Texas,9,0,1076
+2018,postseason,1,Oklahoma,4,0,1356
+2018,postseason,1,Notre Dame,5,0,1286
+2018,postseason,1,Cincinnati,24,0,171
+2018,postseason,1,UCF,11,0,898
+2018,postseason,1,Clemson,1,61,1525
+2018,postseason,1,Syracuse,15,0,683
+2018,postseason,1,Utah State,22,0,188
+2018,postseason,1,Boise State,23,0,184
+2018,postseason,1,Fresno State,18,0,466
+2018,regular,11,Georgia,5,0,1263
+2018,regular,11,Florida,19,0,400
+2018,regular,11,Kentucky,12,0,780
+2018,regular,11,Iowa State,23,0,230
+2018,regular,11,West Virginia,7,0,1065
+2018,regular,11,Washington,20,0,342
+2018,regular,11,Washington State,10,0,1010
+2018,regular,11,LSU,9,0,1020
+2018,regular,11,Alabama,1,60,1500
+2018,regular,11,Mississippi State,18,0,486
+2018,regular,11,Ohio State,8,0,1025
+2018,regular,11,Michigan State,24,0,215
+2018,regular,11,Michigan,4,0,1304
+2018,regular,11,Penn State,21,0,278
+2018,regular,11,Texas,15,0,559
+2018,regular,11,Oklahoma,6,0,1181
+2018,regular,11,Notre Dame,3,0,1381
+2018,regular,11,Cincinnati,25,0,141
+2018,regular,11,UCF,11,0,1001
+2018,regular,11,Boston College,17,0,490
+2018,regular,11,Clemson,2,0,1435
+2018,regular,11,NC State,22,0,264
+2018,regular,11,Syracuse,13,0,624
+2018,regular,11,Utah State,14,0,586
+2018,regular,11,Fresno State,16,0,506
+2018,regular,10,Georgia,6,0,1202
+2018,regular,10,Florida,13,0,734
+2018,regular,10,Kentucky,11,0,905
+2018,regular,10,West Virginia,12,0,891
+2018,regular,10,Washington State,10,0,938
+2018,regular,10,LSU,4,0,1317
+2018,regular,10,Utah,16,0,593
+2018,regular,10,Alabama,1,60,1500
+2018,regular,10,Mississippi State,21,0,204
+2018,regular,10,Texas A&M,25,0,132
+2018,regular,10,Ohio State,8,0,1022
+2018,regular,10,Michigan,5,0,1240
+2018,regular,10,Penn State,14,0,733
+2018,regular,10,Iowa,19,0,323
+2018,regular,10,Texas,15,0,719
+2018,regular,10,Oklahoma,7,0,1132
+2018,regular,10,Notre Dame,3,0,1374
+2018,regular,10,UCF,9,0,1014
+2018,regular,10,Houston,17,0,403
+2018,regular,10,Boston College,24,0,169
+2018,regular,10,Clemson,2,0,1433
+2018,regular,10,Virginia,23,0,175
+2018,regular,10,Syracuse,22,0,192
+2018,regular,10,Utah State,18,0,340
+2018,regular,10,Fresno State,20,0,261
+2018,regular,9,Georgia,7,0,1136
+2018,regular,9,Florida,9,0,998
+2018,regular,9,Kentucky,12,0,754
+2018,regular,9,West Virginia,13,0,747
+2018,regular,9,Oregon,19,0,450
+2018,regular,9,Stanford,24,0,144
+2018,regular,9,Washington,15,0,677
+2018,regular,9,Washington State,14,0,692
+2018,regular,9,LSU,4,0,1327
+2018,regular,9,Utah,23,0,180
+2018,regular,9,Alabama,1,61,1525
+2018,regular,9,Texas A&M,16,0,622
+2018,regular,9,Ohio State,11,0,958
+2018,regular,9,Michigan,5,0,1250
+2018,regular,9,Penn State,17,0,528
+2018,regular,9,Wisconsin,20,0,357
+2018,regular,9,Iowa,18,0,489
+2018,regular,9,Texas,6,0,1186
+2018,regular,9,Oklahoma,8,0,1065
+2018,regular,9,Notre Dame,3,0,1400
+2018,regular,9,App State,25,0,79
+2018,regular,9,South Florida,21,0,291
+2018,regular,9,UCF,10,0,996
+2018,regular,9,Clemson,2,0,1454
+2018,regular,9,NC State,22,0,186
+2018,regular,8,Georgia,8,0,1085
+2018,regular,8,Florida,11,0,931
+2018,regular,8,Kentucky,14,0,678
+2018,regular,8,West Virginia,13,0,700
+2018,regular,8,Oregon,12,0,917
+2018,regular,8,Washington,15,0,640
+2018,regular,8,Washington State,25,0,136
+2018,regular,8,LSU,5,0,1244
+2018,regular,8,Alabama,1,60,1524
+2018,regular,8,Mississippi State,22,0,231
+2018,regular,8,Texas A&M,17,0,551
+2018,regular,8,Ohio State,2,1,1457
+2018,regular,8,Michigan State,24,0,199
+2018,regular,8,Michigan,6,0,1146
+2018,regular,8,Penn State,18,0,523
+2018,regular,8,Wisconsin,23,0,226
+2018,regular,8,Iowa,19,0,266
+2018,regular,8,Texas,7,0,1144
+2018,regular,8,Oklahoma,9,0,999
+2018,regular,8,Notre Dame,4,0,1355
+2018,regular,8,South Florida,21,0,242
+2018,regular,8,Cincinnati,20,0,243
+2018,regular,8,UCF,10,0,979
+2018,regular,8,Clemson,3,0,1392
+2018,regular,8,NC State,16,0,592
+2018,regular,7,Georgia,2,0,1426
+2018,regular,7,Florida,14,0,719
+2018,regular,7,Kentucky,18,0,485
+2018,regular,7,West Virginia,6,0,1174
+2018,regular,7,Oregon,17,0,505
+2018,regular,7,Washington,7,0,1098
+2018,regular,7,Auburn,21,0,335
+2018,regular,7,LSU,13,0,794
+2018,regular,7,Colorado,19,0,419
+2018,regular,7,Alabama,1,59,1522
+2018,regular,7,Mississippi State,24,0,136
+2018,regular,7,Texas A&M,22,0,257
+2018,regular,7,Ohio State,3,1,1420
+2018,regular,7,Michigan,12,0,875
+2018,regular,7,Penn State,8,0,1097
+2018,regular,7,Wisconsin,15,0,710
+2018,regular,7,Texas,9,0,956
+2018,regular,7,Oklahoma,11,0,879
+2018,regular,7,Notre Dame,5,0,1315
+2018,regular,7,South Florida,23,0,144
+2018,regular,7,Cincinnati,25,0,114
+2018,regular,7,UCF,10,0,917
+2018,regular,7,Clemson,4,1,1331
+2018,regular,7,NC State,20,0,342
+2018,regular,7,Miami,16,0,591
+2018,regular,6,Georgia,2,0,1405
+2018,regular,6,Florida,22,0,210
+2018,regular,6,Kentucky,13,0,707
+2018,regular,6,Oklahoma State,25,0,88
+2018,regular,6,West Virginia,9,0,998
+2018,regular,6,Oregon,18,0,462
+2018,regular,6,Stanford,14,0,700
+2018,regular,6,Washington,10,0,978
+2018,regular,6,Auburn,8,0,1002
+2018,regular,6,LSU,5,0,1233
+2018,regular,6,Colorado,21,0,225
+2018,regular,6,Alabama,1,58,1497
+2018,regular,6,Ohio State,3,1,1395
+2018,regular,6,Michigan State,20,0,281
+2018,regular,6,Michigan,15,0,687
+2018,regular,6,Penn State,11,0,920
+2018,regular,6,Wisconsin,16,0,642
+2018,regular,6,Texas,19,0,403
+2018,regular,6,Oklahoma,7,0,1193
+2018,regular,6,Notre Dame,6,0,1216
+2018,regular,6,UCF,12,0,759
+2018,regular,6,Clemson,4,1,1278
+2018,regular,6,NC State,23,0,118
+2018,regular,6,Virginia Tech,24,0,89
+2018,regular,6,Miami,17,0,600
+2018,regular,15,Georgia,6,0,1247
+2018,regular,15,Florida,10,0,894
+2018,regular,15,Kentucky,16,0,639
+2018,regular,15,Iowa State,25,0,110
+2018,regular,15,West Virginia,15,0,694
+2018,regular,15,Washington,9,0,992
+2018,regular,15,Washington State,12,0,845
+2018,regular,15,LSU,11,0,847
+2018,regular,15,Utah,20,0,362
+2018,regular,15,Alabama,1,61,1525
+2018,regular,15,Mississippi State,18,0,375
+2018,regular,15,Missouri,24,0,133
+2018,regular,15,Texas A&M,21,0,359
+2018,regular,15,Ohio State,5,0,1254
+2018,regular,15,Michigan,8,0,1076
+2018,regular,15,Penn State,13,0,773
+2018,regular,15,Army,22,0,209
+2018,regular,15,Texas,14,0,763
+2018,regular,15,Oklahoma,4,0,1327
+2018,regular,15,Notre Dame,3,0,1405
+2018,regular,15,UCF,7,0,1158
+2018,regular,15,Clemson,2,0,1460
+2018,regular,15,Syracuse,17,0,516
+2018,regular,15,Boise State,23,0,144
+2018,regular,15,Fresno State,19,0,373
+2018,regular,14,Georgia,4,0,1336
+2018,regular,14,Florida,11,0,876
+2018,regular,14,Kentucky,16,0,602
+2018,regular,14,Iowa State,24,0,116
+2018,regular,14,West Virginia,15,0,672
+2018,regular,14,Washington,10,0,897
+2018,regular,14,Washington State,12,0,818
+2018,regular,14,LSU,12,0,818
+2018,regular,14,Utah,17,0,536
+2018,regular,14,Alabama,1,61,1525
+2018,regular,14,Mississippi State,20,0,324
+2018,regular,14,Texas A&M,22,0,283
+2018,regular,14,Ohio State,6,0,1229
+2018,regular,14,Michigan,8,0,1058
+2018,regular,14,Penn State,14,0,751
+2018,regular,14,Northwestern,21,0,322
+2018,regular,14,Army,23,0,169
+2018,regular,14,Texas,9,0,959
+2018,regular,14,Oklahoma,5,0,1266
+2018,regular,14,Notre Dame,3,0,1409
+2018,regular,14,UCF,7,0,1146
+2018,regular,14,Clemson,2,0,1458
+2018,regular,14,Syracuse,18,0,475
+2018,regular,14,Boise State,19,0,409
+2018,regular,14,Fresno State,25,0,102
+2018,regular,13,Georgia,5,0,1288
+2018,regular,13,Florida,13,0,707
+2018,regular,13,Kentucky,17,0,508
+2018,regular,13,Iowa State,25,0,123
+2018,regular,13,West Virginia,12,0,822
+2018,regular,13,Washington,16,0,631
+2018,regular,13,Washington State,7,0,1149
+2018,regular,13,LSU,8,0,1064
+2018,regular,13,Utah,18,0,491
+2018,regular,13,Alabama,1,61,1525
+2018,regular,13,Mississippi State,22,0,260
+2018,regular,13,Ohio State,10,0,1019
+2018,regular,13,Michigan,4,0,1327
+2018,regular,13,Penn State,15,0,659
+2018,regular,13,Northwestern,20,0,307
+2018,regular,13,Army,23,0,176
+2018,regular,13,Texas,11,0,856
+2018,regular,13,Oklahoma,6,0,1182
+2018,regular,13,Notre Dame,3,0,1412
+2018,regular,13,UCF,8,0,1064
+2018,regular,13,Clemson,2,0,1455
+2018,regular,13,Syracuse,19,0,427
+2018,regular,13,Pittsburgh,24,0,129
+2018,regular,13,Utah State,14,0,667
+2018,regular,13,Boise State,21,0,287
+2018,regular,12,Georgia,5,0,1288
+2018,regular,12,Florida,15,0,575
+2018,regular,12,Kentucky,20,0,337
+2018,regular,12,Iowa State,18,0,497
+2018,regular,12,West Virginia,7,0,1111
+2018,regular,12,Washington,17,0,501
+2018,regular,12,Washington State,8,0,1052
+2018,regular,12,LSU,10,0,1019
+2018,regular,12,Utah,21,0,307
+2018,regular,12,Alabama,1,61,1525
+2018,regular,12,Mississippi State,25,0,133
+2018,regular,12,Ohio State,9,0,1050
+2018,regular,12,Michigan,4,0,1327
+2018,regular,12,Penn State,16,0,542
+2018,regular,12,Northwestern,24,0,136
+2018,regular,12,Texas,13,0,726
+2018,regular,12,Oklahoma,6,0,1188
+2018,regular,12,Notre Dame,3,0,1406
+2018,regular,12,Cincinnati,19,0,344
+2018,regular,12,UCF,11,0,983
+2018,regular,12,Boston College,22,0,254
+2018,regular,12,Clemson,2,0,1459
+2018,regular,12,Syracuse,12,0,787
+2018,regular,12,Utah State,14,0,689
+2018,regular,12,Boise State,23,0,147
+2018,regular,5,Georgia,2,0,1422
+2018,regular,5,Kentucky,17,0,541
+2018,regular,5,Texas Tech,25,0,106
+2018,regular,5,West Virginia,12,0,923
+2018,regular,5,Oregon,19,0,297
+2018,regular,5,Stanford,7,0,1143
+2018,regular,5,Washington,11,0,946
+2018,regular,5,California,24,0,118
+2018,regular,5,BYU,20,0,270
+2018,regular,5,Auburn,10,0,987
+2018,regular,5,LSU,5,0,1238
+2018,regular,5,Alabama,1,60,1523
+2018,regular,5,Mississippi State,23,0,241
+2018,regular,5,Ohio State,4,0,1363
+2018,regular,5,Michigan State,21,0,256
+2018,regular,5,Michigan,14,0,698
+2018,regular,5,Penn State,9,0,1001
+2018,regular,5,Wisconsin,15,0,662
+2018,regular,5,Texas,18,0,308
+2018,regular,5,Oklahoma,6,0,1201
+2018,regular,5,Notre Dame,8,0,1067
+2018,regular,5,UCF,13,0,727
+2018,regular,5,Clemson,3,1,1409
+2018,regular,5,Miami,16,0,571
+2018,regular,5,Duke,22,0,244
+2018,regular,4,Georgia,2,0,1416
+2018,regular,4,Oklahoma State,15,0,587
+2018,regular,4,TCU,17,0,502
+2018,regular,4,West Virginia,12,0,841
+2018,regular,4,Oregon,20,0,399
+2018,regular,4,Stanford,7,0,1055
+2018,regular,4,Washington,10,0,947
+2018,regular,4,BYU,25,0,75
+2018,regular,4,Auburn,9,0,958
+2018,regular,4,LSU,6,0,1241
+2018,regular,4,Alabama,1,58,1521
+2018,regular,4,Mississippi State,14,0,790
+2018,regular,4,Texas A&M,22,0,193
+2018,regular,4,Ohio State,4,0,1357
+2018,regular,4,Michigan State,24,0,86
+2018,regular,4,Michigan,19,0,448
+2018,regular,4,Penn State,10,0,947
+2018,regular,4,Wisconsin,18,0,486
+2018,regular,4,Oklahoma,5,0,1283
+2018,regular,4,Notre Dame,8,0,1034
+2018,regular,4,UCF,16,0,556
+2018,regular,4,Boston College,23,0,130
+2018,regular,4,Clemson,3,3,1405
+2018,regular,4,Virginia Tech,13,0,816
+2018,regular,4,Miami,21,0,362
+2018,regular,3,Georgia,3,0,1407
+2018,regular,3,Oklahoma State,24,0,119
+2018,regular,3,TCU,15,0,678
+2018,regular,3,West Virginia,14,0,793
+2018,regular,3,Oregon,20,0,301
+2018,regular,3,Stanford,9,0,992
+2018,regular,3,Washington,10,0,884
+2018,regular,3,USC,22,0,250
+2018,regular,3,Auburn,7,0,1224
+2018,regular,3,LSU,12,0,830
+2018,regular,3,Arizona State,23,0,139
+2018,regular,3,Alabama,1,54,1517
+2018,regular,3,Mississippi State,16,0,654
+2018,regular,3,Ohio State,4,0,1288
+2018,regular,3,Michigan State,25,0,104
+2018,regular,3,Michigan,19,0,385
+2018,regular,3,Penn State,11,0,836
+2018,regular,3,Wisconsin,6,1,1227
+2018,regular,3,Oklahoma,5,0,1263
+2018,regular,3,Notre Dame,8,0,1022
+2018,regular,3,UCF,18,0,494
+2018,regular,3,Clemson,2,6,1430
+2018,regular,3,Virginia Tech,13,0,794
+2018,regular,3,Miami,21,0,299
+2018,regular,3,Boise State,17,0,500
+2018,regular,2,Georgia,3,0,1350
+2018,regular,2,Florida,25,0,89
+2018,regular,2,South Carolina,24,0,125
+2018,regular,2,TCU,16,0,632
+2018,regular,2,West Virginia,14,0,762
+2018,regular,2,Oregon,23,0,217
+2018,regular,2,Stanford,10,0,865
+2018,regular,2,Washington,9,0,870
+2018,regular,2,USC,17,0,628
+2018,regular,2,Auburn,7,0,1236
+2018,regular,2,LSU,11,0,801
+2018,regular,2,Alabama,1,48,1511
+2018,regular,2,Mississippi State,18,0,538
+2018,regular,2,Ohio State,4,0,1262
+2018,regular,2,Michigan State,15,0,684
+2018,regular,2,Michigan,21,0,318
+2018,regular,2,Penn State,13,0,768
+2018,regular,2,Wisconsin,5,1,1258
+2018,regular,2,Oklahoma,6,0,1251
+2018,regular,2,Notre Dame,8,0,1080
+2018,regular,2,UCF,19,0,407
+2018,regular,2,Clemson,2,12,1467
+2018,regular,2,Virginia Tech,12,0,777
+2018,regular,2,Miami,22,0,241
+2018,regular,2,Boise State,20,0,391
+2018,regular,1,Georgia,3,0,1350
+2018,regular,1,TCU,16,0,533
+2018,regular,1,West Virginia,17,0,511
+2018,regular,1,Oregon,24,0,148
+2018,regular,1,Stanford,13,0,778
+2018,regular,1,Washington,6,0,1215
+2018,regular,1,USC,15,0,543
+2018,regular,1,Auburn,9,0,1013
+2018,regular,1,LSU,25,0,106
+2018,regular,1,Alabama,1,42,1505
+2018,regular,1,Mississippi State,18,0,450
+2018,regular,1,Ohio State,5,0,1256
+2018,regular,1,Michigan State,11,0,877
+2018,regular,1,Michigan,14,0,773
+2018,regular,1,Penn State,10,0,1012
+2018,regular,1,Wisconsin,4,1,1271
+2018,regular,1,Texas,23,0,216
+2018,regular,1,Oklahoma,7,0,1173
+2018,regular,1,Notre Dame,12,0,804
+2018,regular,1,UCF,21,0,312
+2018,regular,1,Florida State,19,0,384
+2018,regular,1,Clemson,2,18,1476
+2018,regular,1,Virginia Tech,20,0,351
+2018,regular,1,Miami,8,0,1027
+2018,regular,1,Boise State,22,0,292
+2019,postseason,1,Georgia,4,0,1336
+2019,postseason,1,Florida,6,0,1211
+2019,postseason,1,Baylor,13,0,827
+2019,postseason,1,Oregon,5,0,1249
+2019,postseason,1,Auburn,14,0,726
+2019,postseason,1,LSU,1,62,1550
+2019,postseason,1,Utah,16,0,543
+2019,postseason,1,Alabama,8,0,1159
+2019,postseason,1,Ohio State,3,0,1426
+2019,postseason,1,Michigan,18,0,468
+2019,postseason,1,Penn State,9,0,1038
+2019,postseason,1,Wisconsin,11,0,883
+2019,postseason,1,Minnesota,10,0,952
+2019,postseason,1,Iowa,15,0,699
+2019,postseason,1,Texas,25,0,69
+2019,postseason,1,Oklahoma,7,0,1179
+2019,postseason,1,Notre Dame,12,0,879
+2019,postseason,1,App State,19,0,466
+2019,postseason,1,Cincinnati,21,0,343
+2019,postseason,1,UCF,24,0,78
+2019,postseason,1,Navy,20,0,415
+2019,postseason,1,Memphis,17,0,528
+2019,postseason,1,Clemson,2,0,1487
+2019,postseason,1,Boise State,23,0,188
+2019,postseason,1,Air Force,22,0,209
+2019,regular,16,Georgia,5,0,1241
+2019,regular,16,Florida,6,0,1167
+2019,regular,16,Oklahoma State,25,0,70
+2019,regular,16,Baylor,8,0,1039
+2019,regular,16,Oregon,7,0,1141
+2019,regular,16,USC,22,0,195
+2019,regular,16,Auburn,9,0,1011
+2019,regular,16,LSU,1,47,1535
+2019,regular,16,Utah,12,0,909
+2019,regular,16,Alabama,9,0,1011
+2019,regular,16,Ohio State,2,12,1488
+2019,regular,16,Michigan,17,0,597
+2019,regular,16,Penn State,13,0,888
+2019,regular,16,Wisconsin,11,0,944
+2019,regular,16,Minnesota,16,0,645
+2019,regular,16,Iowa,19,0,494
+2019,regular,16,Oklahoma,4,0,1364
+2019,regular,16,Notre Dame,14,0,709
+2019,regular,16,App State,20,0,355
+2019,regular,16,Cincinnati,23,0,183
+2019,regular,16,Navy,21,0,246
+2019,regular,16,Memphis,15,0,675
+2019,regular,16,Clemson,3,3,1441
+2019,regular,16,Boise State,18,0,500
+2019,regular,16,Air Force,24,0,97
+2019,regular,15,Georgia,4,0,1356
+2019,regular,15,Florida,7,0,1135
+2019,regular,15,Baylor,8,0,1074
+2019,regular,15,Oregon,13,0,799
+2019,regular,15,USC,24,0,157
+2019,regular,15,Auburn,11,0,957
+2019,regular,15,LSU,1,40,1528
+2019,regular,15,Utah,5,0,1275
+2019,regular,15,Alabama,9,0,995
+2019,regular,15,Ohio State,2,19,1498
+2019,regular,15,Michigan,17,0,603
+2019,regular,15,Penn State,12,0,890
+2019,regular,15,Wisconsin,10,0,971
+2019,regular,15,Minnesota,15,0,683
+2019,regular,15,Iowa,18,0,537
+2019,regular,15,Oklahoma,6,0,1257
+2019,regular,15,Notre Dame,14,0,734
+2019,regular,15,App State,20,0,288
+2019,regular,15,Cincinnati,21,0,237
+2019,regular,15,Navy,23,0,216
+2019,regular,15,Memphis,16,0,615
+2019,regular,15,Clemson,3,3,1437
+2019,regular,15,Virginia,22,0,231
+2019,regular,15,Boise State,19,0,463
+2019,regular,15,Air Force,25,0,65
+2019,regular,14,Georgia,4,0,1347
+2019,regular,14,Florida,8,0,1058
+2019,regular,14,Oklahoma State,21,0,266
+2019,regular,14,Baylor,11,0,910
+2019,regular,14,Oregon,14,0,784
+2019,regular,14,USC,25,0,79
+2019,regular,14,Auburn,16,0,635
+2019,regular,14,LSU,1,50,1537
+2019,regular,14,Utah,6,0,1231
+2019,regular,14,Alabama,5,0,1283
+2019,regular,14,Ohio State,2,9,1486
+2019,regular,14,Michigan,10,0,913
+2019,regular,14,Penn State,12,0,903
+2019,regular,14,Wisconsin,13,0,791
+2019,regular,14,Minnesota,9,0,996
+2019,regular,14,Iowa,19,0,510
+2019,regular,14,Oklahoma,7,0,1189
+2019,regular,14,Notre Dame,15,0,701
+2019,regular,14,App State,22,0,206
+2019,regular,14,Cincinnati,18,0,518
+2019,regular,14,Navy,24,0,99
+2019,regular,14,Memphis,17,0,535
+2019,regular,14,Clemson,3,3,1440
+2019,regular,14,Virginia Tech,23,0,147
+2019,regular,14,Boise State,20,0,410
+2019,regular,13,Georgia,4,0,1343
+2019,regular,13,Florida,10,0,984
+2019,regular,13,Oklahoma State,22,0,200
+2019,regular,13,Baylor,13,0,787
+2019,regular,13,Oregon,6,0,1243
+2019,regular,13,Auburn,16,0,623
+2019,regular,13,LSU,1,54,1542
+2019,regular,13,Utah,7,0,1155
+2019,regular,13,Alabama,5,0,1263
+2019,regular,13,Texas A&M,24,0,132
+2019,regular,13,Ohio State,2,5,1478
+2019,regular,13,Michigan,12,0,829
+2019,regular,13,Penn State,9,0,1030
+2019,regular,13,Wisconsin,14,0,746
+2019,regular,13,Minnesota,11,0,902
+2019,regular,13,Iowa,19,0,493
+2019,regular,13,Oklahoma,8,0,1144
+2019,regular,13,Notre Dame,15,0,676
+2019,regular,13,App State,23,0,154
+2019,regular,13,Cincinnati,17,0,536
+2019,regular,13,Memphis,18,0,520
+2019,regular,13,SMU,21,0,328
+2019,regular,13,Clemson,3,3,1442
+2019,regular,13,Virginia Tech,25,0,61
+2019,regular,13,Boise State,20,0,379
+2019,regular,12,Georgia,5,0,1267
+2019,regular,12,Florida,11,0,934
+2019,regular,12,Oklahoma State,25,0,77
+2019,regular,12,Baylor,12,0,932
+2019,regular,12,Oregon,6,0,1224
+2019,regular,12,Auburn,13,0,871
+2019,regular,12,LSU,1,54,1542
+2019,regular,12,Utah,8,0,1099
+2019,regular,12,Alabama,4,0,1312
+2019,regular,12,Ohio State,2,5,1480
+2019,regular,12,Michigan,14,0,744
+2019,regular,12,Penn State,9,0,1003
+2019,regular,12,Indiana,24,0,108
+2019,regular,12,Wisconsin,15,0,657
+2019,regular,12,Minnesota,7,0,1164
+2019,regular,12,Iowa,23,0,197
+2019,regular,12,Texas,22,0,199
+2019,regular,12,Oklahoma,10,0,1000
+2019,regular,12,Notre Dame,16,0,593
+2019,regular,12,Cincinnati,17,0,567
+2019,regular,12,Navy,21,0,228
+2019,regular,12,Memphis,18,0,510
+2019,regular,12,SMU,20,0,346
+2019,regular,12,Clemson,3,3,1441
+2019,regular,12,Boise State,19,0,371
+2019,regular,7,Georgia,3,3,1393
+2019,regular,7,Florida,7,0,1163
+2019,regular,7,Baylor,22,0,260
+2019,regular,7,Oregon,13,0,828
+2019,regular,7,Auburn,12,0,920
+2019,regular,7,LSU,5,2,1352
+2019,regular,7,Utah,15,0,624
+2019,regular,7,Arizona State,18,0,388
+2019,regular,7,Alabama,1,32,1503
+2019,regular,7,Texas A&M,24,0,165
+2019,regular,7,Ohio State,3,10,1393
+2019,regular,7,Michigan,16,0,618
+2019,regular,7,Penn State,10,0,958
+2019,regular,7,Wisconsin,8,0,1105
+2019,regular,7,Iowa,17,0,454
+2019,regular,7,Texas,11,0,947
+2019,regular,7,Oklahoma,6,0,1268
+2019,regular,7,Notre Dame,9,0,1046
+2019,regular,7,Cincinnati,25,0,118
+2019,regular,7,Memphis,23,0,189
+2019,regular,7,SMU,21,0,285
+2019,regular,7,Clemson,2,15,1433
+2019,regular,7,Wake Forest,19,0,380
+2019,regular,7,Virginia,20,0,353
+2019,regular,7,Boise State,14,0,654
+2019,regular,6,Georgia,3,4,1375
+2019,regular,6,Florida,10,0,986
+2019,regular,6,Oklahoma State,21,0,215
+2019,regular,6,Oregon,13,0,817
+2019,regular,6,Washington,15,0,603
+2019,regular,6,Auburn,7,0,1186
+2019,regular,6,LSU,5,0,1322
+2019,regular,6,Utah,17,0,534
+2019,regular,6,Arizona State,20,0,249
+2019,regular,6,Alabama,1,29,1478
+2019,regular,6,Texas A&M,25,0,147
+2019,regular,6,Ohio State,4,7,1324
+2019,regular,6,Michigan State,25,0,147
+2019,regular,6,Michigan,19,0,350
+2019,regular,6,Penn State,12,0,878
+2019,regular,6,Wisconsin,8,0,1046
+2019,regular,6,Iowa,14,0,731
+2019,regular,6,Texas,11,0,919
+2019,regular,6,Oklahoma,6,0,1264
+2019,regular,6,Notre Dame,9,0,996
+2019,regular,6,UCF,18,0,352
+2019,regular,6,SMU,24,0,151
+2019,regular,6,Clemson,2,18,1426
+2019,regular,6,Wake Forest,22,0,190
+2019,regular,6,Virginia,23,0,186
+2019,regular,6,Boise State,16,0,559
+2019,regular,5,Georgia,3,1,1400
+2019,regular,5,Florida,9,0,1022
+2019,regular,5,Kansas State,24,0,230
+2019,regular,5,Oregon,13,0,839
+2019,regular,5,Washington,17,0,498
+2019,regular,5,California,15,0,547
+2019,regular,5,USC,21,0,257
+2019,regular,5,Auburn,7,0,1169
+2019,regular,5,LSU,4,0,1344
+2019,regular,5,Utah,19,0,426
+2019,regular,5,Alabama,2,6,1485
+2019,regular,5,Texas A&M,23,0,233
+2019,regular,5,Ohio State,5,0,1288
+2019,regular,5,Michigan State,25,0,104
+2019,regular,5,Michigan,20,0,287
+2019,regular,5,Penn State,12,0,848
+2019,regular,5,Wisconsin,8,0,1071
+2019,regular,5,Iowa,14,0,714
+2019,regular,5,Texas,11,0,968
+2019,regular,5,Oklahoma,6,0,1283
+2019,regular,5,Notre Dame,10,0,989
+2019,regular,5,UCF,22,0,252
+2019,regular,5,Clemson,1,55,1543
+2019,regular,5,Virginia,18,0,430
+2019,regular,5,Boise State,16,0,524
+2019,regular,4,Georgia,3,0,1386
+2019,regular,4,Florida,9,0,959
+2019,regular,4,TCU,25,0,104
+2019,regular,4,Oregon,16,0,670
+2019,regular,4,Washington,22,0,183
+2019,regular,4,California,23,0,164
+2019,regular,4,Washington State,19,0,452
+2019,regular,4,Auburn,8,0,1079
+2019,regular,4,LSU,4,0,1339
+2019,regular,4,Utah,10,0,929
+2019,regular,4,Arizona State,24,0,156
+2019,regular,4,Alabama,2,5,1488
+2019,regular,4,Texas A&M,17,0,665
+2019,regular,4,Ohio State,6,0,1292
+2019,regular,4,Michigan,11,0,917
+2019,regular,4,Penn State,13,0,726
+2019,regular,4,Wisconsin,13,0,726
+2019,regular,4,Iowa,18,0,539
+2019,regular,4,Texas,12,0,888
+2019,regular,4,Oklahoma,5,0,1310
+2019,regular,4,Notre Dame,7,0,1099
+2019,regular,4,UCF,15,0,703
+2019,regular,4,Clemson,1,57,1545
+2019,regular,4,Virginia,21,0,252
+2019,regular,4,Boise State,20,0,277
+2019,regular,3,Georgia,3,0,1385
+2019,regular,3,Florida,9,0,997
+2019,regular,3,Oregon,15,0,677
+2019,regular,3,Washington,23,0,161
+2019,regular,3,Washington State,20,0,343
+2019,regular,3,USC,24,0,137
+2019,regular,3,Auburn,8,0,1056
+2019,regular,3,LSU,4,0,1336
+2019,regular,3,Utah,11,0,905
+2019,regular,3,Alabama,2,6,1489
+2019,regular,3,Texas A&M,16,0,643
+2019,regular,3,Ohio State,6,0,1291
+2019,regular,3,Michigan State,18,0,495
+2019,regular,3,Maryland,21,0,207
+2019,regular,3,Michigan,10,0,936
+2019,regular,3,Penn State,13,0,781
+2019,regular,3,Wisconsin,14,0,714
+2019,regular,3,Iowa,19,0,473
+2019,regular,3,Texas,12,0,877
+2019,regular,3,Oklahoma,5,0,1315
+2019,regular,3,Notre Dame,7,0,1072
+2019,regular,3,UCF,17,0,544
+2019,regular,3,Clemson,1,56,1544
+2019,regular,3,Virginia,25,0,122
+2019,regular,3,Boise State,22,0,164
+2019,regular,2,Georgia,3,0,1407
+2019,regular,2,Florida,11,0,940
+2019,regular,2,Iowa State,25,0,86
+2019,regular,2,Oregon,16,0,568
+2019,regular,2,Stanford,23,0,198
+2019,regular,2,Washington,14,0,768
+2019,regular,2,Washington State,22,0,244
+2019,regular,2,Auburn,10,0,958
+2019,regular,2,LSU,6,0,1233
+2019,regular,2,Utah,13,0,826
+2019,regular,2,Alabama,2,8,1493
+2019,regular,2,Texas A&M,12,0,862
+2019,regular,2,Ohio State,5,0,1270
+2019,regular,2,Michigan State,19,0,409
+2019,regular,2,Michigan,7,0,1126
+2019,regular,2,Penn State,15,0,688
+2019,regular,2,Wisconsin,17,0,519
+2019,regular,2,Nebraska,25,0,86
+2019,regular,2,Iowa,20,0,351
+2019,regular,2,Texas,9,0,1032
+2019,regular,2,Oklahoma,4,0,1337
+2019,regular,2,Notre Dame,8,0,1037
+2019,regular,2,UCF,18,0,445
+2019,regular,2,Clemson,1,54,1542
+2019,regular,2,Syracuse,21,0,246
+2019,regular,2,Boise State,24,0,179
+2019,regular,1,Georgia,3,0,1403
+2019,regular,1,Florida,8,0,1054
+2019,regular,1,Iowa State,21,0,302
+2019,regular,1,Oregon,11,0,860
+2019,regular,1,Stanford,25,0,141
+2019,regular,1,Washington,13,0,786
+2019,regular,1,Washington State,23,0,200
+2019,regular,1,Auburn,16,0,578
+2019,regular,1,LSU,6,0,1199
+2019,regular,1,Utah,14,0,772
+2019,regular,1,Alabama,2,10,1496
+2019,regular,1,Texas A&M,12,0,852
+2019,regular,1,Ohio State,5,0,1261
+2019,regular,1,Michigan State,18,0,377
+2019,regular,1,Michigan,7,0,1164
+2019,regular,1,Penn State,15,0,651
+2019,regular,1,Wisconsin,19,0,370
+2019,regular,1,Nebraska,24,0,154
+2019,regular,1,Iowa,20,0,330
+2019,regular,1,Texas,10,0,1005
+2019,regular,1,Oklahoma,4,0,1331
+2019,regular,1,Notre Dame,9,0,1044
+2019,regular,1,UCF,17,0,410
+2019,regular,1,Clemson,1,52,1540
+2019,regular,1,Syracuse,22,0,209
+2019,regular,11,Georgia,6,0,1196
+2019,regular,11,Florida,10,0,938
+2019,regular,11,Kansas State,20,0,364
+2019,regular,11,Baylor,11,0,909
+2019,regular,11,Oregon,7,0,1180
+2019,regular,11,Auburn,12,0,901
+2019,regular,11,LSU,1,17,1479
+2019,regular,11,Utah,8,0,1090
+2019,regular,11,Alabama,2,21,1472
+2019,regular,11,Ohio State,3,17,1467
+2019,regular,11,Michigan,14,0,780
+2019,regular,11,Penn State,5,0,1306
+2019,regular,11,Wisconsin,16,0,558
+2019,regular,11,Minnesota,13,0,831
+2019,regular,11,Iowa,18,0,491
+2019,regular,11,Oklahoma,9,0,1045
+2019,regular,11,Notre Dame,15,0,571
+2019,regular,11,Cincinnati,17,0,527
+2019,regular,11,Navy,25,0,83
+2019,regular,11,Memphis,19,0,448
+2019,regular,11,SMU,23,0,250
+2019,regular,11,Clemson,4,7,1406
+2019,regular,11,Wake Forest,22,0,296
+2019,regular,11,Boise State,21,0,310
+2019,regular,11,San Diego State,24,0,87
+2019,regular,10,Georgia,8,0,1093
+2019,regular,10,Florida,6,0,1226
+2019,regular,10,Kansas State,22,0,218
+2019,regular,10,Baylor,12,0,882
+2019,regular,10,Oregon,7,0,1108
+2019,regular,10,Auburn,11,0,910
+2019,regular,10,LSU,1,17,1476
+2019,regular,10,Utah,9,0,1032
+2019,regular,10,Alabama,2,21,1474
+2019,regular,10,Ohio State,3,17,1468
+2019,regular,10,Michigan,14,0,744
+2019,regular,10,Penn State,5,0,1302
+2019,regular,10,Wisconsin,18,0,513
+2019,regular,10,Minnesota,13,0,778
+2019,regular,10,Iowa,19,0,456
+2019,regular,10,Oklahoma,10,0,1017
+2019,regular,10,Notre Dame,16,0,563
+2019,regular,10,App State,20,0,393
+2019,regular,10,Cincinnati,17,0,524
+2019,regular,10,Memphis,24,0,188
+2019,regular,10,SMU,15,0,666
+2019,regular,10,Clemson,4,7,1406
+2019,regular,10,Wake Forest,23,0,200
+2019,regular,10,Boise State,21,0,280
+2019,regular,10,San Diego State,25,0,50
+2019,regular,9,Georgia,10,0,1031
+2019,regular,9,Florida,7,0,1138
+2019,regular,9,Baylor,14,0,732
+2019,regular,9,Iowa State,23,0,185
+2019,regular,9,Oregon,11,0,979
+2019,regular,9,Auburn,9,0,1054
+2019,regular,9,LSU,2,16,1462
+2019,regular,9,Utah,12,0,852
+2019,regular,9,Arizona State,24,0,134
+2019,regular,9,Alabama,1,24,1486
+2019,regular,9,Ohio State,3,13,1429
+2019,regular,9,Michigan,19,0,440
+2019,regular,9,Penn State,6,0,1224
+2019,regular,9,Wisconsin,13,0,767
+2019,regular,9,Minnesota,17,0,577
+2019,regular,9,Iowa,20,0,347
+2019,regular,9,Texas,15,0,627
+2019,regular,9,Oklahoma,5,0,1343
+2019,regular,9,Notre Dame,8,0,1058
+2019,regular,9,App State,21,0,286
+2019,regular,9,Cincinnati,18,0,468
+2019,regular,9,SMU,16,0,587
+2019,regular,9,Clemson,4,9,1408
+2019,regular,9,Wake Forest,25,0,118
+2019,regular,9,Boise State,22,0,225
+2019,regular,8,Georgia,10,0,995
+2019,regular,8,Florida,9,0,1041
+2019,regular,8,Baylor,18,0,470
+2019,regular,8,Oregon,12,0,906
+2019,regular,8,Washington,25,0,107
+2019,regular,8,Auburn,11,0,985
+2019,regular,8,LSU,2,12,1449
+2019,regular,8,Utah,13,0,729
+2019,regular,8,Arizona State,17,0,524
+2019,regular,8,Alabama,1,30,1503
+2019,regular,8,Missouri,22,0,233
+2019,regular,8,Ohio State,4,9,1404
+2019,regular,8,Michigan,16,0,648
+2019,regular,8,Penn State,7,0,1129
+2019,regular,8,Wisconsin,6,0,1245
+2019,regular,8,Minnesota,20,0,330
+2019,regular,8,Iowa,23,0,210
+2019,regular,8,Texas,15,0,672
+2019,regular,8,Oklahoma,5,0,1333
+2019,regular,8,Notre Dame,8,0,1042
+2019,regular,8,App State,24,0,148
+2019,regular,8,Cincinnati,21,0,308
+2019,regular,8,SMU,19,0,398
+2019,regular,8,Clemson,3,11,1427
+2019,regular,8,Boise State,14,0,716
+2020,regular,16,Georgia,10,0,968
+2020,regular,16,Florida,11,0,940
+2020,regular,16,Iowa State,8,0,1059
+2020,regular,16,USC,13,0,774
+2020,regular,16,BYU,14,0,724
+2020,regular,16,Liberty,22,0,184
+2020,regular,16,Alabama,1,62,1550
+2020,regular,16,Buffalo,23,0,183
+2020,regular,16,Texas A&M,5,0,1286
+2020,regular,16,Ohio State,3,0,1405
+2020,regular,16,Indiana,7,0,1140
+2020,regular,16,Iowa,18,0,502
+2020,regular,16,Northwestern,15,0,691
+2020,regular,16,Texas,21,0,227
+2020,regular,16,Oklahoma,12,0,902
+2020,regular,16,Notre Dame,2,0,1482
+2020,regular,16,Louisiana,17,0,566
+2020,regular,16,Coastal Carolina,9,0,994
+2020,regular,16,Tulsa,20,0,408
+2020,regular,16,Cincinnati,6,0,1248
+2020,regular,16,Clemson,4,0,1388
+2020,regular,16,NC State,24,0,137
+2020,regular,16,Miami,19,0,454
+2020,regular,16,North Carolina,16,0,631
+2020,regular,16,San José State,25,0,124
+2020,regular,15,Georgia,12,0,914
+2020,regular,15,Florida,6,0,1233
+2020,regular,15,Iowa State,10,0,947
+2020,regular,15,USC,16,0,624
+2020,regular,15,BYU,14,0,713
+2020,regular,15,Liberty,22,0,191
+2020,regular,15,Colorado,21,0,253
+2020,regular,15,Alabama,1,62,1550
+2020,regular,15,Buffalo,24,0,145
+2020,regular,15,Texas A&M,5,0,1274
+2020,regular,15,Ohio State,3,0,1407
+2020,regular,15,Indiana,8,0,1047
+2020,regular,15,Wisconsin,25,0,115
+2020,regular,15,Iowa,19,0,424
+2020,regular,15,Northwestern,15,0,647
+2020,regular,15,Texas,23,0,164
+2020,regular,15,Oklahoma,13,0,837
+2020,regular,15,Notre Dame,2,0,1482
+2020,regular,15,Louisiana,17,0,560
+2020,regular,15,Coastal Carolina,11,0,923
+2020,regular,15,Tulsa,18,0,444
+2020,regular,15,Cincinnati,7,0,1204
+2020,regular,15,Clemson,4,0,1387
+2020,regular,15,Miami,9,0,1039
+2020,regular,15,North Carolina,20,0,306
+2020,regular,14,Georgia,11,0,919
+2020,regular,14,Florida,6,0,1226
+2020,regular,14,Oklahoma State,19,0,426
+2020,regular,14,Iowa State,12,0,873
+2020,regular,14,Oregon,21,0,326
+2020,regular,14,Washington,23,0,218
+2020,regular,14,USC,17,0,540
+2020,regular,14,BYU,8,0,1113
+2020,regular,14,Liberty,25,0,67
+2020,regular,14,Alabama,1,62,1550
+2020,regular,14,Marshall,15,0,600
+2020,regular,14,Texas A&M,5,0,1262
+2020,regular,14,Ohio State,3,0,1403
+2020,regular,14,Indiana,10,0,984
+2020,regular,14,Wisconsin,18,0,531
+2020,regular,14,Iowa,24,0,119
+2020,regular,14,Northwestern,16,0,577
+2020,regular,14,Oklahoma,13,0,815
+2020,regular,14,Notre Dame,2,0,1481
+2020,regular,14,Louisiana,20,0,352
+2020,regular,14,Coastal Carolina,14,0,694
+2020,regular,14,Tulsa,22,0,244
+2020,regular,14,Cincinnati,7,0,1204
+2020,regular,14,Clemson,4,0,1392
+2020,regular,14,Miami,9,0,991
+2020,regular,13,Georgia,13,0,828
+2020,regular,13,Florida,6,0,1223
+2020,regular,13,Oklahoma State,21,0,289
+2020,regular,13,Iowa State,15,0,658
+2020,regular,13,Oregon,9,0,951
+2020,regular,13,USC,19,0,461
+2020,regular,13,BYU,8,0,1109
+2020,regular,13,Auburn,22,0,259
+2020,regular,13,Alabama,1,62,1550
+2020,regular,13,Marshall,17,0,542
+2020,regular,13,Texas A&M,5,0,1249
+2020,regular,13,Ohio State,3,0,1440
+2020,regular,13,Indiana,12,0,899
+2020,regular,13,Wisconsin,18,0,540
+2020,regular,13,Northwestern,11,0,922
+2020,regular,13,Texas,20,0,321
+2020,regular,13,Oklahoma,14,0,693
+2020,regular,13,Notre Dame,2,0,1471
+2020,regular,13,Louisiana,23,0,218
+2020,regular,13,Coastal Carolina,16,0,622
+2020,regular,13,Tulsa,24,0,164
+2020,regular,13,Cincinnati,7,0,1201
+2020,regular,13,Clemson,4,0,1358
+2020,regular,13,Miami,10,0,936
+2020,regular,13,North Carolina,25,0,108
+2020,regular,12,Georgia,13,0,824
+2020,regular,12,Florida,6,0,1222
+2020,regular,12,Oklahoma State,14,0,750
+2020,regular,12,Iowa State,17,0,498
+2020,regular,12,Oregon,11,0,949
+2020,regular,12,USC,20,0,377
+2020,regular,12,BYU,8,0,1094
+2020,regular,12,Liberty,21,0,307
+2020,regular,12,Auburn,23,0,187
+2020,regular,12,Alabama,1,60,1548
+2020,regular,12,Marshall,15,0,557
+2020,regular,12,Texas A&M,5,0,1240
+2020,regular,12,Ohio State,3,1,1445
+2020,regular,12,Indiana,9,0,997
+2020,regular,12,Wisconsin,10,0,950
+2020,regular,12,Northwestern,19,0,378
+2020,regular,12,Texas,22,0,296
+2020,regular,12,Oklahoma,18,0,497
+2020,regular,12,Notre Dame,2,1,1467
+2020,regular,12,Louisiana,24,0,177
+2020,regular,12,Coastal Carolina,15,0,557
+2020,regular,12,Tulsa,25,0,155
+2020,regular,12,Cincinnati,7,0,1198
+2020,regular,12,Clemson,4,0,1355
+2020,regular,12,Miami,12,0,940
+2020,regular,11,Georgia,12,0,861
+2020,regular,11,Florida,6,0,1213
+2020,regular,11,Oklahoma State,14,0,762
+2020,regular,11,Iowa State,17,0,491
+2020,regular,11,Oregon,11,0,948
+2020,regular,11,USC,20,0,395
+2020,regular,11,BYU,8,0,1101
+2020,regular,11,Liberty,22,0,260
+2020,regular,11,Auburn,24,0,184
+2020,regular,11,Alabama,1,59,1547
+2020,regular,11,Marshall,16,0,534
+2020,regular,11,Texas A&M,5,0,1223
+2020,regular,11,Ohio State,3,1,1449
+2020,regular,11,Indiana,10,0,956
+2020,regular,11,Wisconsin,13,0,852
+2020,regular,11,Northwestern,23,0,250
+2020,regular,11,Texas,21,0,265
+2020,regular,11,Oklahoma,18,0,467
+2020,regular,11,Notre Dame,2,2,1464
+2020,regular,11,Louisiana,25,0,118
+2020,regular,11,Coastal Carolina,15,0,551
+2020,regular,11,Cincinnati,7,0,1208
+2020,regular,11,SMU,19,0,456
+2020,regular,11,Clemson,4,0,1355
+2020,regular,11,Miami,9,0,958
+2020,regular,10,Georgia,5,0,1289
+2020,regular,10,Florida,8,0,1066
+2020,regular,10,Oklahoma State,14,0,760
+2020,regular,10,Iowa State,17,0,427
+2020,regular,10,Oregon,12,0,831
+2020,regular,10,USC,20,0,354
+2020,regular,10,BYU,9,0,1014
+2020,regular,10,Liberty,25,0,118
+2020,regular,10,Auburn,24,0,144
+2020,regular,10,Alabama,2,29,1513
+2020,regular,10,Marshall,16,0,523
+2020,regular,10,Texas A&M,7,0,1156
+2020,regular,10,Ohio State,3,0,1430
+2020,regular,10,Michigan,23,0,151
+2020,regular,10,Indiana,13,0,765
+2020,regular,10,Wisconsin,10,0,985
+2020,regular,10,Texas,22,0,190
+2020,regular,10,Oklahoma,19,0,405
+2020,regular,10,Notre Dame,4,0,1351
+2020,regular,10,Coastal Carolina,15,0,527
+2020,regular,10,Cincinnati,6,0,1199
+2020,regular,10,SMU,18,0,420
+2020,regular,10,Clemson,1,33,1515
+2020,regular,10,Miami,11,0,946
+2020,regular,10,Boise State,21,0,336
+2020,regular,9,Georgia,5,0,1292
+2020,regular,9,Florida,10,0,933
+2020,regular,9,Oklahoma State,6,0,1201
+2020,regular,9,Kansas State,16,0,562
+2020,regular,9,Iowa State,23,0,205
+2020,regular,9,Oregon,14,0,784
+2020,regular,9,USC,21,0,243
+2020,regular,9,BYU,11,0,906
+2020,regular,9,Alabama,2,10,1494
+2020,regular,9,Marshall,19,0,379
+2020,regular,9,Texas A&M,8,0,1094
+2020,regular,9,Ohio State,3,0,1402
+2020,regular,9,Michigan,13,0,839
+2020,regular,9,Penn State,18,0,443
+2020,regular,9,Indiana,17,0,466
+2020,regular,9,Wisconsin,9,0,950
+2020,regular,9,Oklahoma,24,0,155
+2020,regular,9,Notre Dame,4,0,1353
+2020,regular,9,Coastal Carolina,20,0,282
+2020,regular,9,Cincinnati,7,0,1100
+2020,regular,9,SMU,22,0,208
+2020,regular,9,Clemson,1,52,1539
+2020,regular,9,Miami,12,0,888
+2020,regular,9,North Carolina,15,0,758
+2020,regular,9,Boise State,25,0,113
+2020,regular,8,Georgia,4,0,1300
+2020,regular,8,Florida,10,0,942
+2020,regular,8,Oklahoma State,6,0,1137
+2020,regular,8,Kansas State,20,0,399
+2020,regular,8,Iowa State,17,0,511
+2020,regular,8,Oregon,13,0,841
+2020,regular,8,USC,24,0,192
+2020,regular,8,BYU,12,0,875
+2020,regular,8,Alabama,2,8,1494
+2020,regular,8,Marshall,22,0,227
+2020,regular,8,Texas A&M,7,0,1054
+2020,regular,8,Ohio State,5,0,1223
+2020,regular,8,Michigan,18,0,489
+2020,regular,8,Penn State,8,0,1033
+2020,regular,8,Wisconsin,14,0,677
+2020,regular,8,Minnesota,21,0,234
+2020,regular,8,Notre Dame,3,0,1337
+2020,regular,8,Coastal Carolina,25,0,185
+2020,regular,8,Cincinnati,9,0,1028
+2020,regular,8,SMU,16,0,638
+2020,regular,8,Clemson,1,54,1542
+2020,regular,8,NC State,23,0,199
+2020,regular,8,Virginia Tech,19,0,411
+2020,regular,8,Miami,11,0,887
+2020,regular,8,North Carolina,14,0,677
+2020,regular,7,Georgia,3,1,1430
+2020,regular,7,Florida,10,0,904
+2020,regular,7,Tennessee,18,0,463
+2020,regular,7,Oklahoma State,7,0,1069
+2020,regular,7,Kansas State,22,0,302
+2020,regular,7,Iowa State,20,0,405
+2020,regular,7,Oregon,12,0,817
+2020,regular,7,USC,25,0,124
+2020,regular,7,BYU,15,0,693
+2020,regular,7,Auburn,14,0,703
+2020,regular,7,Alabama,2,2,1463
+2020,regular,7,Texas A&M,11,0,883
+2020,regular,7,Ohio State,6,0,1152
+2020,regular,7,Michigan,19,0,417
+2020,regular,7,Penn State,9,0,970
+2020,regular,7,Wisconsin,16,0,633
+2020,regular,7,Minnesota,24,0,177
+2020,regular,7,Notre Dame,4,0,1317
+2020,regular,7,Louisiana,21,0,342
+2020,regular,7,Cincinnati,8,0,971
+2020,regular,7,SMU,17,0,522
+2020,regular,7,Clemson,1,59,1546
+2020,regular,7,Virginia Tech,23,0,199
+2020,regular,7,Miami,13,0,790
+2020,regular,7,North Carolina,5,0,1190
+2020,regular,6,Georgia,3,0,1380
+2020,regular,6,Florida,4,0,1340
+2020,regular,6,Tennessee,14,0,717
+2020,regular,6,Oklahoma State,10,0,919
+2020,regular,6,Iowa State,24,0,215
+2020,regular,6,Oregon,12,0,786
+2020,regular,6,BYU,15,0,661
+2020,regular,6,Auburn,13,0,731
+2020,regular,6,LSU,17,0,478
+2020,regular,6,Alabama,2,8,1488
+2020,regular,6,Texas A&M,21,0,330
+2020,regular,6,Ohio State,6,2,1165
+2020,regular,6,Michigan,20,0,350
+2020,regular,6,Penn State,9,0,935
+2020,regular,6,Wisconsin,16,0,619
+2020,regular,6,Minnesota,25,0,145
+2020,regular,6,Texas,22,0,228
+2020,regular,6,Notre Dame,5,0,1239
+2020,regular,6,Louisiana,23,0,216
+2020,regular,6,Cincinnati,11,0,895
+2020,regular,6,SMU,18,0,393
+2020,regular,6,Clemson,1,52,1536
+2020,regular,6,Virginia Tech,19,0,391
+2020,regular,6,Miami,7,0,1148
+2020,regular,6,North Carolina,8,0,944
+2020,regular,5,Georgia,4,0,1310
+2020,regular,5,Florida,3,0,1324
+2020,regular,5,Tennessee,21,0,377
+2020,regular,5,Oklahoma State,17,0,555
+2020,regular,5,Oregon,14,0,651
+2020,regular,5,BYU,22,0,295
+2020,regular,5,Auburn,7,0,1133
+2020,regular,5,LSU,20,0,401
+2020,regular,5,Alabama,2,3,1473
+2020,regular,5,Mississippi State,16,0,590
+2020,regular,5,Texas A&M,13,0,705
+2020,regular,5,Ohio State,6,4,1169
+2020,regular,5,Michigan,23,0,277
+2020,regular,5,Penn State,10,0,840
+2020,regular,5,Wisconsin,19,0,510
+2020,regular,5,Texas,9,0,862
+2020,regular,5,Oklahoma,18,0,535
+2020,regular,5,Notre Dame,5,0,1231
+2020,regular,5,Memphis,25,0,196
+2020,regular,5,UCF,11,0,743
+2020,regular,5,Cincinnati,15,0,646
+2020,regular,5,Clemson,1,55,1542
+2020,regular,5,Miami,8,0,1045
+2020,regular,5,North Carolina,12,0,734
+2020,regular,5,Pittsburgh,24,0,248
+2020,regular,4,Georgia,4,0,1320
+2020,regular,4,Florida,5,0,1239
+2020,regular,4,Tennessee,16,0,529
+2020,regular,4,Kentucky,23,0,230
+2020,regular,4,Oklahoma State,15,0,693
+2020,regular,4,BYU,18,0,405
+2020,regular,4,Auburn,8,0,1037
+2020,regular,4,LSU,6,1,1221
+2020,regular,4,Alabama,2,1,1458
+2020,regular,4,Marshall,25,0,108
+2020,regular,4,Texas A&M,10,0,972
+2020,regular,4,Army,22,0,296
+2020,regular,4,Texas,8,0,1037
+2020,regular,4,Oklahoma,3,0,1368
+2020,regular,4,Notre Dame,7,0,1200
+2020,regular,4,Louisiana,19,0,374
+2020,regular,4,Memphis,17,0,510
+2020,regular,4,UCF,13,0,771
+2020,regular,4,Cincinnati,14,0,720
+2020,regular,4,Clemson,1,59,1523
+2020,regular,4,Virginia Tech,20,0,350
+2020,regular,4,Miami,12,0,816
+2020,regular,4,North Carolina,11,0,883
+2020,regular,4,Pittsburgh,21,0,315
+2020,regular,4,Louisville,24,0,115
+2020,regular,3,Georgia,4,0,1324
+2020,regular,3,Florida,5,0,1237
+2020,regular,3,Tennessee,15,0,528
+2020,regular,3,Kentucky,23,0,238
+2020,regular,3,Oklahoma State,11,0,927
+2020,regular,3,BYU,21,0,357
+2020,regular,3,Auburn,8,0,1055
+2020,regular,3,LSU,6,1,1236
+2020,regular,3,Alabama,2,0,1456
+2020,regular,3,Texas A&M,10,0,983
+2020,regular,3,Army,22,0,243
+2020,regular,3,Texas,9,0,1033
+2020,regular,3,Oklahoma,3,0,1361
+2020,regular,3,Notre Dame,7,0,1155
+2020,regular,3,Louisiana,19,0,377
+2020,regular,3,App State,24,0,237
+2020,regular,3,Memphis,16,0,495
+2020,regular,3,UCF,14,0,632
+2020,regular,3,Cincinnati,13,0,647
+2020,regular,3,Clemson,1,60,1524
+2020,regular,3,Virginia Tech,20,0,368
+2020,regular,3,Miami,17,0,463
+2020,regular,3,North Carolina,12,0,892
+2020,regular,3,Pittsburgh,25,0,157
+2020,regular,3,Louisville,18,0,387
+2020,regular,1,Georgia,4,0,1270
+2020,regular,1,Florida,8,0,1125
+2020,regular,1,Tennessee,25,0,133
+2020,regular,1,Oklahoma State,15,0,672
+2020,regular,1,Iowa State,23,0,199
+2020,regular,1,Oregon,9,0,1119
+2020,regular,1,USC,17,0,534
+2020,regular,1,Auburn,11,0,852
+2020,regular,1,LSU,6,1,1186
+2020,regular,1,Utah,22,0,211
+2020,regular,1,Alabama,3,2,1422
+2020,regular,1,Texas A&M,13,0,764
+2020,regular,1,Ohio State,2,21,1504
+2020,regular,1,Michigan,16,0,611
+2020,regular,1,Penn State,7,0,1147
+2020,regular,1,Wisconsin,12,0,840
+2020,regular,1,Minnesota,19,0,451
+2020,regular,1,Iowa,24,0,134
+2020,regular,1,Texas,14,0,703
+2020,regular,1,Oklahoma,5,0,1269
+2020,regular,1,Notre Dame,10,0,995
+2020,regular,1,UCF,21,0,229
+2020,regular,1,Cincinnati,20,0,234
+2020,regular,1,Clemson,1,38,1520
+2020,regular,1,North Carolina,18,0,496
+2020,postseason,1,Georgia,7,0,1144
+2020,postseason,1,Florida,13,0,764
+2020,postseason,1,Oklahoma State,20,0,417
+2020,postseason,1,Iowa State,9,0,1035
+2020,postseason,1,USC,21,0,306
+2020,postseason,1,BYU,11,0,862
+2020,postseason,1,Liberty,17,0,576
+2020,postseason,1,Alabama,1,61,1525
+2020,postseason,1,Ball State,23,0,183
+2020,postseason,1,Buffalo,25,0,51
+2020,postseason,1,Texas A&M,4,0,1324
+2020,postseason,1,Ohio State,2,0,1463
+2020,postseason,1,Indiana,12,0,773
+2020,postseason,1,Iowa,16,0,581
+2020,postseason,1,Northwestern,10,0,893
+2020,postseason,1,Texas,19,0,485
+2020,postseason,1,Oklahoma,6,0,1243
+2020,postseason,1,Notre Dame,5,0,1279
+2020,postseason,1,Louisiana,15,0,664
+2020,postseason,1,Coastal Carolina,14,0,725
+2020,postseason,1,Cincinnati,8,0,1074
+2020,postseason,1,Clemson,3,0,1378
+2020,postseason,1,Miami,22,0,284
+2020,postseason,1,North Carolina,18,0,532
+2020,postseason,1,San José State,24,0,80
+2021,regular,9,Georgia,1,63,1575
+2021,regular,9,Kentucky,12,0,849
+2021,regular,9,Oklahoma State,15,0,682
+2021,regular,9,Baylor,16,0,513
+2021,regular,9,Iowa State,22,0,298
+2021,regular,9,Oregon,7,0,1165
+2021,regular,9,BYU,25,0,44
+2021,regular,9,Auburn,18,0,481
+2021,regular,9,UTSA,23,0,235
+2021,regular,9,Alabama,3,0,1417
+2021,regular,9,Ole Miss,10,0,1034
+2021,regular,9,Texas A&M,14,0,700
+2021,regular,9,Ohio State,5,0,1311
+2021,regular,9,Michigan State,8,0,1160
+2021,regular,9,Michigan,6,0,1270
+2021,regular,9,Penn State,20,0,471
+2021,regular,9,Iowa,9,0,1035
+2021,regular,9,Oklahoma,4,0,1383
+2021,regular,9,Notre Dame,11,0,922
+2021,regular,9,Coastal Carolina,24,0,132
+2021,regular,9,Cincinnati,2,0,1477
+2021,regular,9,SMU,19,0,473
+2021,regular,9,Wake Forest,13,0,801
+2021,regular,9,Pittsburgh,17,0,510
+2021,regular,9,San Diego State,21,0,390
+2021,regular,8,Georgia,1,63,1575
+2021,regular,8,Kentucky,15,0,723
+2021,regular,8,Oklahoma State,8,0,1082
+2021,regular,8,Baylor,20,0,378
+2021,regular,8,Oregon,10,0,1054
+2021,regular,8,Auburn,19,0,397
+2021,regular,8,UTSA,24,0,104
+2021,regular,8,Alabama,4,0,1393
+2021,regular,8,Ole Miss,12,0,879
+2021,regular,8,Texas A&M,17,0,536
+2021,regular,8,Ohio State,5,0,1252
+2021,regular,8,Michigan State,9,0,1076
+2021,regular,8,Michigan,6,0,1214
+2021,regular,8,Penn State,7,0,1116
+2021,regular,8,Iowa,11,0,1048
+2021,regular,8,Purdue,25,0,68
+2021,regular,8,Oklahoma,3,0,1434
+2021,regular,8,Notre Dame,13,0,763
+2021,regular,8,Coastal Carolina,14,0,736
+2021,regular,8,Cincinnati,2,0,1483
+2021,regular,8,SMU,21,0,358
+2021,regular,8,NC State,18,0,485
+2021,regular,8,Wake Forest,16,0,629
+2021,regular,8,Pittsburgh,23,0,177
+2021,regular,8,San Diego State,22,0,284
+2021,regular,7,Georgia,1,62,1550
+2021,regular,7,Florida,20,0,397
+2021,regular,7,Kentucky,11,0,918
+2021,regular,7,Oklahoma State,12,0,830
+2021,regular,7,Oregon,9,0,1057
+2021,regular,7,BYU,19,0,421
+2021,regular,7,Arizona State,18,0,428
+2021,regular,7,Alabama,5,0,1286
+2021,regular,7,Ole Miss,13,0,779
+2021,regular,7,Arkansas,17,0,470
+2021,regular,7,Texas A&M,21,0,348
+2021,regular,7,Ohio State,6,0,1157
+2021,regular,7,Michigan State,10,0,992
+2021,regular,7,Michigan,8,0,1139
+2021,regular,7,Penn State,7,0,1147
+2021,regular,7,Iowa,2,0,1476
+2021,regular,7,Texas,25,0,108
+2021,regular,7,Oklahoma,4,0,1336
+2021,regular,7,Notre Dame,14,0,732
+2021,regular,7,Coastal Carolina,15,0,712
+2021,regular,7,Cincinnati,3,0,1407
+2021,regular,7,SMU,23,0,225
+2021,regular,7,NC State,22,0,265
+2021,regular,7,Wake Forest,16,0,526
+2021,regular,7,San Diego State,24,0,176
+2021,regular,6,Georgia,2,9,1497
+2021,regular,6,Florida,20,0,343
+2021,regular,6,Kentucky,16,0,662
+2021,regular,6,Oklahoma State,12,0,749
+2021,regular,6,Oregon,8,0,1069
+2021,regular,6,BYU,10,0,990
+2021,regular,6,Auburn,18,0,448
+2021,regular,6,Arizona State,22,0,297
+2021,regular,6,Alabama,1,53,1541
+2021,regular,6,Ole Miss,17,0,601
+2021,regular,6,Arkansas,13,0,745
+2021,regular,6,Ohio State,7,0,1094
+2021,regular,6,Michigan State,11,0,852
+2021,regular,6,Michigan,9,0,1053
+2021,regular,6,Penn State,4,0,1360
+2021,regular,6,Iowa,3,0,1381
+2021,regular,6,Texas,21,0,303
+2021,regular,6,Oklahoma,6,0,1248
+2021,regular,6,Notre Dame,14,0,701
+2021,regular,6,Coastal Carolina,15,0,694
+2021,regular,6,Cincinnati,5,0,1320
+2021,regular,6,SMU,24,0,136
+2021,regular,6,NC State,23,0,279
+2021,regular,6,Wake Forest,19,0,412
+2021,regular,6,San Diego State,25,0,111
+2021,regular,15,Georgia,3,0,1408
+2021,regular,15,Kentucky,25,0,129
+2021,regular,15,Oklahoma State,9,0,1060
+2021,regular,15,Baylor,6,0,1228
+2021,regular,15,Oregon,15,0,594
+2021,regular,15,BYU,12,0,866
+2021,regular,15,Utah,10,0,929
+2021,regular,15,UTSA,24,0,146
+2021,regular,15,Alabama,1,50,1535
+2021,regular,15,Ole Miss,8,0,1101
+2021,regular,15,Arkansas,22,0,279
+2021,regular,15,Texas A&M,23,0,171
+2021,regular,15,Ohio State,7,0,1177
+2021,regular,15,Michigan State,11,0,895
+2021,regular,15,Michigan,2,9,1480
+2021,regular,15,Iowa,17,0,446
+2021,regular,15,Oklahoma,14,0,807
+2021,regular,15,Notre Dame,5,0,1280
+2021,regular,15,Louisiana,16,0,490
+2021,regular,15,Houston,21,0,358
+2021,regular,15,Cincinnati,4,3,1404
+2021,regular,15,Clemson,19,0,395
+2021,regular,15,NC State,18,0,404
+2021,regular,15,Wake Forest,20,0,393
+2021,regular,15,Pittsburgh,13,0,838
+2021,regular,14,Georgia,1,62,1550
+2021,regular,14,Kentucky,25,0,82
+2021,regular,14,Oklahoma State,5,0,1291
+2021,regular,14,Baylor,9,0,1066
+2021,regular,14,Oregon,10,0,932
+2021,regular,14,BYU,12,0,839
+2021,regular,14,Utah,14,0,667
+2021,regular,14,Alabama,4,0,1388
+2021,regular,14,Ole Miss,8,0,1105
+2021,regular,14,Arkansas,23,0,214
+2021,regular,14,Texas A&M,24,0,117
+2021,regular,14,Ohio State,7,0,1147
+2021,regular,14,Michigan State,11,0,877
+2021,regular,14,Michigan,2,0,1449
+2021,regular,14,Iowa,15,0,662
+2021,regular,14,Oklahoma,13,0,837
+2021,regular,14,Notre Dame,6,0,1264
+2021,regular,14,Louisiana,20,0,317
+2021,regular,14,Houston,16,0,603
+2021,regular,14,Cincinnati,3,0,1422
+2021,regular,14,Clemson,22,0,269
+2021,regular,14,NC State,21,0,310
+2021,regular,14,Wake Forest,18,0,485
+2021,regular,14,Pittsburgh,17,0,589
+2021,regular,14,San Diego State,19,0,416
+2021,regular,13,Georgia,1,62,1550
+2021,regular,13,Oklahoma State,7,0,1209
+2021,regular,13,Baylor,9,0,1046
+2021,regular,13,Oregon,11,0,849
+2021,regular,13,BYU,13,0,771
+2021,regular,13,Utah,16,0,561
+2021,regular,13,UTSA,15,0,583
+2021,regular,13,Alabama,3,0,1423
+2021,regular,13,Ole Miss,8,0,1060
+2021,regular,13,Arkansas,25,0,105
+2021,regular,13,Texas A&M,14,0,628
+2021,regular,13,Ohio State,2,0,1434
+2021,regular,13,Michigan State,12,0,778
+2021,regular,13,Michigan,6,0,1246
+2021,regular,13,Wisconsin,18,0,517
+2021,regular,13,Iowa,17,0,538
+2021,regular,13,Oklahoma,10,0,1001
+2021,regular,13,Notre Dame,5,0,1262
+2021,regular,13,Louisiana,23,0,246
+2021,regular,13,Houston,19,0,516
+2021,regular,13,Cincinnati,4,0,1416
+2021,regular,13,NC State,24,0,141
+2021,regular,13,Wake Forest,21,0,344
+2021,regular,13,Pittsburgh,20,0,445
+2021,regular,13,San Diego State,22,0,273
+2021,regular,12,Georgia,1,62,1550
+2021,regular,12,Oklahoma State,9,0,1106
+2021,regular,12,Baylor,11,0,882
+2021,regular,12,Oregon,4,0,1353
+2021,regular,12,BYU,14,0,671
+2021,regular,12,Utah,24,0,141
+2021,regular,12,UTSA,15,0,591
+2021,regular,12,Alabama,2,0,1449
+2021,regular,12,Ole Miss,10,0,943
+2021,regular,12,Arkansas,21,0,277
+2021,regular,12,Texas A&M,16,0,583
+2021,regular,12,Ohio State,5,0,1341
+2021,regular,12,Michigan State,7,0,1161
+2021,regular,12,Michigan,8,0,1134
+2021,regular,12,Wisconsin,19,0,467
+2021,regular,12,Iowa,18,0,491
+2021,regular,12,Oklahoma,12,0,870
+2021,regular,12,Notre Dame,6,0,1175
+2021,regular,12,Louisiana,22,0,261
+2021,regular,12,Houston,17,0,509
+2021,regular,12,Cincinnati,3,0,1420
+2021,regular,12,NC State,25,0,95
+2021,regular,12,Wake Forest,13,0,851
+2021,regular,12,Pittsburgh,20,0,358
+2021,regular,12,San Diego State,23,0,239
+2021,regular,11,Georgia,1,63,1575
+2021,regular,11,Oklahoma State,10,0,1038
+2021,regular,11,Baylor,18,0,464
+2021,regular,11,Oregon,5,0,1319
+2021,regular,11,BYU,14,0,636
+2021,regular,11,Auburn,16,0,478
+2021,regular,11,UTSA,15,0,606
+2021,regular,11,Alabama,3,0,1436
+2021,regular,11,Ole Miss,12,0,837
+2021,regular,11,Texas A&M,11,0,1006
+2021,regular,11,Ohio State,6,0,1293
+2021,regular,11,Michigan State,8,0,1096
+2021,regular,11,Michigan,9,0,1072
+2021,regular,11,Penn State,23,0,245
+2021,regular,11,Wisconsin,20,0,286
+2021,regular,11,Iowa,19,0,437
+2021,regular,11,Oklahoma,4,0,1406
+2021,regular,11,Notre Dame,7,0,1139
+2021,regular,11,Louisiana,24,0,208
+2021,regular,11,Coastal Carolina,22,0,264
+2021,regular,11,Houston,17,0,467
+2021,regular,11,Cincinnati,2,0,1440
+2021,regular,11,NC State,21,0,268
+2021,regular,11,Wake Forest,13,0,763
+2021,regular,11,Pittsburgh,25,0,194
+2021,regular,10,Georgia,1,63,1575
+2021,regular,10,Kentucky,18,0,409
+2021,regular,10,Oklahoma State,11,0,915
+2021,regular,10,Baylor,14,0,833
+2021,regular,10,Oregon,7,0,1233
+2021,regular,10,BYU,17,0,450
+2021,regular,10,Auburn,12,0,853
+2021,regular,10,UTSA,16,0,460
+2021,regular,10,Alabama,3,0,1413
+2021,regular,10,Ole Miss,15,0,678
+2021,regular,10,Texas A&M,13,0,847
+2021,regular,10,Ohio State,6,0,1296
+2021,regular,10,Michigan State,5,0,1340
+2021,regular,10,Michigan,9,0,1048
+2021,regular,10,Penn State,22,0,182
+2021,regular,10,Iowa,19,0,342
+2021,regular,10,Oklahoma,4,0,1382
+2021,regular,10,Notre Dame,8,0,1067
+2021,regular,10,Louisiana,24,0,161
+2021,regular,10,Coastal Carolina,21,0,237
+2021,regular,10,Houston,20,0,338
+2021,regular,10,Cincinnati,2,0,1455
+2021,regular,10,SMU,23,0,176
+2021,regular,10,Wake Forest,10,0,1025
+2021,regular,10,Fresno State,25,0,151
+2021,regular,5,Georgia,2,4,1492
+2021,regular,5,Florida,10,0,1019
+2021,regular,5,Oklahoma State,19,0,341
+2021,regular,5,Baylor,21,0,233
+2021,regular,5,Oregon,3,0,1411
+2021,regular,5,BYU,13,0,748
+2021,regular,5,Auburn,22,0,197
+2021,regular,5,UCLA,20,0,316
+2021,regular,5,Alabama,1,58,1546
+2021,regular,5,Ole Miss,12,0,852
+2021,regular,5,Arkansas,8,0,1094
+2021,regular,5,Texas A&M,15,0,651
+2021,regular,5,Ohio State,11,0,1005
+2021,regular,5,Michigan State,17,0,581
+2021,regular,5,Michigan,14,0,677
+2021,regular,5,Penn State,4,0,1283
+2021,regular,5,Iowa,5,0,1277
+2021,regular,5,Oklahoma,6,0,1212
+2021,regular,5,Notre Dame,9,0,1076
+2021,regular,5,Coastal Carolina,16,0,613
+2021,regular,5,Cincinnati,7,0,1154
+2021,regular,5,Clemson,25,0,138
+2021,regular,5,NC State,23,0,145
+2021,regular,5,Wake Forest,24,0,142
+2021,regular,5,Fresno State,18,0,415
+2021,regular,4,Georgia,2,3,1491
+2021,regular,4,Florida,11,0,930
+2021,regular,4,Kansas State,25,0,127
+2021,regular,4,Iowa State,14,0,664
+2021,regular,4,Oregon,3,0,1385
+2021,regular,4,BYU,15,0,603
+2021,regular,4,Auburn,23,0,166
+2021,regular,4,UCLA,24,0,142
+2021,regular,4,Alabama,1,59,1547
+2021,regular,4,Ole Miss,13,0,717
+2021,regular,4,Arkansas,16,0,537
+2021,regular,4,Texas A&M,7,0,1158
+2021,regular,4,Ohio State,10,0,976
+2021,regular,4,Michigan State,20,0,389
+2021,regular,4,Michigan,19,0,456
+2021,regular,4,Penn State,6,0,1197
+2021,regular,4,Wisconsin,18,0,513
+2021,regular,4,Iowa,5,0,1298
+2021,regular,4,Oklahoma,4,0,1302
+2021,regular,4,Notre Dame,12,0,874
+2021,regular,4,Coastal Carolina,17,0,526
+2021,regular,4,Cincinnati,8,0,1145
+2021,regular,4,Clemson,9,0,1074
+2021,regular,4,North Carolina,21,0,306
+2021,regular,4,Fresno State,22,0,201
+2021,regular,3,Georgia,2,3,1514
+2021,regular,3,Florida,11,0,935
+2021,regular,3,Iowa State,14,0,593
+2021,regular,3,Oregon,4,0,1355
+2021,regular,3,BYU,23,0,213
+2021,regular,3,Auburn,22,0,233
+2021,regular,3,UCLA,13,0,804
+2021,regular,3,Arizona State,19,0,341
+2021,regular,3,Alabama,1,60,1572
+2021,regular,3,Ole Miss,17,0,550
+2021,regular,3,Arkansas,20,0,277
+2021,regular,3,Texas A&M,7,0,1206
+2021,regular,3,Ohio State,9,0,1029
+2021,regular,3,Michigan,25,0,163
+2021,regular,3,Penn State,10,0,1005
+2021,regular,3,Wisconsin,18,0,499
+2021,regular,3,Iowa,5,0,1263
+2021,regular,3,Oklahoma,3,0,1402
+2021,regular,3,Notre Dame,12,0,926
+2021,regular,3,Coastal Carolina,16,0,562
+2021,regular,3,Cincinnati,8,0,1149
+2021,regular,3,Clemson,6,0,1246
+2021,regular,3,Virginia Tech,15,0,591
+2021,regular,3,Miami,24,0,177
+2021,regular,3,North Carolina,21,0,268
+2021,regular,2,Georgia,2,4,1507
+2021,regular,2,Florida,13,0,842
+2021,regular,2,Iowa State,9,0,1045
+2021,regular,2,Oregon,12,0,883
+2021,regular,2,USC,14,0,789
+2021,regular,2,Auburn,25,0,83
+2021,regular,2,UCLA,16,0,668
+2021,regular,2,Utah,21,0,334
+2021,regular,2,Arizona State,23,0,222
+2021,regular,2,Alabama,1,59,1571
+2021,regular,2,Ole Miss,20,0,335
+2021,regular,2,Texas A&M,5,0,1288
+2021,regular,2,Ohio State,3,0,1437
+2021,regular,2,Penn State,11,0,908
+2021,regular,2,Wisconsin,18,0,376
+2021,regular,2,Iowa,10,0,942
+2021,regular,2,Texas,15,0,683
+2021,regular,2,Oklahoma,4,0,1374
+2021,regular,2,Notre Dame,8,0,1070
+2021,regular,2,Coastal Carolina,17,0,384
+2021,regular,2,Cincinnati,7,0,1136
+2021,regular,2,Clemson,6,0,1231
+2021,regular,2,Virginia Tech,19,0,359
+2021,regular,2,Miami,22,0,229
+2021,regular,2,North Carolina,24,0,198
+2021,regular,1,Georgia,5,3,1364
+2021,regular,1,Florida,13,0,728
+2021,regular,1,Iowa State,7,0,1160
+2021,regular,1,Oregon,11,0,968
+2021,regular,1,Washington,20,0,449
+2021,regular,1,USC,15,0,660
+2021,regular,1,LSU,16,0,631
+2021,regular,1,Utah,24,0,176
+2021,regular,1,Arizona State,25,0,125
+2021,regular,1,Alabama,1,47,1548
+2021,regular,1,Texas A&M,6,0,1223
+2021,regular,1,Ohio State,4,1,1393
+2021,regular,1,Penn State,19,0,456
+2021,regular,1,Indiana,17,0,549
+2021,regular,1,Wisconsin,12,0,743
+2021,regular,1,Iowa,18,0,513
+2021,regular,1,Texas,21,0,350
+2021,regular,1,Oklahoma,2,6,1462
+2021,regular,1,Notre Dame,9,0,1009
+2021,regular,1,Louisiana,23,0,208
+2021,regular,1,Coastal Carolina,22,0,232
+2021,regular,1,Cincinnati,8,0,1014
+2021,regular,1,Clemson,3,6,1447
+2021,regular,1,Miami,14,0,663
+2021,regular,1,North Carolina,10,0,999
+2021,postseason,1,Georgia,1,61,1525
+2021,postseason,1,Kentucky,18,0,446
+2021,postseason,1,Oklahoma State,7,0,1177
+2021,postseason,1,Baylor,5,0,1259
+2021,postseason,1,Oregon,22,0,364
+2021,postseason,1,BYU,19,0,435
+2021,postseason,1,Utah,12,0,851
+2021,postseason,1,Alabama,2,0,1464
+2021,postseason,1,Ole Miss,11,0,926
+2021,postseason,1,Arkansas,21,0,371
+2021,postseason,1,Ohio State,6,0,1247
+2021,postseason,1,Michigan State,9,0,1026
+2021,postseason,1,Michigan,3,0,1361
+2021,postseason,1,Iowa,23,0,171
+2021,postseason,1,Oklahoma,10,0,966
+2021,postseason,1,Notre Dame,8,0,1039
+2021,postseason,1,Louisiana,16,0,517
+2021,postseason,1,Houston,17,0,513
+2021,postseason,1,Cincinnati,4,0,1349
+2021,postseason,1,Clemson,14,0,538
+2021,postseason,1,NC State,20,0,382
+2021,postseason,1,Wake Forest,15,0,533
+2021,postseason,1,Pittsburgh,13,0,741
+2021,postseason,1,Utah State,24,0,163
+2021,postseason,1,San Diego State,25,0,137
+2022,postseason,1,Georgia,1,63,1575
+2022,postseason,1,Tennessee,6,0,1294
+2022,postseason,1,South Carolina,23,0,180
+2022,postseason,1,Kansas State,14,0,784
+2022,postseason,1,TCU,2,0,1484
+2022,postseason,1,LSU,16,0,757
+2022,postseason,1,Oregon State,17,0,742
+2022,postseason,1,USC,12,0,795
+2022,postseason,1,UCLA,21,0,243
+2022,postseason,1,Troy,19,0,322
+2022,postseason,1,Alabama,5,0,1303
+2022,postseason,1,Mississippi State,20,0,320
+2022,postseason,1,Oregon,15,0,758
+2022,postseason,1,Washington,8,0,1097
+2022,postseason,1,Utah,10,0,876
+2022,postseason,1,Ohio State,4,0,1394
+2022,postseason,1,Michigan,3,0,1438
+2022,postseason,1,Penn State,7,0,1200
+2022,postseason,1,Texas,25,0,95
+2022,postseason,1,Notre Dame,18,0,535
+2022,postseason,1,Tulane,9,0,1025
+2022,postseason,1,Florida State,11,0,814
+2022,postseason,1,Clemson,13,0,791
+2022,postseason,1,Pittsburgh,22,0,233
+2022,postseason,1,Fresno State,24,0,164
+2022,regular,13,Georgia,1,62,1574
+2022,regular,13,Tennessee,9,0,1058
+2022,regular,13,Kansas State,15,0,697
+2022,regular,13,TCU,4,0,1395
+2022,regular,13,LSU,6,0,1241
+2022,regular,13,Oregon State,22,0,271
+2022,regular,13,USC,5,0,1293
+2022,regular,13,UCLA,17,0,562
+2022,regular,13,Coastal Carolina,23,0,186
+2022,regular,13,Alabama,8,0,1131
+2022,regular,13,Ole Miss,20,0,395
+2022,regular,13,Oregon,10,0,1009
+2022,regular,13,Washington,12,0,879
+2022,regular,13,Utah,14,0,709
+2022,regular,13,Ohio State,2,1,1507
+2022,regular,13,Michigan,3,0,1446
+2022,regular,13,Penn State,11,0,994
+2022,regular,13,Texas,24,0,128
+2022,regular,13,Notre Dame,13,0,710
+2022,regular,13,UCF,25,0,87
+2022,regular,13,Cincinnati,21,0,353
+2022,regular,13,Tulane,19,0,441
+2022,regular,13,Florida State,16,0,579
+2022,regular,13,Clemson,7,0,1152
+2022,regular,13,North Carolina,18,0,464
+2022,regular,11,Georgia,1,62,1574
+2022,regular,11,Tennessee,5,0,1339
+2022,regular,11,Kansas State,23,0,247
+2022,regular,11,TCU,4,0,1361
+2022,regular,11,Liberty,19,0,358
+2022,regular,11,LSU,7,0,1132
+2022,regular,11,USC,8,0,1061
+2022,regular,11,UCLA,9,0,1040
+2022,regular,11,Alabama,10,0,1009
+2022,regular,11,Ole Miss,11,0,962
+2022,regular,11,Oregon,6,0,1258
+2022,regular,11,Washington,24,0,187
+2022,regular,11,Utah,13,0,881
+2022,regular,11,Ohio State,2,1,1500
+2022,regular,11,Michigan,3,0,1455
+2022,regular,11,Penn State,14,0,735
+2022,regular,11,Illinois,21,0,262
+2022,regular,11,Texas,18,0,399
+2022,regular,11,Notre Dame,20,0,316
+2022,regular,11,UCF,22,0,257
+2022,regular,11,Tulane,16,0,607
+2022,regular,11,Florida State,25,0,78
+2022,regular,11,Clemson,12,0,938
+2022,regular,11,NC State,17,0,547
+2022,regular,11,North Carolina,15,0,676
+2022,regular,10,Georgia,1,30,1528
+2022,regular,10,Tennessee,2,18,1500
+2022,regular,10,Oklahoma State,18,0,513
+2022,regular,10,Kansas State,13,0,772
+2022,regular,10,TCU,7,0,1220
+2022,regular,10,Liberty,23,0,136
+2022,regular,10,LSU,15,0,679
+2022,regular,10,Oregon State,24,0,129
+2022,regular,10,USC,9,0,1010
+2022,regular,10,UCLA,10,0,979
+2022,regular,10,Alabama,6,0,1258
+2022,regular,10,Ole Miss,11,0,905
+2022,regular,10,Oregon,8,0,1135
+2022,regular,10,Utah,12,0,876
+2022,regular,10,Ohio State,2,15,1500
+2022,regular,10,Michigan,4,0,1378
+2022,regular,10,Penn State,16,0,641
+2022,regular,10,Illinois,14,0,741
+2022,regular,10,UCF,25,0,111
+2022,regular,10,Tulane,19,0,455
+2022,regular,10,Clemson,5,0,1312
+2022,regular,10,NC State,21,0,285
+2022,regular,10,Wake Forest,20,0,388
+2022,regular,10,North Carolina,17,0,542
+2022,regular,10,Syracuse,22,0,205
+2022,regular,9,Georgia,1,31,1530
+2022,regular,9,Tennessee,3,13,1476
+2022,regular,9,South Carolina,25,0,113
+2022,regular,9,Kentucky,19,0,429
+2022,regular,9,Oklahoma State,9,0,1064
+2022,regular,9,Kansas State,22,0,272
+2022,regular,9,TCU,7,0,1213
+2022,regular,9,LSU,18,0,502
+2022,regular,9,USC,10,0,927
+2022,regular,9,UCLA,12,0,803
+2022,regular,9,Alabama,6,0,1266
+2022,regular,9,Ole Miss,15,0,744
+2022,regular,9,Oregon,8,0,1114
+2022,regular,9,Utah,14,0,766
+2022,regular,9,Ohio State,2,18,1513
+2022,regular,9,Michigan,4,0,1382
+2022,regular,9,Penn State,13,0,783
+2022,regular,9,Illinois,17,0,508
+2022,regular,9,Cincinnati,20,0,386
+2022,regular,9,Tulane,23,0,243
+2022,regular,9,Clemson,5,1,1318
+2022,regular,9,NC State,24,0,169
+2022,regular,9,Wake Forest,10,0,927
+2022,regular,9,North Carolina,21,0,278
+2022,regular,9,Syracuse,16,0,626
+2022,regular,8,Georgia,1,31,1530
+2022,regular,8,Tennessee,3,15,1474
+2022,regular,8,Kentucky,19,0,414
+2022,regular,8,Oklahoma State,11,0,913
+2022,regular,8,Kansas State,17,0,599
+2022,regular,8,TCU,8,0,1166
+2022,regular,8,USC,12,0,861
+2022,regular,8,UCLA,9,0,1048
+2022,regular,8,Alabama,6,0,1232
+2022,regular,8,Ole Miss,7,0,1173
+2022,regular,8,Mississippi State,24,0,150
+2022,regular,8,Oregon,10,0,953
+2022,regular,8,Utah,15,0,715
+2022,regular,8,Ohio State,2,17,1509
+2022,regular,8,Michigan,4,0,1384
+2022,regular,8,Penn State,16,0,629
+2022,regular,8,Illinois,18,0,433
+2022,regular,8,Texas,20,0,368
+2022,regular,8,Cincinnati,21,0,321
+2022,regular,8,Tulane,25,0,115
+2022,regular,8,Clemson,5,0,1336
+2022,regular,8,NC State,23,0,155
+2022,regular,8,Wake Forest,13,0,790
+2022,regular,8,North Carolina,22,0,210
+2022,regular,8,Syracuse,14,0,751
+2022,regular,7,Georgia,1,32,1535
+2022,regular,7,Tennessee,6,0,1232
+2022,regular,7,Kentucky,22,0,150
+2022,regular,7,Oklahoma State,8,0,1150
+2022,regular,7,Kansas State,17,0,559
+2022,regular,7,Kansas,19,0,330
+2022,regular,7,TCU,13,0,819
+2022,regular,7,James Madison,25,0,105
+2022,regular,7,USC,7,0,1214
+2022,regular,7,UCLA,11,0,907
+2022,regular,7,Alabama,3,11,1489
+2022,regular,7,Ole Miss,9,0,1061
+2022,regular,7,Mississippi State,16,0,589
+2022,regular,7,Oregon,12,0,893
+2022,regular,7,Utah,20,0,328
+2022,regular,7,Ohio State,2,20,1507
+2022,regular,7,Michigan,5,0,1319
+2022,regular,7,Penn State,10,0,974
+2022,regular,7,Illinois,24,0,117
+2022,regular,7,Texas,22,0,150
+2022,regular,7,Cincinnati,21,0,257
+2022,regular,7,Clemson,4,0,1348
+2022,regular,7,NC State,15,0,746
+2022,regular,7,Wake Forest,14,0,748
+2022,regular,7,Syracuse,18,0,393
+2022,regular,5,Georgia,1,55,1565
+2022,regular,5,Tennessee,8,0,1119
+2022,regular,5,Kentucky,7,0,1127
+2022,regular,5,Oklahoma State,9,0,1081
+2022,regular,5,Kansas State,25,0,166
+2022,regular,5,Baylor,16,0,550
+2022,regular,5,BYU,19,0,482
+2022,regular,5,USC,6,0,1236
+2022,regular,5,Alabama,2,4,1487
+2022,regular,5,Ole Miss,14,0,691
+2022,regular,5,Arkansas,20,0,457
+2022,regular,5,Oregon,13,0,727
+2022,regular,5,Washington,15,0,657
+2022,regular,5,Utah,12,0,760
+2022,regular,5,Texas A&M,17,0,543
+2022,regular,5,Ohio State,3,4,1483
+2022,regular,5,Michigan,4,0,1354
+2022,regular,5,Penn State,11,0,876
+2022,regular,5,Minnesota,21,0,288
+2022,regular,5,Oklahoma,18,0,529
+2022,regular,5,Florida State,23,0,244
+2022,regular,5,Clemson,5,0,1311
+2022,regular,5,NC State,10,0,920
+2022,regular,5,Wake Forest,22,0,265
+2022,regular,5,Pittsburgh,24,0,209
+2022,regular,4,Georgia,1,59,1569
+2022,regular,4,Florida,20,0,360
+2022,regular,4,Tennessee,11,0,866
+2022,regular,4,Kentucky,8,0,1096
+2022,regular,4,Oklahoma State,9,0,1071
+2022,regular,4,Baylor,17,0,494
+2022,regular,4,BYU,19,0,381
+2022,regular,4,USC,7,0,1197
+2022,regular,4,Alabama,2,3,1492
+2022,regular,4,Ole Miss,16,0,585
+2022,regular,4,Arkansas,10,0,920
+2022,regular,4,Oregon,15,0,593
+2022,regular,4,Washington,18,0,485
+2022,regular,4,Utah,13,0,684
+2022,regular,4,Texas A&M,23,0,309
+2022,regular,4,Ohio State,3,1,1473
+2022,regular,4,Michigan,4,0,1364
+2022,regular,4,Penn State,14,0,666
+2022,regular,4,Texas,22,0,339
+2022,regular,4,Oklahoma,6,0,1257
+2022,regular,4,Clemson,5,0,1268
+2022,regular,4,NC State,12,0,781
+2022,regular,4,Wake Forest,21,0,345
+2022,regular,4,Miami,25,0,123
+2022,regular,4,Pittsburgh,24,0,181
+2022,regular,3,Georgia,1,53,1561
+2022,regular,3,Florida,18,0,484
+2022,regular,3,Tennessee,15,0,658
+2022,regular,3,Kentucky,9,0,992
+2022,regular,3,Oklahoma State,8,0,1004
+2022,regular,3,Baylor,17,0,562
+2022,regular,3,BYU,12,0,880
+2022,regular,3,USC,7,0,1139
+2022,regular,3,Alabama,2,9,1496
+2022,regular,3,Ole Miss,20,0,411
+2022,regular,3,Arkansas,10,0,938
+2022,regular,3,Oregon,25,0,89
+2022,regular,3,Utah,14,0,673
+2022,regular,3,Texas A&M,24,0,145
+2022,regular,3,Ohio State,3,1,1475
+2022,regular,3,Michigan State,11,0,902
+2022,regular,3,Michigan,4,0,1359
+2022,regular,3,Penn State,22,0,271
+2022,regular,3,Texas,21,0,276
+2022,regular,3,Oklahoma,6,0,1209
+2022,regular,3,Clemson,5,0,1285
+2022,regular,3,NC State,16,0,623
+2022,regular,3,Wake Forest,19,0,449
+2022,regular,3,Miami,13,0,772
+2022,regular,3,Pittsburgh,23,0,160
+2022,regular,15,Georgia,1,62,1574
+2022,regular,15,Tennessee,6,0,1233
+2022,regular,15,South Carolina,20,0,382
+2022,regular,15,Kansas State,11,0,1032
+2022,regular,15,TCU,3,0,1430
+2022,regular,15,LSU,16,0,660
+2022,regular,15,Oregon State,17,0,644
+2022,regular,15,UTSA,22,0,227
+2022,regular,15,USC,8,0,1068
+2022,regular,15,UCLA,18,0,570
+2022,regular,15,Troy,23,0,158
+2022,regular,15,Alabama,5,0,1285
+2022,regular,15,Mississippi State,24,0,119
+2022,regular,15,Oregon,15,0,670
+2022,regular,15,Washington,12,0,933
+2022,regular,15,Utah,7,0,1110
+2022,regular,15,Ohio State,4,0,1398
+2022,regular,15,Michigan,2,1,1513
+2022,regular,15,Penn State,9,0,1063
+2022,regular,15,Texas,21,0,305
+2022,regular,15,Notre Dame,19,0,394
+2022,regular,15,Tulane,14,0,681
+2022,regular,15,Florida State,13,0,708
+2022,regular,15,Clemson,10,0,1042
+2022,regular,15,NC State,25,0,59
+2022,regular,14,Georgia,1,58,1570
+2022,regular,14,Tennessee,7,0,1195
+2022,regular,14,South Carolina,20,0,358
+2022,regular,14,Kansas State,13,0,815
+2022,regular,14,TCU,3,0,1449
+2022,regular,14,LSU,11,0,874
+2022,regular,14,Oregon State,16,0,662
+2022,regular,14,UTSA,23,0,145
+2022,regular,14,USC,4,0,1382
+2022,regular,14,UCLA,17,0,618
+2022,regular,14,Alabama,6,0,1243
+2022,regular,14,Mississippi State,25,0,99
+2022,regular,14,Oregon,15,0,701
+2022,regular,14,Washington,9,0,1048
+2022,regular,14,Utah,12,0,849
+2022,regular,14,Ohio State,5,0,1313
+2022,regular,14,Michigan,2,5,1516
+2022,regular,14,Penn State,8,0,1131
+2022,regular,14,Texas,21,0,316
+2022,regular,14,Notre Dame,19,0,384
+2022,regular,14,UCF,22,0,170
+2022,regular,14,Tulane,18,0,551
+2022,regular,14,Florida State,14,0,730
+2022,regular,14,Clemson,10,0,928
+2022,regular,14,North Carolina,24,0,114
+2022,regular,12,Georgia,1,62,1574
+2022,regular,12,Tennessee,5,0,1341
+2022,regular,12,Oklahoma State,24,0,85
+2022,regular,12,Kansas State,19,0,468
+2022,regular,12,TCU,4,0,1374
+2022,regular,12,LSU,6,0,1218
+2022,regular,12,Oregon State,25,0,81
+2022,regular,12,USC,7,0,1152
+2022,regular,12,UCLA,16,0,648
+2022,regular,12,Coastal Carolina,23,0,143
+2022,regular,12,Alabama,8,0,1140
+2022,regular,12,Ole Miss,14,0,797
+2022,regular,12,Oregon,12,0,856
+2022,regular,12,Washington,15,0,693
+2022,regular,12,Utah,10,0,965
+2022,regular,12,Ohio State,2,1,1501
+2022,regular,12,Michigan,3,0,1453
+2022,regular,12,Penn State,11,0,882
+2022,regular,12,Notre Dame,18,0,495
+2022,regular,12,UCF,17,0,537
+2022,regular,12,Cincinnati,22,0,237
+2022,regular,12,Tulane,21,0,273
+2022,regular,12,Florida State,20,0,386
+2022,regular,12,Clemson,9,0,1055
+2022,regular,12,North Carolina,13,0,843
+2022,regular,6,Georgia,2,28,1521
+2022,regular,6,Tennessee,8,0,1129
+2022,regular,6,Kentucky,13,0,832
+2022,regular,6,Oklahoma State,7,0,1182
+2022,regular,6,Kansas State,20,0,417
+2022,regular,6,Kansas,19,0,476
+2022,regular,6,TCU,17,0,514
+2022,regular,6,BYU,16,0,604
+2022,regular,6,LSU,25,0,108
+2022,regular,6,USC,6,0,1233
+2022,regular,6,UCLA,18,0,510
+2022,regular,6,Alabama,1,25,1523
+2022,regular,6,Ole Miss,9,0,1068
+2022,regular,6,Mississippi State,23,0,164
+2022,regular,6,Oregon,12,0,872
+2022,regular,6,Washington,21,0,180
+2022,regular,6,Utah,11,0,884
+2022,regular,6,Ohio State,3,10,1488
+2022,regular,6,Michigan,4,0,1348
+2022,regular,6,Penn State,10,0,959
+2022,regular,6,Cincinnati,24,0,134
+2022,regular,6,Clemson,5,0,1345
+2022,regular,6,NC State,14,0,691
+2022,regular,6,Wake Forest,15,0,627
+2022,regular,6,Syracuse,22,0,173
+2022,regular,2,Georgia,2,17,1511
+2022,regular,2,Florida,12,0,763
+2022,regular,2,Tennessee,24,0,194
+2022,regular,2,Kentucky,20,0,373
+2022,regular,2,Oklahoma State,11,0,818
+2022,regular,2,Baylor,9,0,1057
+2022,regular,2,BYU,21,0,266
+2022,regular,2,USC,10,0,898
+2022,regular,2,Alabama,1,44,1552
+2022,regular,2,Ole Miss,22,0,254
+2022,regular,2,Arkansas,16,0,678
+2022,regular,2,Utah,13,0,717
+2022,regular,2,Texas A&M,6,0,1241
+2022,regular,2,Ohio State,3,2,1471
+2022,regular,2,Michigan State,14,0,690
+2022,regular,2,Michigan,4,0,1299
+2022,regular,2,Wisconsin,19,0,476
+2022,regular,2,Oklahoma,7,0,1130
+2022,regular,2,Notre Dame,8,0,1085
+2022,regular,2,Houston,25,0,143
+2022,regular,2,Clemson,5,0,1280
+2022,regular,2,NC State,18,0,513
+2022,regular,2,Wake Forest,23,0,246
+2022,regular,2,Miami,15,0,679
+2022,regular,2,Pittsburgh,17,0,535
+2022,regular,1,Georgia,3,3,1455
+2022,regular,1,Kentucky,20,0,332
+2022,regular,1,Oklahoma State,12,0,814
+2022,regular,1,Baylor,10,0,884
+2022,regular,1,BYU,25,0,234
+2022,regular,1,USC,14,0,711
+2022,regular,1,Alabama,1,54,1566
+2022,regular,1,Ole Miss,21,0,324
+2022,regular,1,Arkansas,19,0,348
+2022,regular,1,Oregon,11,0,831
+2022,regular,1,Utah,7,0,1209
+2022,regular,1,Texas A&M,6,0,1212
+2022,regular,1,Ohio State,2,6,1506
+2022,regular,1,Michigan State,15,0,631
+2022,regular,1,Michigan,8,0,1203
+2022,regular,1,Wisconsin,18,0,365
+2022,regular,1,Oklahoma,9,0,956
+2022,regular,1,Notre Dame,5,0,1242
+2022,regular,1,Houston,24,0,263
+2022,regular,1,Cincinnati,23,0,265
+2022,regular,1,Clemson,4,0,1292
+2022,regular,1,NC State,13,0,752
+2022,regular,1,Wake Forest,22,0,303
+2022,regular,1,Miami,16,0,476
+2022,regular,1,Pittsburgh,17,0,383
+2023,regular,12,Georgia,1,54,1540
+2023,regular,12,Tennessee,21,0,333
+2023,regular,12,Oklahoma State,24,0,178
+2023,regular,12,Kansas State,23,0,240
+2023,regular,12,LSU,15,0,703
+2023,regular,12,Oregon State,10,0,934
+2023,regular,12,James Madison,18,0,405
+2023,regular,12,Arizona,19,0,387
+2023,regular,12,Alabama,8,0,1141
+2023,regular,12,Ole Miss,13,0,810
+2023,regular,12,Oregon,6,0,1218
+2023,regular,12,Washington,5,0,1322
+2023,regular,12,Utah,16,0,543
+2023,regular,12,Missouri,11,0,917
+2023,regular,12,Ohio State,3,1,1433
+2023,regular,12,Michigan,2,7,1464
+2023,regular,12,Penn State,12,0,857
+2023,regular,12,Liberty,25,0,133
+2023,regular,12,Texas,7,0,1180
+2023,regular,12,Oklahoma,14,0,733
+2023,regular,12,Notre Dame,20,0,359
+2023,regular,12,Tulane,17,0,412
+2023,regular,12,Florida State,4,0,1366
+2023,regular,12,Louisville,9,0,1002
+2023,regular,12,North Carolina,22,0,265
+2023,regular,11,Georgia,1,49,1558
+2023,regular,11,Tennessee,14,0,703
+2023,regular,11,Oklahoma State,15,0,660
+2023,regular,11,Kansas,19,0,496
+2023,regular,11,LSU,18,0,532
+2023,regular,11,Oregon State,12,0,772
+2023,regular,11,James Madison,21,0,294
+2023,regular,11,Arizona,23,0,176
+2023,regular,11,Alabama,8,0,1143
+2023,regular,11,Ole Miss,10,0,1027
+2023,regular,11,Oregon,6,0,1240
+2023,regular,11,Washington,5,0,1333
+2023,regular,11,Utah,13,0,734
+2023,regular,11,Missouri,16,0,644
+2023,regular,11,Ohio State,3,3,1453
+2023,regular,11,Michigan,2,9,1485
+2023,regular,11,Penn State,9,0,1075
+2023,regular,11,Liberty,25,0,85
+2023,regular,11,Texas,7,0,1190
+2023,regular,11,Oklahoma,17,0,547
+2023,regular,11,Notre Dame,22,0,270
+2023,regular,11,Tulane,20,0,351
+2023,regular,11,Florida State,4,2,1411
+2023,regular,11,Louisville,11,0,926
+2023,regular,11,North Carolina,24,0,95
+2023,regular,10,Georgia,1,48,1553
+2023,regular,10,Tennessee,19,0,473
+2023,regular,10,Kansas State,25,0,112
+2023,regular,10,Kansas,22,0,250
+2023,regular,10,LSU,13,0,816
+2023,regular,10,Oregon State,16,0,557
+2023,regular,10,James Madison,23,0,192
+2023,regular,10,USC,24,0,139
+2023,regular,10,UCLA,20,0,331
+2023,regular,10,Alabama,8,0,1114
+2023,regular,10,Ole Miss,11,0,990
+2023,regular,10,Oregon,6,0,1235
+2023,regular,10,Washington,5,0,1327
+2023,regular,10,Utah,18,0,510
+2023,regular,10,Missouri,14,0,714
+2023,regular,10,Ohio State,3,3,1446
+2023,regular,10,Michigan,2,9,1494
+2023,regular,10,Penn State,9,0,1044
+2023,regular,10,Texas,7,0,1189
+2023,regular,10,Oklahoma,10,0,1010
+2023,regular,10,Notre Dame,12,0,847
+2023,regular,10,Tulane,21,0,303
+2023,regular,10,Florida State,4,3,1421
+2023,regular,10,Louisville,15,0,666
+2023,regular,10,Air Force,17,0,526
+2023,regular,9,Georgia,1,38,1536
+2023,regular,9,Tennessee,21,0,306
+2023,regular,9,LSU,15,0,687
+2023,regular,9,Oregon State,11,0,922
+2023,regular,9,James Madison,25,0,167
+2023,regular,9,USC,24,0,193
+2023,regular,9,UCLA,23,0,243
+2023,regular,9,Alabama,9,0,1071
+2023,regular,9,Ole Miss,12,0,889
+2023,regular,9,Oregon,8,0,1133
+2023,regular,9,Washington,5,0,1325
+2023,regular,9,Utah,13,0,868
+2023,regular,9,Missouri,16,0,594
+2023,regular,9,Ohio State,3,3,1454
+2023,regular,9,Michigan,2,19,1504
+2023,regular,9,Penn State,10,0,999
+2023,regular,9,Texas,7,0,1150
+2023,regular,9,Oklahoma,6,0,1267
+2023,regular,9,Notre Dame,14,0,718
+2023,regular,9,Tulane,22,0,248
+2023,regular,9,Florida State,4,3,1408
+2023,regular,9,Louisville,18,0,420
+2023,regular,9,Duke,20,0,371
+2023,regular,9,North Carolina,17,0,506
+2023,regular,9,Air Force,19,0,395
+2023,regular,8,Georgia,1,43,1541
+2023,regular,8,Tennessee,17,0,557
+2023,regular,8,LSU,19,0,493
+2023,regular,8,Oregon State,12,0,834
+2023,regular,8,USC,18,0,530
+2023,regular,8,UCLA,25,0,122
+2023,regular,8,Alabama,11,0,987
+2023,regular,8,Ole Miss,13,0,825
+2023,regular,8,Oregon,9,0,1034
+2023,regular,8,Washington,5,2,1355
+2023,regular,8,Utah,14,0,695
+2023,regular,8,Missouri,20,0,365
+2023,regular,8,Ohio State,3,1,1393
+2023,regular,8,Michigan,2,16,1492
+2023,regular,8,Penn State,7,0,1253
+2023,regular,8,Iowa,24,0,125
+2023,regular,8,Texas,8,0,1098
+2023,regular,8,Oklahoma,6,0,1277
+2023,regular,8,Notre Dame,15,0,664
+2023,regular,8,Tulane,23,0,137
+2023,regular,8,Florida State,4,1,1388
+2023,regular,8,Louisville,21,0,309
+2023,regular,8,Duke,16,0,593
+2023,regular,8,North Carolina,10,0,1011
+2023,regular,8,Air Force,22,0,245
+2023,regular,7,Georgia,1,50,1559
+2023,regular,7,Tennessee,19,0,412
+2023,regular,7,Kentucky,24,0,99
+2023,regular,7,Kansas,23,0,103
+2023,regular,7,LSU,22,0,321
+2023,regular,7,Oregon State,15,0,725
+2023,regular,7,Washington State,19,0,412
+2023,regular,7,USC,10,0,999
+2023,regular,7,UCLA,18,0,438
+2023,regular,7,Alabama,11,0,971
+2023,regular,7,Ole Miss,13,0,748
+2023,regular,7,Oregon,8,0,1150
+2023,regular,7,Washington,7,0,1239
+2023,regular,7,Utah,16,0,567
+2023,regular,7,Ohio State,3,1,1408
+2023,regular,7,Michigan,2,11,1489
+2023,regular,7,Penn State,6,0,1273
+2023,regular,7,Texas,9,0,1052
+2023,regular,7,Oklahoma,5,0,1278
+2023,regular,7,Notre Dame,21,0,374
+2023,regular,7,Florida State,4,1,1389
+2023,regular,7,Louisville,14,0,731
+2023,regular,7,Duke,17,0,479
+2023,regular,7,North Carolina,12,0,894
+2023,regular,7,Miami,25,0,74
+2023,regular,6,Georgia,1,35,1501
+2023,regular,6,Tennessee,22,0,306
+2023,regular,6,Kentucky,20,0,344
+2023,regular,6,LSU,23,0,149
+2023,regular,6,Oregon State,15,0,633
+2023,regular,6,Washington State,13,0,765
+2023,regular,6,USC,9,0,1077
+2023,regular,6,Alabama,11,0,921
+2023,regular,6,Ole Miss,16,0,616
+2023,regular,6,Oregon,8,0,1113
+2023,regular,6,Washington,7,0,1213
+2023,regular,6,Utah,18,0,454
+2023,regular,6,Missouri,21,0,329
+2023,regular,6,Ohio State,4,1,1357
+2023,regular,6,Michigan,2,12,1436
+2023,regular,6,Penn State,6,0,1227
+2023,regular,6,Texas,3,10,1426
+2023,regular,6,Oklahoma,12,0,840
+2023,regular,6,Notre Dame,10,0,975
+2023,regular,6,Florida State,5,4,1336
+2023,regular,6,Louisville,25,0,90
+2023,regular,6,Duke,19,0,384
+2023,regular,6,North Carolina,14,0,726
+2023,regular,6,Miami,17,0,589
+2023,regular,6,Fresno State,24,0,130
+2023,regular,5,Georgia,1,55,1562
+2023,regular,5,Florida,22,0,235
+2023,regular,5,Tennessee,21,0,260
+2023,regular,5,Kansas,24,0,132
+2023,regular,5,LSU,13,0,813
+2023,regular,5,Oregon State,19,0,366
+2023,regular,5,Washington State,16,0,652
+2023,regular,5,USC,8,0,1169
+2023,regular,5,Alabama,12,0,862
+2023,regular,5,Ole Miss,20,0,349
+2023,regular,5,Oregon,9,0,1076
+2023,regular,5,Washington,7,1,1228
+2023,regular,5,Utah,10,0,981
+2023,regular,5,Missouri,23,0,197
+2023,regular,5,Ohio State,4,1,1370
+2023,regular,5,Michigan,2,1,1445
+2023,regular,5,Penn State,6,0,1244
+2023,regular,5,Texas,3,2,1401
+2023,regular,5,Oklahoma,14,0,716
+2023,regular,5,Notre Dame,11,0,904
+2023,regular,5,Florida State,5,3,1351
+2023,regular,5,Duke,17,0,648
+2023,regular,5,North Carolina,15,0,659
+2023,regular,5,Miami,18,0,523
+2023,regular,5,Fresno State,25,0,64
+2023,regular,4,Georgia,1,57,1566
+2023,regular,4,Florida,25,0,103
+2023,regular,4,Tennessee,23,0,198
+2023,regular,4,LSU,12,0,805
+2023,regular,4,Oregon State,14,0,715
+2023,regular,4,Washington State,21,0,278
+2023,regular,4,USC,5,0,1296
+2023,regular,4,UCLA,22,0,204
+2023,regular,4,Alabama,13,0,796
+2023,regular,4,Ole Miss,15,0,657
+2023,regular,4,Oregon,10,0,942
+2023,regular,4,Washington,8,0,1194
+2023,regular,4,Utah,11,0,921
+2023,regular,4,Colorado,19,0,509
+2023,regular,4,Ohio State,6,0,1291
+2023,regular,4,Michigan,2,2,1481
+2023,regular,4,Penn State,7,0,1217
+2023,regular,4,Iowa,24,0,125
+2023,regular,4,Texas,3,3,1380
+2023,regular,4,Oklahoma,16,0,606
+2023,regular,4,Notre Dame,9,0,1066
+2023,regular,4,Florida State,4,1,1378
+2023,regular,4,Duke,18,0,530
+2023,regular,4,North Carolina,17,0,567
+2023,regular,4,Miami,20,0,359
+2023,regular,13,Georgia,1,61,1549
+2023,regular,13,Tennessee,25,0,72
+2023,regular,13,Oklahoma State,21,0,329
+2023,regular,13,Kansas State,19,0,418
+2023,regular,13,LSU,14,0,748
+2023,regular,13,Toledo,23,0,118
+2023,regular,13,Oregon State,15,0,714
+2023,regular,13,James Madison,24,0,75
+2023,regular,13,Arizona,16,0,625
+2023,regular,13,Alabama,8,0,1138
+2023,regular,13,Ole Miss,12,0,878
+2023,regular,13,Oregon,6,0,1219
+2023,regular,13,Washington,4,0,1367
+2023,regular,13,Missouri,10,0,964
+2023,regular,13,Ohio State,2,1,1447
+2023,regular,13,Michigan,3,0,1440
+2023,regular,13,Penn State,11,0,894
+2023,regular,13,Liberty,22,0,229
+2023,regular,13,Iowa,20,0,332
+2023,regular,13,Texas,7,0,1180
+2023,regular,13,Oklahoma,13,0,766
+2023,regular,13,Notre Dame,17,0,503
+2023,regular,13,Tulane,18,0,499
+2023,regular,13,Florida State,5,0,1324
+2023,regular,13,Louisville,9,0,1017
+2023,regular,3,Georgia,1,55,1540
+2023,regular,3,Tennessee,11,0,929
+2023,regular,3,Kansas State,15,0,636
+2023,regular,3,LSU,14,0,667
+2023,regular,3,Oregon State,16,0,605
+2023,regular,3,Washington State,23,0,129
+2023,regular,3,USC,5,0,1269
+2023,regular,3,UCLA,24,0,107
+2023,regular,3,Alabama,10,0,953
+2023,regular,3,Ole Miss,17,0,505
+2023,regular,3,Oregon,13,0,827
+2023,regular,3,Washington,8,0,1102
+2023,regular,3,Utah,12,0,847
+2023,regular,3,Colorado,18,0,481
+2023,regular,3,Ohio State,6,0,1265
+2023,regular,3,Michigan,2,2,1458
+2023,regular,3,Penn State,7,0,1204
+2023,regular,3,Iowa,25,0,106
+2023,regular,3,Texas,4,2,1338
+2023,regular,3,Oklahoma,19,0,453
+2023,regular,3,Notre Dame,9,0,1015
+2023,regular,3,Florida State,3,3,1413
+2023,regular,3,Duke,21,0,421
+2023,regular,3,North Carolina,20,0,444
+2023,regular,3,Miami,22,0,230
+2023,regular,2,Georgia,1,58,1569
+2023,regular,2,Tennessee,9,0,975
+2023,regular,2,Kansas State,15,0,579
+2023,regular,2,LSU,14,0,706
+2023,regular,2,Oregon State,16,0,558
+2023,regular,2,USC,6,0,1255
+2023,regular,2,Alabama,3,0,1424
+2023,regular,2,Ole Miss,20,0,379
+2023,regular,2,Oregon,13,0,823
+2023,regular,2,Washington,8,0,1107
+2023,regular,2,Utah,12,0,919
+2023,regular,2,Colorado,22,0,269
+2023,regular,2,Texas A&M,23,0,267
+2023,regular,2,Ohio State,5,0,1308
+2023,regular,2,Michigan,2,2,1485
+2023,regular,2,Penn State,7,0,1212
+2023,regular,2,Wisconsin,19,0,407
+2023,regular,2,Texas,11,0,935
+2023,regular,2,Oklahoma,18,0,426
+2023,regular,2,Notre Dame,10,0,967
+2023,regular,2,Tulane,24,0,241
+2023,regular,2,Florida State,4,3,1384
+2023,regular,2,Duke,21,0,343
+2023,regular,2,North Carolina,17,0,551
+2023,regular,2,Clemson,25,0,141
+2023,regular,1,Georgia,1,60,1572
+2023,regular,1,Tennessee,12,0,868
+2023,regular,1,Kansas State,16,0,501
+2023,regular,1,TCU,17,0,416
+2023,regular,1,LSU,5,0,1276
+2023,regular,1,Oregon State,18,0,406
+2023,regular,1,USC,6,0,1245
+2023,regular,1,Alabama,4,0,1398
+2023,regular,1,Ole Miss,22,0,281
+2023,regular,1,Oregon,15,0,732
+2023,regular,1,Washington,10,0,977
+2023,regular,1,Utah,14,0,811
+2023,regular,1,Texas A&M,23,0,227
+2023,regular,1,Ohio State,3,1,1400
+2023,regular,1,Michigan,2,2,1490
+2023,regular,1,Penn State,7,0,1177
+2023,regular,1,Wisconsin,19,0,386
+2023,regular,1,Iowa,25,0,131
+2023,regular,1,Texas,11,0,882
+2023,regular,1,Oklahoma,20,0,296
+2023,regular,1,Notre Dame,13,0,863
+2023,regular,1,Tulane,24,0,224
+2023,regular,1,Florida State,8,0,1147
+2023,regular,1,North Carolina,21,0,292
+2023,regular,1,Clemson,9,0,1032
+2023,regular,15,Georgia,6,0,1256
+2023,regular,15,Tennessee,25,0,98
+2023,regular,15,Oklahoma State,22,0,256
+2023,regular,15,LSU,13,0,823
+2023,regular,15,Oregon State,21,0,309
+2023,regular,15,James Madison,24,0,177
+2023,regular,15,Arizona,14,0,740
+2023,regular,15,Alabama,5,0,1329
+2023,regular,15,Ole Miss,11,0,944
+2023,regular,15,Oregon,8,0,1119
+2023,regular,15,Washington,2,11,1499
+2023,regular,15,Missouri,9,0,1014
+2023,regular,15,Ohio State,7,0,1185
+2023,regular,15,Michigan,1,51,1539
+2023,regular,15,Penn State,10,0,960
+2023,regular,15,Liberty,18,0,424
+2023,regular,15,Iowa,20,0,356
+2023,regular,15,Texas,3,0,1375
+2023,regular,15,Oklahoma,12,0,867
+2023,regular,15,Notre Dame,15,0,634
+2023,regular,15,SMU,17,0,432
+2023,regular,15,Tulane,23,0,201
+2023,regular,15,Florida State,4,0,1358
+2023,regular,15,Louisville,16,0,584
+2023,regular,15,NC State,19,0,377
+2023,regular,14,Georgia,1,52,1540
+2023,regular,14,Oklahoma State,19,0,407
+2023,regular,14,LSU,13,0,809
+2023,regular,14,Toledo,23,0,176
+2023,regular,14,Oregon State,21,0,269
+2023,regular,14,James Madison,24,0,121
+2023,regular,14,Arizona,14,0,712
+2023,regular,14,Alabama,8,0,1125
+2023,regular,14,Ole Miss,11,0,936
+2023,regular,14,Oregon,5,0,1277
+2023,regular,14,Washington,3,0,1413
+2023,regular,14,Missouri,9,0,1011
+2023,regular,14,Ohio State,6,0,1251
+2023,regular,14,Michigan,2,10,1495
+2023,regular,14,Penn State,10,0,961
+2023,regular,14,Liberty,20,0,293
+2023,regular,14,Iowa,18,0,458
+2023,regular,14,Texas,7,0,1205
+2023,regular,14,Oklahoma,12,0,857
+2023,regular,14,Notre Dame,16,0,592
+2023,regular,14,SMU,25,0,108
+2023,regular,14,Tulane,17,0,557
+2023,regular,14,Florida State,4,0,1358
+2023,regular,14,Louisville,15,0,689
+2023,regular,14,NC State,21,0,269
+2023,postseason,1,Georgia,4,0,1328
+2023,postseason,1,Tennessee,17,0,442
+2023,postseason,1,Oklahoma State,16,0,528
+2023,postseason,1,Kansas State,18,0,402
+2023,postseason,1,Kansas,23,0,153
+2023,postseason,1,LSU,12,0,853
+2023,postseason,1,Arizona,11,0,861
+2023,postseason,1,Alabama,5,0,1321
+2023,postseason,1,Mississippi State,9,0,1030
+2023,postseason,1,Oregon,6,0,1175
+2023,postseason,1,Washington,2,0,1459
+2023,postseason,1,Missouri,8,0,1092
+2023,postseason,1,Ohio State,10,0,1006
+2023,postseason,1,Michigan,1,61,1525
+2023,postseason,1,Penn State,13,0,796
+2023,postseason,1,Liberty,25,0,139
+2023,postseason,1,Iowa,24,0,150
+2023,postseason,1,Texas,3,0,1356
+2023,postseason,1,Oklahoma,15,0,691
+2023,postseason,1,Notre Dame,14,0,745
+2023,postseason,1,SMU,22,0,183
+2023,postseason,1,Florida State,6,0,1175
+2023,postseason,1,Louisville,19,0,398
+2023,postseason,1,NC State,21,0,244
+2023,postseason,1,Clemson,20,0,327
+2024,postseason,1,Iowa State,15,0,594
+2024,postseason,1,BYU,13,0,718
+2024,postseason,1,Army,21,0,307
+2024,postseason,1,SMU,12,0,721
+2024,postseason,1,Arizona State,7,0,1041
+2024,postseason,1,Colorado,25,0,79
+2024,postseason,1,Indiana,10,0,906
+2024,postseason,1,Ohio State,1,56,1400
+2024,postseason,1,Penn State,5,0,1203
+2024,postseason,1,Illinois,16,0,533
+2024,postseason,1,Oregon,3,0,1255
+2024,postseason,1,Georgia,6,0,1141
+2024,postseason,1,Missouri,22,0,266
+2024,postseason,1,Ole Miss,11,0,780
+2024,postseason,1,Texas,4,0,1211
+2024,postseason,1,Alabama,17,0,415
+2024,postseason,1,South Carolina,19,0,405
+2024,postseason,1,Tennessee,9,0,945
+2024,postseason,1,Notre Dame,2,0,1342
+2024,postseason,1,Memphis,24,0,154
+2024,postseason,1,Syracuse,20,0,320
+2024,postseason,1,Clemson,14,0,712
+2024,postseason,1,Miami,18,0,411
+2024,postseason,1,Boise State,8,0,958
+2024,postseason,1,UNLV,23,0,178
+2024,regular,4,Oklahoma State,14,0,742
+2024,regular,4,Kansas State,13,0,836
+2024,regular,4,Iowa State,20,0,354
+2024,regular,4,Utah,12,0,912
+2024,regular,4,USC,11,0,1008
+2024,regular,4,Michigan,18,0,447
+2024,regular,4,Nebraska,22,0,266
+2024,regular,4,Ohio State,3,5,1461
+2024,regular,4,Penn State,10,0,1050
+2024,regular,4,Illinois,24,0,137
+2024,regular,4,Oregon,9,0,1093
+2024,regular,4,Georgia,2,23,1518
+2024,regular,4,LSU,16,0,537
+2024,regular,4,Missouri,7,0,1127
+2024,regular,4,Ole Miss,5,0,1316
+2024,regular,4,Oklahoma,15,0,649
+2024,regular,4,Texas A&M,25,0,82
+2024,regular,4,Texas,1,35,1540
+2024,regular,4,Alabama,4,0,1358
+2024,regular,4,Tennessee,6,0,1188
+2024,regular,4,Northern Illinois,23,0,151
+2024,regular,4,Notre Dame,17,0,477
+2024,regular,4,Louisville,19,0,418
+2024,regular,4,Clemson,21,0,291
+2024,regular,4,Miami,8,0,1094
+2024,regular,3,Oklahoma State,13,0,734
+2024,regular,3,Kansas State,14,0,702
+2024,regular,3,Iowa State,21,0,309
+2024,regular,3,Arizona,20,0,381
+2024,regular,3,Utah,12,0,1010
+2024,regular,3,USC,11,0,1022
+2024,regular,3,Michigan,17,0,503
+2024,regular,3,Nebraska,23,0,142
+2024,regular,3,Ohio State,3,5,1476
+2024,regular,3,Penn State,8,0,1090
+2024,regular,3,Oregon,9,0,1077
+2024,regular,3,Georgia,1,54,1566
+2024,regular,3,LSU,16,0,521
+2024,regular,3,Missouri,6,0,1125
+2024,regular,3,Ole Miss,5,0,1323
+2024,regular,3,Oklahoma,15,0,672
+2024,regular,3,Texas,2,4,1492
+2024,regular,3,Alabama,4,0,1331
+2024,regular,3,Tennessee,7,0,1107
+2024,regular,3,Northern Illinois,25,0,114
+2024,regular,3,Notre Dame,18,0,427
+2024,regular,3,Louisville,19,0,383
+2024,regular,3,Boston College,24,0,116
+2024,regular,3,Clemson,22,0,292
+2024,regular,3,Miami,10,0,1073
+2024,regular,1,Oklahoma State,17,0,538
+2024,regular,1,Kansas State,18,0,526
+2024,regular,1,Kansas,22,0,231
+2024,regular,1,Arizona,21,0,237
+2024,regular,1,Utah,12,0,887
+2024,regular,1,USC,23,0,172
+2024,regular,1,Michigan,9,0,995
+2024,regular,1,Ohio State,2,15,1490
+2024,regular,1,Penn State,8,0,1060
+2024,regular,1,Iowa,25,0,140
+2024,regular,1,Oregon,3,1,1403
+2024,regular,1,Georgia,1,46,1532
+2024,regular,1,LSU,13,0,804
+2024,regular,1,Missouri,11,0,927
+2024,regular,1,Ole Miss,6,0,1189
+2024,regular,1,Oklahoma,16,0,566
+2024,regular,1,Texas A&M,20,0,292
+2024,regular,1,Texas,4,0,1386
+2024,regular,1,Alabama,5,0,1260
+2024,regular,1,Tennessee,15,0,629
+2024,regular,1,Notre Dame,7,0,1122
+2024,regular,1,Florida State,10,0,971
+2024,regular,1,NC State,24,0,171
+2024,regular,1,Clemson,14,0,689
+2024,regular,1,Miami,19,0,492
+2024,regular,10,Kansas State,17,0,571
+2024,regular,10,Iowa State,11,0,968
+2024,regular,10,Washington State,22,0,220
+2024,regular,10,BYU,9,0,995
+2024,regular,10,Army,21,0,312
+2024,regular,10,SMU,20,0,400
+2024,regular,10,Colorado,23,0,152
+2024,regular,10,Indiana,13,0,952
+2024,regular,10,Ohio State,4,0,1324
+2024,regular,10,Penn State,3,0,1417
+2024,regular,10,Illinois,24,0,113
+2024,regular,10,Oregon,1,61,1549
+2024,regular,10,Georgia,2,1,1467
+2024,regular,10,LSU,16,0,577
+2024,regular,10,Missouri,25,0,44
+2024,regular,10,Ole Miss,19,0,471
+2024,regular,10,Texas A&M,10,0,972
+2024,regular,10,Texas,6,0,1276
+2024,regular,10,Alabama,14,0,706
+2024,regular,10,Tennessee,7,0,1081
+2024,regular,10,Notre Dame,8,0,1000
+2024,regular,10,Pittsburgh,18,0,570
+2024,regular,10,Clemson,11,0,968
+2024,regular,10,Miami,5,0,1283
+2024,regular,10,Boise State,15,0,619
+2024,regular,9,Kansas State,16,0,576
+2024,regular,9,Iowa State,10,0,972
+2024,regular,9,BYU,11,0,910
+2024,regular,9,Army,23,0,193
+2024,regular,9,SMU,22,0,313
+2024,regular,9,Indiana,13,0,830
+2024,regular,9,Ohio State,4,0,1353
+2024,regular,9,Penn State,3,0,1375
+2024,regular,9,Illinois,20,0,392
+2024,regular,9,Oregon,1,59,1523
+2024,regular,9,Georgia,2,2,1434
+2024,regular,9,LSU,8,0,1049
+2024,regular,9,Missouri,21,0,359
+2024,regular,9,Ole Miss,18,0,408
+2024,regular,9,Vanderbilt,25,0,92
+2024,regular,9,Texas A&M,14,0,748
+2024,regular,9,Texas,5,0,1257
+2024,regular,9,Alabama,15,0,643
+2024,regular,9,Tennessee,7,0,1075
+2024,regular,9,Notre Dame,12,0,891
+2024,regular,9,Navy,24,0,166
+2024,regular,9,Pittsburgh,19,0,396
+2024,regular,9,Clemson,9,0,984
+2024,regular,9,Miami,6,0,1242
+2024,regular,9,Boise State,17,0,573
+2024,regular,8,Kansas State,17,0,567
+2024,regular,8,Iowa State,9,0,982
+2024,regular,8,BYU,13,0,889
+2024,regular,8,Army,23,0,137
+2024,regular,8,SMU,21,0,260
+2024,regular,8,Indiana,16,0,580
+2024,regular,8,Michigan,24,0,133
+2024,regular,8,Ohio State,4,0,1357
+2024,regular,8,Penn State,3,0,1380
+2024,regular,8,Illinois,22,0,249
+2024,regular,8,Oregon,2,6,1493
+2024,regular,8,Georgia,5,0,1300
+2024,regular,8,LSU,8,0,994
+2024,regular,8,Missouri,19,0,409
+2024,regular,8,Ole Miss,18,0,511
+2024,regular,8,Texas A&M,14,0,744
+2024,regular,8,Texas,1,56,1544
+2024,regular,8,Alabama,7,0,1127
+2024,regular,8,Tennessee,11,0,959
+2024,regular,8,Notre Dame,12,0,914
+2024,regular,8,Navy,25,0,84
+2024,regular,8,Pittsburgh,20,0,397
+2024,regular,8,Clemson,10,0,980
+2024,regular,8,Miami,6,0,1232
+2024,regular,8,Boise State,15,0,597
+2024,regular,7,Kansas State,18,0,459
+2024,regular,7,Iowa State,11,0,853
+2024,regular,7,BYU,14,0,753
+2024,regular,7,SMU,25,0,165
+2024,regular,7,Utah,16,0,473
+2024,regular,7,Indiana,18,0,459
+2024,regular,7,Michigan,24,0,170
+2024,regular,7,Ohio State,2,9,1473
+2024,regular,7,Penn State,4,0,1305
+2024,regular,7,Illinois,23,0,182
+2024,regular,7,Oregon,3,0,1348
+2024,regular,7,Georgia,5,0,1299
+2024,regular,7,LSU,13,0,827
+2024,regular,7,Missouri,21,0,352
+2024,regular,7,Ole Miss,9,0,978
+2024,regular,7,Oklahoma,18,0,459
+2024,regular,7,Texas A&M,15,0,702
+2024,regular,7,Texas,1,52,1516
+2024,regular,7,Alabama,7,0,1182
+2024,regular,7,Tennessee,8,0,1001
+2024,regular,7,Notre Dame,11,0,853
+2024,regular,7,Pittsburgh,22,0,196
+2024,regular,7,Clemson,10,0,861
+2024,regular,7,Miami,6,0,1187
+2024,regular,7,Boise State,17,0,463
+2024,regular,6,Kansas State,20,0,398
+2024,regular,6,Iowa State,16,0,656
+2024,regular,6,BYU,17,0,549
+2024,regular,6,Utah,18,0,467
+2024,regular,6,USC,11,0,854
+2024,regular,6,Indiana,23,0,172
+2024,regular,6,Michigan,10,0,913
+2024,regular,6,Ohio State,3,4,1445
+2024,regular,6,Penn State,7,0,1208
+2024,regular,6,Illinois,24,0,169
+2024,regular,6,Oregon,6,0,1216
+2024,regular,6,Georgia,5,0,1329
+2024,regular,6,LSU,13,0,757
+2024,regular,6,Missouri,9,0,1085
+2024,regular,6,Ole Miss,12,0,799
+2024,regular,6,Oklahoma,19,0,428
+2024,regular,6,Texas A&M,25,0,122
+2024,regular,6,Texas,2,19,1525
+2024,regular,6,Alabama,1,40,1549
+2024,regular,6,Tennessee,4,0,1356
+2024,regular,6,Notre Dame,14,0,748
+2024,regular,6,Louisville,22,0,223
+2024,regular,6,Clemson,15,0,694
+2024,regular,6,Miami,8,0,1170
+2024,regular,6,Boise State,21,0,253
+2024,regular,6,UNLV,25,0,122
+2024,regular,13,Iowa State,22,0,256
+2024,regular,13,Washington State,25,0,61
+2024,regular,13,BYU,14,0,785
+2024,regular,13,Army,18,0,555
+2024,regular,13,SMU,13,0,810
+2024,regular,13,Arizona State,21,0,322
+2024,regular,13,Colorado,16,0,583
+2024,regular,13,Indiana,5,0,1310
+2024,regular,13,Ohio State,2,0,1485
+2024,regular,13,Penn State,4,0,1319
+2024,regular,13,Illinois,24,0,74
+2024,regular,13,Oregon,1,62,1550
+2024,regular,13,Georgia,8,0,1113
+2024,regular,13,Ole Miss,9,0,1083
+2024,regular,13,Texas A&M,15,0,687
+2024,regular,13,Texas,3,0,1413
+2024,regular,13,Alabama,7,0,1130
+2024,regular,13,South Carolina,19,0,444
+2024,regular,13,Tennessee,10,0,953
+2024,regular,13,Notre Dame,6,0,1191
+2024,regular,13,Tulane,20,0,323
+2024,regular,13,Clemson,17,0,559
+2024,regular,13,Miami,11,0,945
+2024,regular,13,Boise State,12,0,880
+2024,regular,13,UNLV,23,0,125
+2024,regular,12,Kansas State,20,0,333
+2024,regular,12,Washington State,19,0,456
+2024,regular,12,BYU,7,0,1161
+2024,regular,12,Army,16,0,533
+2024,regular,12,SMU,14,0,788
+2024,regular,12,Colorado,18,0,463
+2024,regular,12,Indiana,5,0,1273
+2024,regular,12,Ohio State,2,0,1484
+2024,regular,12,Penn State,4,0,1274
+2024,regular,12,Oregon,1,62,1550
+2024,regular,12,Georgia,11,0,964
+2024,regular,12,LSU,21,0,265
+2024,regular,12,Missouri,24,0,176
+2024,regular,12,Ole Miss,10,0,966
+2024,regular,12,Texas A&M,15,0,674
+2024,regular,12,Texas,3,0,1409
+2024,regular,12,Alabama,9,0,1036
+2024,regular,12,South Carolina,23,0,203
+2024,regular,12,Tennessee,6,0,1270
+2024,regular,12,Notre Dame,8,0,1095
+2024,regular,12,Tulane,25,0,98
+2024,regular,12,Louisville,22,0,240
+2024,regular,12,Clemson,17,0,524
+2024,regular,12,Miami,12,0,907
+2024,regular,12,Boise State,13,0,839
+2024,regular,11,Kansas State,22,0,227
+2024,regular,11,Iowa State,17,0,592
+2024,regular,11,Washington State,20,0,351
+2024,regular,11,BYU,9,0,1084
+2024,regular,11,Army,18,0,468
+2024,regular,11,SMU,13,0,752
+2024,regular,11,Colorado,21,0,234
+2024,regular,11,Indiana,8,0,1123
+2024,regular,11,Ohio State,3,0,1442
+2024,regular,11,Penn State,6,0,1158
+2024,regular,11,Oregon,1,62,1550
+2024,regular,11,Georgia,2,0,1449
+2024,regular,11,LSU,14,0,707
+2024,regular,11,Ole Miss,16,0,653
+2024,regular,11,Vanderbilt,24,0,130
+2024,regular,11,Texas A&M,15,0,662
+2024,regular,11,Texas,5,0,1310
+2024,regular,11,Alabama,11,0,867
+2024,regular,11,Tennessee,7,0,1150
+2024,regular,11,Notre Dame,10,0,1066
+2024,regular,11,Louisville,25,0,115
+2024,regular,11,Pittsburgh,23,0,203
+2024,regular,11,Clemson,19,0,447
+2024,regular,11,Miami,4,0,1348
+2024,regular,11,Boise State,12,0,853
+2024,regular,14,Iowa State,17,0,498
+2024,regular,14,BYU,19,0,445
+2024,regular,14,Army,25,0,133
+2024,regular,14,SMU,9,0,1001
+2024,regular,14,Arizona State,14,0,727
+2024,regular,14,Colorado,23,0,161
+2024,regular,14,Indiana,10,0,998
+2024,regular,14,Ohio State,2,0,1463
+2024,regular,14,Penn State,4,0,1301
+2024,regular,14,Illinois,22,0,188
+2024,regular,14,Oregon,1,61,1525
+2024,regular,14,Georgia,6,0,1242
+2024,regular,14,Missouri,24,0,142
+2024,regular,14,Ole Miss,15,0,661
+2024,regular,14,Texas A&M,20,0,399
+2024,regular,14,Texas,3,0,1395
+2024,regular,14,Alabama,13,0,739
+2024,regular,14,South Carolina,16,0,639
+2024,regular,14,Tennessee,7,0,1110
+2024,regular,14,Notre Dame,5,0,1278
+2024,regular,14,Tulane,18,0,446
+2024,regular,14,Clemson,12,0,789
+2024,regular,14,Miami,8,0,1096
+2024,regular,14,Boise State,11,0,984
+2024,regular,14,UNLV,21,0,231
+2024,regular,5,Oklahoma State,20,0,388
+2024,regular,5,Kansas State,23,0,168
+2024,regular,5,Iowa State,18,0,530
+2024,regular,5,BYU,22,0,327
+2024,regular,5,Utah,10,0,1037
+2024,regular,5,USC,13,0,690
+2024,regular,5,Michigan,12,0,805
+2024,regular,5,Ohio State,3,5,1432
+2024,regular,5,Penn State,9,0,1051
+2024,regular,5,Illinois,19,0,458
+2024,regular,5,Oregon,8,0,1073
+2024,regular,5,Georgia,2,13,1482
+2024,regular,5,LSU,14,0,637
+2024,regular,5,Missouri,11,0,1009
+2024,regular,5,Ole Miss,6,0,1269
+2024,regular,5,Oklahoma,21,0,375
+2024,regular,5,Texas A&M,24,0,77
+2024,regular,5,Texas,1,44,1527
+2024,regular,5,Alabama,4,0,1328
+2024,regular,5,Tennessee,5,0,1283
+2024,regular,5,Notre Dame,16,0,546
+2024,regular,5,Louisville,15,0,553
+2024,regular,5,Clemson,17,0,540
+2024,regular,5,Miami,7,0,1139
+2024,regular,5,Boise State,25,0,69
+2024,regular,2,Oklahoma State,16,0,610
+2024,regular,2,Kansas State,17,0,607
+2024,regular,2,Kansas,19,0,349
+2024,regular,2,Arizona,20,0,339
+2024,regular,2,Utah,11,0,897
+2024,regular,2,USC,13,0,811
+2024,regular,2,Michigan,10,0,935
+2024,regular,2,Ohio State,2,5,1478
+2024,regular,2,Penn State,8,0,1146
+2024,regular,2,Iowa,21,0,294
+2024,regular,2,Oregon,7,0,1197
+2024,regular,2,Georgia,1,57,1545
+2024,regular,2,LSU,18,0,410
+2024,regular,2,Missouri,9,0,968
+2024,regular,2,Ole Miss,6,0,1212
+2024,regular,2,Oklahoma,15,0,703
+2024,regular,2,Texas,3,0,1418
+2024,regular,2,Alabama,4,0,1309
+2024,regular,2,Tennessee,14,0,784
+2024,regular,2,Notre Dame,5,0,1240
+2024,regular,2,Georgia Tech,23,0,161
+2024,regular,2,Louisville,22,0,188
+2024,regular,2,NC State,24,0,142
+2024,regular,2,Clemson,25,0,134
+2024,regular,2,Miami,12,0,893
+2024,regular,15,Iowa State,16,0,647
+2024,regular,15,BYU,17,0,548
+2024,regular,15,Army,24,0,182
+2024,regular,15,SMU,8,0,1127
+2024,regular,15,Arizona State,12,0,832
+2024,regular,15,Colorado,20,0,295
+2024,regular,15,Indiana,9,0,1059
+2024,regular,15,Ohio State,7,0,1174
+2024,regular,15,Penn State,3,0,1378
+2024,regular,15,Illinois,21,0,274
+2024,regular,15,Oregon,1,62,1550
+2024,regular,15,Georgia,5,0,1302
+2024,regular,15,Missouri,22,0,214
+2024,regular,15,Ole Miss,15,0,717
+2024,regular,15,Texas,2,0,1484
+2024,regular,15,Alabama,11,0,840
+2024,regular,15,South Carolina,13,0,789
+2024,regular,15,Tennessee,6,0,1200
+2024,regular,15,Notre Dame,4,0,1373
+2024,regular,15,Memphis,25,0,121
+2024,regular,15,Syracuse,23,0,206
+2024,regular,15,Clemson,18,0,502
+2024,regular,15,Miami,14,0,756
+2024,regular,15,Boise State,10,0,1036
+2024,regular,15,UNLV,19,0,340
+2024,regular,16,Iowa State,18,0,401
+2024,regular,16,BYU,17,0,531
+2024,regular,16,Army,19,0,363
+2024,regular,16,SMU,12,0,837
+2024,regular,16,Arizona State,10,0,1001
+2024,regular,16,Colorado,20,0,329
+2024,regular,16,Indiana,9,0,1052
+2024,regular,16,Ohio State,6,0,1233
+2024,regular,16,Penn State,5,0,1258
+2024,regular,16,Illinois,21,0,317
+2024,regular,16,Oregon,1,62,1550
+2024,regular,16,Georgia,2,0,1474
+2024,regular,16,Missouri,23,0,228
+2024,regular,16,Ole Miss,16,0,680
+2024,regular,16,Texas,4,0,1356
+2024,regular,16,Alabama,11,0,838
+2024,regular,16,South Carolina,14,0,770
+2024,regular,16,Tennessee,7,0,1224
+2024,regular,16,Notre Dame,3,0,1398
+2024,regular,16,Memphis,25,0,132
+2024,regular,16,Syracuse,22,0,234
+2024,regular,16,Clemson,13,0,827
+2024,regular,16,Miami,15,0,697
+2024,regular,16,Boise State,8,0,1108
+2024,regular,16,UNLV,24,0,144
+2025,regular,1,Texas,1,25,1552
+2025,regular,1,Penn State,2,23,1547
+2025,regular,1,Ohio State,3,11,1472
+2025,regular,1,Clemson,4,4,1398
+2025,regular,1,Georgia,5,1,1331
+2025,regular,1,Notre Dame,6,0,1325
+2025,regular,1,Oregon,7,1,1236
+2025,regular,1,Alabama,8,0,1179
+2025,regular,1,LSU,9,0,1174
+2025,regular,1,Miami,10,0,889
+2025,regular,1,Arizona State,11,0,791
+2025,regular,1,Illinois,12,0,713
+2025,regular,1,South Carolina,13,0,667
+2025,regular,1,Michigan,14,0,662
+2025,regular,1,Florida,15,0,626
+2025,regular,1,SMU,16,0,565
+2025,regular,1,Kansas State,17,0,512
+2025,regular,1,Oklahoma,18,0,463
+2025,regular,1,Texas A&M,19,0,434
+2025,regular,1,Indiana,20,0,423
+2025,regular,1,Ole Miss,21,0,370
+2025,regular,1,Iowa State,22,0,309
+2025,regular,1,Texas Tech,23,0,274
+2025,regular,1,Tennessee,24,0,192
+2025,regular,1,Boise State,25,0,191
+2025,regular,2,Ohio State,1,55,1636
+2025,regular,2,Penn State,2,7,1558
+2025,regular,2,LSU,3,3,1514
+2025,regular,2,Georgia,4,0,1410
+2025,regular,2,Miami,5,0,1360
+2025,regular,2,Oregon,6,0,1302
+2025,regular,2,Texas,7,0,1293
+2025,regular,2,Clemson,8,0,1135
+2025,regular,2,Notre Dame,9,0,1068
+2025,regular,2,South Carolina,10,0,882
+2025,regular,2,Illinois,11,0,855
+2025,regular,2,Arizona State,12,0,850
+2025,regular,2,Florida,13,0,737
+2025,regular,2,Florida State,14,0,705
+2025,regular,2,Michigan,15,0,686
+2025,regular,2,Iowa State,16,0,566
+2025,regular,2,SMU,17,0,561
+2025,regular,2,Oklahoma,18,0,519
+2025,regular,2,Texas A&M,19,0,424
+2025,regular,2,Ole Miss,20,0,393
+2025,regular,2,Alabama,21,0,360
+2025,regular,2,Tennessee,22,0,339
+2025,regular,2,Indiana,23,0,257
+2025,regular,2,Texas Tech,24,0,247
+2025,regular,2,Utah,25,0,227
+2025,regular,3,Ohio State,1,57,1614
+2025,regular,3,Penn State,2,5,1524
+2025,regular,3,LSU,3,2,1487
+2025,regular,3,Oregon,4,1,1375
+2025,regular,3,Miami,5,0,1360
+2025,regular,3,Georgia,6,0,1350
+2025,regular,3,Texas,7,0,1248
+2025,regular,3,Notre Dame,8,0,1086
+2025,regular,3,Illinois,9,0,1001
+2025,regular,3,Florida State,10,0,954
+2025,regular,3,South Carolina,11,0,927
+2025,regular,3,Clemson,12,0,894
+2025,regular,3,Oklahoma,13,0,893
+2025,regular,3,Iowa State,14,0,794
+2025,regular,3,Tennessee,15,0,537
+2025,regular,3,Texas A&M,16,0,532
+2025,regular,3,Ole Miss,17,0,518
+2025,regular,3,South Florida,18,0,444
+2025,regular,3,Alabama,19,0,396
+2025,regular,3,Utah,20,0,361
+2025,regular,3,Texas Tech,21,0,347
+2025,regular,3,Indiana,22,0,331
+2025,regular,3,Michigan,23,0,250
+2025,regular,3,Auburn,24,0,172
+2025,regular,3,Missouri,25,0,109
+2025,regular,4,Ohio State,1,55,1631
+2025,regular,4,Penn State,2,5,1490
+2025,regular,4,LSU,3,2,1470
+2025,regular,4,Miami,4,3,1434
+2025,regular,4,Georgia,5,0,1428
+2025,regular,4,Oregon,6,1,1423
+2025,regular,4,Florida State,7,0,1123
+2025,regular,4,Texas,8,0,1111
+2025,regular,4,Illinois,9,0,1110
+2025,regular,4,Texas A&M,10,0,1101
+2025,regular,4,Oklahoma,11,0,1056
+2025,regular,4,Iowa State,12,0,820
+2025,regular,4,Ole Miss,13,0,748
+2025,regular,4,Alabama,14,0,599
+2025,regular,4,Tennessee,15,0,583
+2025,regular,4,Utah,16,0,573
+2025,regular,4,Texas Tech,17,0,538
+2025,regular,4,Georgia Tech,18,0,511
+2025,regular,4,Indiana,19,0,458
+2025,regular,4,Vanderbilt,20,0,397
+2025,regular,4,Michigan,21,0,356
+2025,regular,4,Auburn,22,0,344
+2025,regular,4,Missouri,23,0,292
+2025,regular,4,Notre Dame,24,0,207
+2025,regular,4,USC,25,0,105
+2025,regular,5,Ohio State,1,52,1629
+2025,regular,5,Miami,2,7,1479
+2025,regular,5,Penn State,3,5,1460
+2025,regular,5,LSU,4,0,1433
+2025,regular,5,Georgia,5,0,1420
+2025,regular,5,Oregon,6,1,1404
+2025,regular,5,Oklahoma,7,1,1194
+2025,regular,5,Florida State,8,0,1183
+2025,regular,5,Texas A&M,9,0,1072
+2025,regular,5,Texas,10,0,1057
+2025,regular,5,Indiana,11,0,990
+2025,regular,5,Texas Tech,12,0,890
+2025,regular,5,Ole Miss,13,0,843
+2025,regular,5,Iowa State,14,0,779
+2025,regular,5,Tennessee,15,0,635
+2025,regular,5,Georgia Tech,16,0,598
+2025,regular,5,Alabama,17,0,595
+2025,regular,5,Vanderbilt,18,0,546
+2025,regular,5,Michigan,19,0,458
+2025,regular,5,Missouri,20,0,452
+2025,regular,5,USC,21,0,264
+2025,regular,5,Notre Dame,22,0,219
+2025,regular,5,Illinois,23,0,145
+2025,regular,5,TCU,24,0,138
+2025,regular,5,BYU,25,0,131
+2025,regular,6,Ohio State,1,46,1626
+2025,regular,6,Oregon,2,16,1589
+2025,regular,6,Miami,3,4,1529
+2025,regular,6,Ole Miss,4,0,1354
+2025,regular,6,Oklahoma,5,0,1313
+2025,regular,6,Texas A&M,6,0,1308
+2025,regular,6,Penn State,7,0,1179
+2025,regular,6,Indiana,8,0,1156
+2025,regular,6,Texas,9,0,1071
+2025,regular,6,Alabama,10,0,1057
+2025,regular,6,Texas Tech,11,0,967
+2025,regular,6,Georgia,12,0,965
+2025,regular,6,LSU,13,0,838
+2025,regular,6,Iowa State,14,0,830
+2025,regular,6,Tennessee,15,0,697
+2025,regular,6,Vanderbilt,16,0,640
+2025,regular,6,Georgia Tech,17,0,549
+2025,regular,6,Florida State,18,0,535
+2025,regular,6,Missouri,19,0,528
+2025,regular,6,Michigan,20,0,422
+2025,regular,6,Notre Dame,21,0,333
+2025,regular,6,Illinois,22,0,271
+2025,regular,6,BYU,23,0,191
+2025,regular,6,Virginia,24,0,125
+2025,regular,6,Arizona State,25,0,107
+2025,regular,7,Ohio State,1,40,1620
+2025,regular,7,Miami,2,21,1579
+2025,regular,7,Oregon,3,5,1542
+2025,regular,7,Ole Miss,4,0,1376
+2025,regular,7,Texas A&M,5,0,1361
+2025,regular,7,Oklahoma,6,0,1346
+2025,regular,7,Indiana,7,0,1213
+2025,regular,7,Alabama,8,0,1202
+2025,regular,7,Texas Tech,9,0,1135
+2025,regular,7,Georgia,10,0,1084
+2025,regular,7,LSU,11,0,949
+2025,regular,7,Tennessee,12,0,892
+2025,regular,7,Georgia Tech,13,0,782
+2025,regular,7,Missouri,14,0,775
+2025,regular,7,Michigan,15,0,707
+2025,regular,7,Notre Dame,16,0,610
+2025,regular,7,Illinois,17,0,522
+2025,regular,7,BYU,18,0,463
+2025,regular,7,Virginia,19,0,452
+2025,regular,7,Vanderbilt,20,0,407
+2025,regular,7,Arizona State,21,0,214
+2025,regular,7,Iowa State,22,0,165
+2025,regular,7,Memphis,23,0,153
+2025,regular,7,South Florida,24,0,150
+2025,regular,7,Florida State,25,0,147
+2025,regular,8,Ohio State,1,50,1631
+2025,regular,8,Miami,2,13,1582
+2025,regular,8,Indiana,3,3,1531
+2025,regular,8,Texas A&M,4,0,1433
+2025,regular,8,Ole Miss,5,0,1331
+2025,regular,8,Alabama,6,0,1315
+2025,regular,8,Texas Tech,7,0,1266
+2025,regular,8,Oregon,8,0,1175
+2025,regular,8,Georgia,9,0,1148
+2025,regular,8,LSU,10,0,1012
+2025,regular,8,Tennessee,11,0,939
+2025,regular,8,Georgia Tech,12,0,904
+2025,regular,8,Notre Dame,13,0,793
+2025,regular,8,Oklahoma,14,0,786
+2025,regular,8,BYU,15,0,655
+2025,regular,8,Missouri,16,0,649
+2025,regular,8,Vanderbilt,17,0,547
+2025,regular,8,Virginia,18,0,521
+2025,regular,8,South Florida,19,0,398
+2025,regular,8,USC,20,0,361
+2025,regular,8,Texas,21,0,319
+2025,regular,8,Memphis,22,0,285
+2025,regular,8,Utah,23,0,261
+2025,regular,8,Cincinnati,24,0,184
+2025,regular,8,Nebraska,25,0,149
+2025,regular,9,Ohio State,1,60,1643
+2025,regular,9,Indiana,2,6,1583
+2025,regular,9,Texas A&M,3,0,1499
+2025,regular,9,Alabama,4,0,1463
+2025,regular,9,Georgia,5,0,1360
+2025,regular,9,Oregon,6,0,1317
+2025,regular,9,Georgia Tech,7,0,1143
+2025,regular,9,Ole Miss,8,0,1119
+2025,regular,9,Miami,9,0,1073
+2025,regular,9,Vanderbilt,10,0,1031
+2025,regular,9,BYU,11,0,975
+2025,regular,9,Notre Dame,12,0,964
+2025,regular,9,Oklahoma,13,0,882
+2025,regular,9,Texas Tech,14,0,782
+2025,regular,9,Missouri,15,0,748
+2025,regular,9,Virginia,16,0,624
+2025,regular,9,Tennessee,17,0,527
+2025,regular,9,South Florida,18,0,501
+2025,regular,9,Louisville,19,0,458
+2025,regular,9,LSU,20,0,388
+2025,regular,9,Cincinnati,21,0,350
+2025,regular,9,Texas,22,0,318
+2025,regular,9,Illinois,23,0,168
+2025,regular,9,Arizona State,24,0,155
+2025,regular,9,Michigan,25,0,123
+2025,regular,10,Ohio State,1,54,1633
+2025,regular,10,Indiana,2,11,1589
+2025,regular,10,Texas A&M,3,1,1523
+2025,regular,10,Alabama,4,0,1445
+2025,regular,10,Georgia,5,0,1359
+2025,regular,10,Oregon,6,0,1249
+2025,regular,10,Ole Miss,7,0,1212
+2025,regular,10,Georgia Tech,8,0,1172
+2025,regular,10,Vanderbilt,9,0,1098
+2025,regular,10,BYU,10,0,1069
+2025,regular,10,Miami,10,0,1069
+2025,regular,10,Notre Dame,12,0,944
+2025,regular,10,Texas Tech,13,0,876
+2025,regular,10,Tennessee,14,0,684
+2025,regular,10,Virginia,15,0,660
+2025,regular,10,Louisville,16,0,647
+2025,regular,10,Cincinnati,17,0,609
+2025,regular,10,Oklahoma,18,0,485
+2025,regular,10,Missouri,19,0,447
+2025,regular,10,Texas,20,0,371
+2025,regular,10,Michigan,21,0,264
+2025,regular,10,Houston,22,0,256
+2025,regular,10,USC,23,0,215
+2025,regular,10,Utah,24,0,162
+2025,regular,10,Memphis,25,0,130
+2025,regular,11,Ohio State,1,54,1633
+2025,regular,11,Indiana,2,11,1591
+2025,regular,11,Texas A&M,3,1,1523
+2025,regular,11,Alabama,4,0,1447
+2025,regular,11,Georgia,5,0,1364
+2025,regular,11,Oregon,6,0,1293
+2025,regular,11,Ole Miss,7,0,1263
+2025,regular,11,BYU,8,0,1207
+2025,regular,11,Texas Tech,9,0,1091
+2025,regular,11,Notre Dame,10,0,1071
+2025,regular,11,Oklahoma,11,0,850
+2025,regular,11,Virginia,12,0,838
+2025,regular,11,Texas,13,0,835
+2025,regular,11,Louisville,14,0,827
+2025,regular,11,Vanderbilt,15,0,698
+2025,regular,11,Georgia Tech,16,0,667
+2025,regular,11,Utah,17,0,560
+2025,regular,11,Miami,18,0,558
+2025,regular,11,Missouri,19,0,491
+2025,regular,11,USC,20,0,453
+2025,regular,11,Michigan,21,0,344
+2025,regular,11,Memphis,22,0,224
+2025,regular,11,Tennessee,23,0,171
+2025,regular,11,Washington,24,0,110
+2025,regular,11,Cincinnati,25,0,77
+2025,regular,12,Ohio State,1,55,1610
+2025,regular,12,Indiana,2,6,1549
+2025,regular,12,Texas A&M,3,4,1518
+2025,regular,12,Alabama,4,0,1427
+2025,regular,12,Georgia,5,0,1353
+2025,regular,12,Ole Miss,6,0,1248
+2025,regular,12,Oregon,7,0,1245
+2025,regular,12,Texas Tech,8,0,1211
+2025,regular,12,Notre Dame,9,0,1102
+2025,regular,12,Texas,10,0,961
+2025,regular,12,Oklahoma,11,0,928
+2025,regular,12,BYU,12,0,898
+2025,regular,12,Vanderbilt,13,0,821
+2025,regular,12,Georgia Tech,14,0,788
+2025,regular,12,Utah,15,0,695
+2025,regular,12,Miami,16,0,683
+2025,regular,12,USC,17,0,645
+2025,regular,12,Michigan,18,0,498
+2025,regular,12,Louisville,19,0,326
+2025,regular,12,Virginia,20,0,313
+2025,regular,12,Tennessee,21,0,276
+2025,regular,12,Cincinnati,22,0,224
+2025,regular,12,Pittsburgh,23,0,201
+2025,regular,12,James Madison,24,0,167
+2025,regular,12,South Florida,25,0,116
+2025,regular,13,Ohio State,1,57,1639
+2025,regular,13,Indiana,2,8,1588
+2025,regular,13,Texas A&M,3,1,1520
+2025,regular,13,Georgia,4,0,1447
+2025,regular,13,Ole Miss,5,0,1331
+2025,regular,13,Oregon,6,0,1299
+2025,regular,13,Texas Tech,6,0,1299
+2025,regular,13,Oklahoma,8,0,1162
+2025,regular,13,Notre Dame,9,0,1130
+2025,regular,13,Alabama,10,0,1062
+2025,regular,13,BYU,11,0,992
+2025,regular,13,Vanderbilt,12,0,833
+2025,regular,13,Utah,13,0,795
+2025,regular,13,Miami,14,0,773
+2025,regular,13,Georgia Tech,15,0,768
+2025,regular,13,USC,16,0,707
+2025,regular,13,Texas,17,0,564
+2025,regular,13,Michigan,18,0,547
+2025,regular,13,Virginia,19,0,476
+2025,regular,13,Tennessee,20,0,360
+2025,regular,13,James Madison,21,0,294
+2025,regular,13,North Texas,22,0,186
+2025,regular,13,Missouri,23,0,173
+2025,regular,13,Tulane,24,0,167
+2025,regular,13,Houston,25,0,107
+2025,regular,14,Ohio State,1,58,1640
+2025,regular,14,Indiana,2,7,1587
+2025,regular,14,Texas A&M,3,1,1522
+2025,regular,14,Georgia,4,0,1444
+2025,regular,14,Oregon,5,0,1326
+2025,regular,14,Ole Miss,6,0,1320
+2025,regular,14,Texas Tech,7,0,1295
+2025,regular,14,Oklahoma,8,0,1169
+2025,regular,14,Notre Dame,9,0,1117
+2025,regular,14,Alabama,10,0,1056
+2025,regular,14,BYU,11,0,1014
+2025,regular,14,Vanderbilt,12,0,876
+2025,regular,14,Miami,13,0,849
+2025,regular,14,Utah,14,0,809
+2025,regular,14,Michigan,15,0,664
+2025,regular,14,Texas,16,0,646
+2025,regular,14,Virginia,17,0,556
+2025,regular,14,Tennessee,18,0,473
+2025,regular,14,USC,19,0,464
+2025,regular,14,James Madison,20,0,331
+2025,regular,14,North Texas,21,0,288
+2025,regular,14,Tulane,22,0,255
+2025,regular,14,Georgia Tech,23,0,228
+2025,regular,14,Pittsburgh,24,0,174
+2025,regular,14,SMU,25,0,121
+2025,regular,15,Ohio State,1,61,1645
+2025,regular,15,Indiana,2,5,1589
+2025,regular,15,Georgia,3,0,1504
+2025,regular,15,Oregon,4,0,1396
+2025,regular,15,Texas Tech,5,0,1366
+2025,regular,15,Ole Miss,6,0,1350
+2025,regular,15,Texas A&M,7,0,1282
+2025,regular,15,Oklahoma,8,0,1140
+2025,regular,15,Notre Dame,9,0,1100
+2025,regular,15,Alabama,10,0,1053
+2025,regular,15,BYU,11,0,982
+2025,regular,15,Miami,12,0,898
+2025,regular,15,Vanderbilt,13,0,871
+2025,regular,15,Texas,14,0,861
+2025,regular,15,Utah,15,0,739
+2025,regular,15,Virginia,16,0,637
+2025,regular,15,USC,17,0,566
+2025,regular,15,Michigan,18,0,441
+2025,regular,15,James Madison,19,0,417
+2025,regular,15,North Texas,20,0,402
+2025,regular,15,Tulane,21,0,373
+2025,regular,15,Arizona,22,0,257
+2025,regular,15,Navy,23,0,146
+2025,regular,15,Georgia Tech,24,0,90
+2025,regular,15,Missouri,25,0,73
+2025,regular,16,Indiana,1,66,1650
+2025,regular,16,Georgia,2,0,1550
+2025,regular,16,Ohio State,3,0,1538
+2025,regular,16,Texas Tech,4,0,1452
+2025,regular,16,Oregon,5,0,1358
+2025,regular,16,Ole Miss,6,0,1323
+2025,regular,16,Texas A&M,7,0,1278
+2025,regular,16,Oklahoma,8,0,1154
+2025,regular,16,Notre Dame,9,0,1094
+2025,regular,16,Miami,10,0,1017
+2025,regular,16,Alabama,11,0,973
+2025,regular,16,BYU,12,0,899
+2025,regular,16,Vanderbilt,13,0,880
+2025,regular,16,Texas,14,0,872
+2025,regular,16,Utah,15,0,748
+2025,regular,16,USC,16,0,609
+2025,regular,16,Tulane,17,0,521
+2025,regular,16,Michigan,18,0,503
+2025,regular,16,James Madison,19,0,490
+2025,regular,16,Virginia,20,0,323
+2025,regular,16,Arizona,21,0,322
+2025,regular,16,Navy,22,0,173
+2025,regular,16,North Texas,23,0,151
+2025,regular,16,Georgia Tech,24,0,147
+2025,regular,16,Missouri,25,0,92
+2025,postseason,1,Indiana,1,66,1650
+2025,postseason,1,Miami,2,0,1584
+2025,postseason,1,Ole Miss,3,0,1492
+2025,postseason,1,Oregon,4,0,1429
+2025,postseason,1,Ohio State,5,0,1378
+2025,postseason,1,Georgia,6,0,1364
+2025,postseason,1,Texas Tech,7,0,1232
+2025,postseason,1,Texas A&M,8,0,1157
+2025,postseason,1,Alabama,9,0,1065
+2025,postseason,1,Notre Dame,10,0,1049
+2025,postseason,1,BYU,11,0,961
+2025,postseason,1,Texas,12,0,952
+2025,postseason,1,Oklahoma,13,0,941
+2025,postseason,1,Utah,14,0,812
+2025,postseason,1,Vanderbilt,15,0,623
+2025,postseason,1,Virginia,16,0,603
+2025,postseason,1,Iowa,17,0,430
+2025,postseason,1,Tulane,18,0,404
+2025,postseason,1,James Madison,19,0,399
+2025,postseason,1,USC,20,0,378
+2025,postseason,1,Michigan,21,0,276
+2025,postseason,1,Houston,22,0,270
+2025,postseason,1,Navy,23,0,227
+2025,postseason,1,North Texas,24,0,191
+2025,postseason,1,TCU,25,0,125
+2026,regular,1,Ohio State,1,40,1672
+2026,regular,1,Oregon,2,14,1597
+2026,regular,1,Georgia,3,0,1513
+2026,regular,1,Notre Dame,4,6,1510
+2026,regular,1,Texas,5,0,1483
+2026,regular,1,Indiana,6,8,1440
+2026,regular,1,Miami,7,1,1379
+2026,regular,1,Texas A&M,8,0,1131
+2026,regular,1,Ole Miss,9,0,1102
+2026,regular,1,Oklahoma,10,0,1047
+2026,regular,1,LSU,11,0,988
+2026,regular,1,Texas Tech,12,0,983
+2026,regular,1,Alabama,13,0,904
+2026,regular,1,USC,14,0,839
+2026,regular,1,BYU,14,0,839
+2026,regular,1,Michigan,16,0,718
+2026,regular,1,Washington,17,0,501
+2026,regular,1,Penn State,18,0,482
+2026,regular,1,SMU,19,0,434
+2026,regular,1,Tennessee,20,0,394
+2026,regular,1,Utah,21,0,304
+2026,regular,1,Iowa,22,0,260
+2026,regular,1,Houston,23,0,252
+2026,regular,1,Louisville,24,0,194
+2026,regular,1,Missouri,25,0,117
+2026,regular,4,Texas,1,58,1706
+2026,regular,4,Georgia,2,3,1580
+2026,regular,4,Notre Dame,3,0,1517
+2026,regular,4,Ole Miss,4,3,1488
+2026,regular,4,Indiana,5,4,1467
+2026,regular,4,Miami,6,1,1445
+2026,regular,4,Ohio State,7,0,1415
+2026,regular,4,Alabama,8,0,1182
+2026,regular,4,BYU,9,0,1090
+2026,regular,4,LSU,10,0,1078
+2026,regular,4,Texas Tech,11,0,1067
+2026,regular,4,USC,12,0,907
+2026,regular,4,Penn State,13,0,850
+2026,regular,4,Tennessee,14,0,826
+2026,regular,4,Utah,15,0,752
+2026,regular,4,Louisville,16,0,692
+2026,regular,4,Iowa,17,0,561
+2026,regular,4,Michigan,18,0,432
+2026,regular,4,Missouri,19,0,369
+2026,regular,4,Oregon,20,0,364
+2026,regular,4,Florida,21,0,269
+2026,regular,4,SMU,22,0,212
+2026,regular,4,Texas A&M,23,0,202
+2026,regular,4,Mississippi State,24,0,179
+2026,regular,4,Houston,25,0,127
+2026,regular,2,Ohio State,1,46,1684
+2026,regular,2,Georgia,2,0,1532
+2026,regular,2,Notre Dame,3,4,1512
+2026,regular,2,Texas,4,2,1462
+2026,regular,2,Indiana,5,8,1428
+2026,regular,2,Oregon,6,3,1422
+2026,regular,2,Miami,7,1,1405
+2026,regular,2,LSU,8,5,1315
+2026,regular,2,Ole Miss,9,0,1154
+2026,regular,2,Texas A&M,10,0,1079
+2026,regular,2,Oklahoma,11,0,1039
+2026,regular,2,Alabama,12,0,910
+2026,regular,2,Texas Tech,13,0,900
+2026,regular,2,USC,14,0,861
+2026,regular,2,BYU,15,0,840
+2026,regular,2,Penn State,16,0,621
+2026,regular,2,SMU,17,0,501
+2026,regular,2,Tennessee,18,0,491
+2026,regular,2,Washington,19,0,489
+2026,regular,2,Utah,20,0,381
+2026,regular,2,Iowa,21,0,369
+2026,regular,2,Houston,22,0,214
+2026,regular,2,Missouri,23,0,182
+2026,regular,2,Louisville,24,0,163
+2026,regular,2,Virginia,25,0,89
+2026,regular,3,Texas,1,56,1678
+2026,regular,3,Georgia,2,3,1551
+2026,regular,3,Notre Dame,3,1,1531
+2026,regular,3,Indiana,4,3,1466
+2026,regular,3,Miami,5,4,1452
+2026,regular,3,Ohio State,6,0,1407
+2026,regular,3,LSU,7,1,1334
+2026,regular,3,Ole Miss,8,0,1216
+2026,regular,3,Texas A&M,9,0,1165
+2026,regular,3,Alabama,10,0,1068
+2026,regular,3,BYU,11,0,966
+2026,regular,3,USC,12,0,944
+2026,regular,3,Texas Tech,13,0,910
+2026,regular,3,Penn State,14,0,692
+2026,regular,3,Tennessee,15,0,676
+2026,regular,3,SMU,16,0,636
+2026,regular,3,Utah,17,0,558
+2026,regular,3,Iowa,18,0,391
+2026,regular,3,Michigan,19,0,382
+2026,regular,3,Missouri,20,0,344
+2026,regular,3,Oregon,21,0,324
+2026,regular,3,Houston,22,0,292
+2026,regular,3,Louisville,23,0,244
+2026,regular,3,Oklahoma,24,0,222
+2026,regular,3,Virginia,25,0,182
+2026,regular,11,Georgia,1,53,1729
+2026,regular,11,Utah,2,12,1675
+2026,regular,11,Notre Dame,3,5,1597
+2026,regular,11,UCLA,4,0,1542
+2026,regular,11,Miami,5,0,1430
+2026,regular,11,Indiana,6,0,1376
+2026,regular,11,Alabama,7,0,1334
+2026,regular,11,Texas,8,0,1253
+2026,regular,11,Tennessee,9,0,1177
+2026,regular,11,Texas Tech,10,0,1082
+2026,regular,11,Wake Forest,11,0,1067
+2026,regular,11,BYU,12,0,1041
+2026,regular,11,Kentucky,13,0,897
+2026,regular,11,Houston,14,0,803
+2026,regular,11,USC,15,0,679
+2026,regular,11,Iowa,16,0,659
+2026,regular,11,Boise State,17,0,563
+2026,regular,11,Oregon,18,0,517
+2026,regular,11,Ole Miss,19,0,415
+2026,regular,11,South Carolina,20,0,399
+2026,regular,11,Ohio State,21,0,349
+2026,regular,11,Arizona,22,0,324
+2026,regular,11,New Mexico,23,0,301
+2026,regular,11,LSU,24,0,277
+2026,regular,11,SMU,25,0,118
+2026,regular,5,Texas,1,62,1737
+2026,regular,5,Georgia,2,6,1646
+2026,regular,5,Notre Dame,3,0,1581
+2026,regular,5,Miami,4,1,1501
+2026,regular,5,Ohio State,5,0,1465
+2026,regular,5,Indiana,6,1,1408
+2026,regular,5,Alabama,7,0,1305
+2026,regular,5,Florida,8,0,1272
+2026,regular,5,Ole Miss,9,0,1089
+2026,regular,5,BYU,10,0,1078
+2026,regular,5,LSU,11,0,1073
+2026,regular,5,Texas Tech,12,0,1053
+2026,regular,5,Utah,13,0,903
+2026,regular,5,Iowa,14,0,856
+2026,regular,5,Oregon,15,0,725
+2026,regular,5,Mississippi State,16,0,715
+2026,regular,5,Tennessee,17,0,663
+2026,regular,5,USC,18,0,410
+2026,regular,5,Oklahoma State,19,0,345
+2026,regular,5,Houston,20,0,278
+2026,regular,5,SMU,21,0,246
+2026,regular,5,Boise State,22,0,221
+2026,regular,5,UCLA,23,0,218
+2026,regular,5,Kentucky,24,0,150
+2026,regular,5,Missouri,25,0,118
+2026,regular,6,Texas,1,61,1737
+2026,regular,6,Georgia,2,6,1647
+2026,regular,6,Notre Dame,3,0,1532
+2026,regular,6,Miami,4,2,1524
+2026,regular,6,Ohio State,5,0,1490
+2026,regular,6,Alabama,6,0,1460
+2026,regular,6,Indiana,7,1,1380
+2026,regular,6,BYU,8,0,1144
+2026,regular,6,Ole Miss,9,0,1095
+2026,regular,6,LSU,10,0,1087
+2026,regular,6,Texas Tech,11,0,1062
+2026,regular,6,Utah,12,0,996
+2026,regular,6,Oregon,13,0,831
+2026,regular,6,Missouri,14,0,755
+2026,regular,6,Tennessee,15,0,746
+2026,regular,6,Florida,16,0,691
+2026,regular,6,Mississippi State,17,0,487
+2026,regular,6,Oklahoma State,18,0,477
+2026,regular,6,USC,19,0,439
+2026,regular,6,Iowa,20,0,367
+2026,regular,6,UCLA,21,0,287
+2026,regular,6,Houston,22,0,279
+2026,regular,6,Boise State,23,0,271
+2026,regular,6,SMU,24,0,167
+2026,regular,6,Pittsburgh,25,0,162
+2026,regular,7,Georgia,1,66,1745
+2026,regular,7,Notre Dame,2,1,1630
+2026,regular,7,Miami,3,2,1594
+2026,regular,7,Ohio State,4,0,1508
+2026,regular,7,Indiana,5,1,1461
+2026,regular,7,Alabama,6,0,1372
+2026,regular,7,Texas,7,0,1371
+2026,regular,7,BYU,8,0,1237
+2026,regular,7,Ole Miss,9,0,1135
+2026,regular,7,Texas Tech,10,0,1132
+2026,regular,7,Utah,11,0,1073
+2026,regular,7,UCLA,12,0,951
+2026,regular,7,Missouri,13,0,882
+2026,regular,7,Tennessee,14,0,706
+2026,regular,7,Kentucky,15,0,655
+2026,regular,7,Mississippi State,16,0,650
+2026,regular,7,Iowa,17,0,621
+2026,regular,7,Oklahoma State,18,0,604
+2026,regular,7,USC,19,0,505
+2026,regular,7,Houston,20,0,380
+2026,regular,7,Wake Forest,21,0,326
+2026,regular,7,LSU,22,0,274
+2026,regular,7,Boise State,23,0,268
+2026,regular,7,SMU,24,0,142
+2026,regular,7,Northwestern,25,0,112
+2026,regular,12,Georgia,1,58,1734
+2026,regular,12,Utah,2,10,1677
+2026,regular,12,Notre Dame,3,2,1584
+2026,regular,12,UCLA,4,0,1552
+2026,regular,12,Miami,5,0,1426
+2026,regular,12,Indiana,6,0,1384
+2026,regular,12,Alabama,7,0,1297
+2026,regular,12,Texas,8,0,1290
+2026,regular,12,Tennessee,9,0,1179
+2026,regular,12,Wake Forest,10,0,1134
+2026,regular,12,Texas Tech,11,0,1081
+2026,regular,12,BYU,12,0,1038
+2026,regular,12,Iowa,13,0,861
+2026,regular,12,Oregon,14,0,820
+2026,regular,12,Boise State,15,0,767
+2026,regular,12,Ohio State,16,0,661
+2026,regular,12,Kentucky,17,0,599
+2026,regular,12,USC,18,0,546
+2026,regular,12,Arizona,19,0,404
+2026,regular,12,Houston,20,0,365
+2026,regular,12,Louisville,21,0,357
+2026,regular,12,Liberty,22,0,183
+2026,regular,12,Florida,23,0,173
+2026,regular,12,Memphis,24,0,138
+2026,regular,12,Ole Miss,25,0,103
+2026,regular,8,Miami,1,40,1697
+2026,regular,8,BYU,2,20,1675
+2026,regular,8,Ohio State,3,9,1649
+2026,regular,8,Notre Dame,4,0,1395
+2026,regular,8,Georgia,5,0,1382
+2026,regular,8,Indiana,6,0,1370
+2026,regular,8,Ole Miss,7,0,1360
+2026,regular,8,Texas Tech,8,1,1336
+2026,regular,8,UCLA,9,0,1159
+2026,regular,8,Utah,10,0,1153
+2026,regular,8,Tennessee,11,0,1151
+2026,regular,8,Kentucky,12,0,932
+2026,regular,8,Alabama,13,0,870
+2026,regular,8,Houston,14,0,785
+2026,regular,8,Iowa,15,0,747
+2026,regular,8,USC,16,0,592
+2026,regular,8,Wake Forest,17,0,574
+2026,regular,8,LSU,18,0,529
+2026,regular,8,Texas,19,0,440
+2026,regular,8,Florida,20,0,355
+2026,regular,8,Boise State,21,0,295
+2026,regular,8,Missouri,22,0,290
+2026,regular,8,SMU,23,0,265
+2026,regular,8,Northwestern,24,0,254
+2026,regular,8,Arizona,25,0,136
+2026,regular,9,Miami,1,59,1735
+2026,regular,9,Ohio State,2,10,1681
+2026,regular,9,Georgia,3,0,1511
+2026,regular,9,Indiana,4,0,1459
+2026,regular,9,Notre Dame,5,0,1458
+2026,regular,9,Utah,6,1,1413
+2026,regular,9,UCLA,7,0,1398
+2026,regular,9,BYU,8,0,1325
+2026,regular,9,Kentucky,9,0,1185
+2026,regular,9,Alabama,10,0,1063
+2026,regular,9,Texas,11,0,966
+2026,regular,9,Ole Miss,12,0,871
+2026,regular,9,Texas Tech,13,0,861
+2026,regular,9,Wake Forest,14,0,822
+2026,regular,9,LSU,15,0,813
+2026,regular,9,Tennessee,16,0,662
+2026,regular,9,Florida,17,0,556
+2026,regular,9,Houston,18,0,491
+2026,regular,9,SMU,19,0,440
+2026,regular,9,Boise State,20,0,422
+2026,regular,9,Northwestern,20,0,422
+2026,regular,9,Arizona,22,0,400
+2026,regular,9,Missouri,23,0,329
+2026,regular,9,Oklahoma State,24,0,180
+2026,regular,9,Wisconsin,25,0,125
+2026,regular,10,Miami,1,62,1740
+2026,regular,10,Georgia,2,7,1648
+2026,regular,10,Utah,3,1,1540
+2026,regular,10,Notre Dame,4,0,1476
+2026,regular,10,UCLA,5,0,1473
+2026,regular,10,Indiana,6,0,1446
+2026,regular,10,BYU,7,0,1358
+2026,regular,10,Kentucky,8,0,1253
+2026,regular,10,Alabama,9,0,1107
+2026,regular,10,Texas,10,0,1057
+2026,regular,10,Ohio State,11,0,1049
+2026,regular,10,Ole Miss,12,0,953
+2026,regular,10,Texas Tech,13,0,931
+2026,regular,10,Wake Forest,14,0,898
+2026,regular,10,LSU,15,0,814
+2026,regular,10,Tennessee,16,0,719
+2026,regular,10,Houston,17,0,590
+2026,regular,10,USC,18,0,539
+2026,regular,10,Missouri,19,0,475
+2026,regular,10,Boise State,20,0,451
+2026,regular,10,Iowa,21,0,401
+2026,regular,10,New Mexico,22,0,179
+2026,regular,10,South Carolina,23,0,163
+2026,regular,10,Arizona,24,0,154
+2026,regular,10,Florida,25,0,94
+2026,regular,13,Georgia,1,56,1711
+2026,regular,13,Utah,2,12,1662
+2026,regular,13,Notre Dame,3,1,1591
+2026,regular,13,Miami,4,0,1491
+2026,regular,13,Texas,5,0,1392
+2026,regular,13,Alabama,6,0,1352
+2026,regular,13,Tennessee,7,0,1317
+2026,regular,13,Wake Forest,8,0,1264
+2026,regular,13,Texas Tech,9,0,1166
+2026,regular,13,UCLA,10,0,1156
+2026,regular,13,BYU,11,0,1030
+2026,regular,13,Indiana,12,0,958
+2026,regular,13,Iowa,13,0,912
+2026,regular,13,Oregon,14,0,865
+2026,regular,13,USC,15,0,699
+2026,regular,13,Arizona,16,0,665
+2026,regular,13,Houston,17,0,570
+2026,regular,13,Louisville,18,0,565
+2026,regular,13,Oklahoma,19,0,341
+2026,regular,13,Florida,20,0,310
+2026,regular,13,Liberty,21,0,294
+2026,regular,13,Boise State,22,0,207
+2026,regular,13,Ole Miss,23,0,200
+2026,regular,13,Missouri,24,0,125
+2026,regular,13,Ohio State,25,0,112
+2026,regular,14,Georgia,1,58,1738
+2026,regular,14,Utah,2,12,1686
+2026,regular,14,Notre Dame,3,0,1612
+2026,regular,14,Miami,4,0,1527
+2026,regular,14,Texas,5,0,1462
+2026,regular,14,Tennessee,6,0,1367
+2026,regular,14,Wake Forest,7,0,1348
+2026,regular,14,Texas Tech,8,0,1278
+2026,regular,14,BYU,9,0,1172
+2026,regular,14,Indiana,10,0,1124
+2026,regular,14,Iowa,11,0,1069
+2026,regular,14,USC,12,0,942
+2026,regular,14,Alabama,13,0,899
+2026,regular,14,Arizona,14,0,788
+2026,regular,14,UCLA,15,0,771
+2026,regular,14,Houston,16,0,649
+2026,regular,14,Oklahoma,17,0,554
+2026,regular,14,Florida,18,0,450
+2026,regular,14,Washington,19,0,313
+2026,regular,14,Ohio State,20,0,303
+2026,regular,14,Oregon,21,0,299
+2026,regular,14,Liberty,22,0,281
+2026,regular,14,Boise State,23,0,276
+2026,regular,14,Ole Miss,24,0,252
+2026,regular,14,Auburn,25,0,247
+2026,regular,15,Georgia,1,57,1641
+2026,regular,15,Utah,2,9,1591
+2026,regular,15,Notre Dame,3,0,1505
+2026,regular,15,Wake Forest,4,0,1465
+2026,regular,15,Texas,5,0,1314
+2026,regular,15,Miami,6,0,1291
+2026,regular,15,Tennessee,7,0,1268
+2026,regular,15,Indiana,8,0,1205
+2026,regular,15,Texas Tech,9,0,1135
+2026,regular,15,BYU,10,0,1088
+2026,regular,15,Iowa,11,0,1007
+2026,regular,15,USC,12,0,895
+2026,regular,15,Alabama,13,0,854
+2026,regular,15,Arizona,14,0,756
+2026,regular,15,UCLA,15,0,659
+2026,regular,15,Houston,16,0,612
+2026,regular,15,Oklahoma,17,0,572
+2026,regular,15,Florida,18,0,452
+2026,regular,15,Washington,19,0,376
+2026,regular,15,Oregon,20,0,309
+2026,regular,15,Boise State,21,0,291
+2026,regular,15,Ohio State,22,0,277
+2026,regular,15,Auburn,23,0,253
+2026,regular,15,Ole Miss,24,0,239
+2026,regular,15,New Mexico,25,0,137
